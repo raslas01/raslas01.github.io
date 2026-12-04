@@ -186,6 +186,13 @@
   @media (max-width:760px){ .brand-text{font-size:26px} }
   .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
   .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
+
+  /* Paycheck Budget Calculator in Georgia to match My Debt-Free Journey (Melissa's direction, Dec 3, 2026). Scoped to .geo-tool so the site nav, hero intro, and footer keep their own fonts. */
+  .geo-tool{font-family:Georgia,'Times New Roman',serif}
+  .geo-tool h1,.geo-tool h2,.geo-tool h3,.geo-tool h4,.geo-tool .btn,.geo-tool button,.geo-tool .price,
+  .geo-tool .amt,.geo-tool .tag,.geo-tool .paid-toggle,.geo-tool .chip,
+  .geo-tool .lbl,.geo-tool .big,.geo-tool .totals b{font-family:Georgia,'Times New Roman',serif}
+  .geo-tool .hero-rows .cell .v{font-family:Georgia,'Times New Roman',serif}
 </style>
   <style>
   /* My Debt-Free Journey: supplied styles, scoped under .dfj so neither calculator disturbs the other */
@@ -325,7 +332,7 @@
     </div>
   </section>
 
-  <section class="card" id="paycheck-calculator">
+  <section class="card geo-tool" id="paycheck-calculator">
     <h2 id="monthTitle">This month</h2>
     <p class="sub">Start with the money coming in. Add every paycheck that lands this month.</p>
     <div class="month-row">
@@ -343,7 +350,7 @@
     </form>
   </section>
 
-  <div class="hero" id="summary">
+  <div class="hero geo-tool" id="summary">
     <div class="lbl">Left over this month</div>
     <div class="big" id="leftOver">$0.00</div>
     <p class="cap">What is left after save first, every bill, and this month's sinking fund money. That is the money you can spend, or send somewhere smart.</p>
@@ -361,7 +368,7 @@
     </div>
   </div>
 
-  <section class="card">
+  <section class="card geo-tool">
     <h2>Save first</h2>
     <p class="sub">Before the bills get a dollar, pay yourself. This is the habit the whole system is built on.</p>
     <div class="savefirst">
@@ -381,7 +388,7 @@
     </div>
   </section>
 
-  <section class="card">
+  <section class="card geo-tool">
     <h2>This month's bills</h2>
     <p class="sub">Every bill this month has to cover, all in one list. Tap Paid as each one goes out.</p>
     <div id="billList"></div>
@@ -404,7 +411,7 @@
     </div>
   </section>
 
-  <section class="card">
+  <section class="card geo-tool">
     <h2>Sinking funds</h2>
     <p class="sub">The big, predictable bills that like to pretend they are emergencies. Christmas, car insurance every six months, tires, property taxes. Tell it the goal and the date; it tells you what this month needs to carry.</p>
     <div id="fundList"></div>
@@ -416,7 +423,7 @@
     </form>
   </section>
 
-  <p class="fineprint">Your budget is saved only in this browser, on this device. Clearing your browser data or switching devices starts you fresh. <button class="danger-link" id="wipeBtn" type="button">Start the month over (clears everything)</button></p>
+  <p class="fineprint geo-tool">Your budget is saved only in this browser, on this device. Clearing your browser data or switching devices starts you fresh. <button class="danger-link" id="wipeBtn" type="button">Start the month over (clears everything)</button></p>
 
 <section class="dfj" id="debt-free-journey" aria-label="My Debt-Free Journey debt payoff calculator"><div class="dfj-inner"><section class="hero"><div class="eyebrow">Small steps • brighter tomorrows</div><h1>My Debt-Free Journey</h1><p>A little more breathing room, one payment at a time.</p><p class="note">Compare two payoff strategies and create a plan that fits your real life.</p></section><section class="panel no-print"><h2>1. Let's gather the numbers</h2><p class="note">Enter current balances, annual interest rates and required monthly payments. Use nicknames, not account numbers.</p><div id="dfj-debts"></div><div class="row"><button id="dfj-add" class="secondary">+ Add a debt</button><button id="dfj-example" class="secondary">Try an example</button><button id="dfj-clear" class="secondary">Clear saved data</button></div><div class="grid"><label>Extra money available each month ($)<input id="dfj-extra" type="number" min="0" max="10000000" step=".01" value="0"></label><label>First payment month<input id="dfj-start" type="month"></label></div><div class="row"><button id="dfj-calc">Build my payoff plan</button><span id="dfj-saveStatus" class="note" role="status"></span></div><p id="dfj-error" class="error" role="alert"></p></section><section id="dfj-out" class="panel" hidden><h2>2. Choose your path</h2><p id="dfj-budget"></p><div id="dfj-compare" class="grid"></div><p id="dfj-difference"></p><div class="row no-print"><label>View payment schedule<select id="dfj-strategy"><option value="snow">Debt snowball</option><option value="avalanche">Debt avalanche</option></select></label><button id="dfj-print">Print / save PDF</button><button id="dfj-csv" class="secondary">Download CSV</button></div><div class="sharerow no-print"><span class="sharelabel">Share your payoff plan</span><div class="pills"><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flissasprints.com%2Fdebt-free-journey-share.html&quote=I%20built%20my%20debt%20payoff%20plan%20with%20the%20free%20My%20Debt-Free%20Journey%20calculator%20at%20LissasPrints%3A%20snowball%20vs%20avalanche%2C%20side%20by%20side.%20Build%20yours%20too%21">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=I%20built%20my%20debt%20payoff%20plan%20with%20the%20free%20My%20Debt-Free%20Journey%20calculator%20at%20LissasPrints%3A%20snowball%20vs%20avalanche%2C%20side%20by%20side.%20Build%20yours%20too%21&url=https%3A%2F%2Flissasprints.com%2Fdebt-free-journey-share.html">X</a><a target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Flissasprints.com%2Fdebt-free-journey-share.html&media=https%3A%2F%2Flissasprints.com%2Fassets%2Fdebt-free-journey-share.jpg&description=I%20built%20my%20debt%20payoff%20plan%20with%20the%20free%20My%20Debt-Free%20Journey%20calculator%20at%20LissasPrints%3A%20snowball%20vs%20avalanche%2C%20side%20by%20side.%20Build%20yours%20too%21">Pinterest</a><a target="_blank" rel="noopener" href="https://wa.me/?text=I%20built%20my%20debt%20payoff%20plan%20with%20the%20free%20My%20Debt-Free%20Journey%20calculator%20at%20LissasPrints%3A%20snowball%20vs%20avalanche%2C%20side%20by%20side.%20Build%20yours%20too%21%20https%3A%2F%2Flissasprints.com%2Fdebt-free-journey-share.html">WhatsApp</a></div></div><h2 id="dfj-scheduleTitle">Your payment schedule</h2><div id="dfj-order"></div><p id="dfj-progressText"></p><div class="bar"><span id="dfj-progressBar"></span></div><p class="note no-print">Check off months as you make payments. This tracks your planned progress; update balances if actual payments differ.</p><div class="scroll"><table><thead><tr><th>Month</th><th>Payment</th><th>Interest</th><th>Remaining</th><th>Paid?</th></tr></thead><tbody id="dfj-schedule"></tbody></table></div><details class="no-print"><summary>See payment breakdown by debt</summary><div class="scroll"><table><thead><tr><th>Month</th><th>Debt</th><th>Payment</th><th>Interest</th><th>Balance</th></tr></thead><tbody id="dfj-breakdown"></tbody></table></div></details></section><section class="panel"><h2>Little wins are still wins.</h2><p><b>Snowball:</b> focus extra money on the smallest remaining balance first. <b>Avalanche:</b> focus extra money on the highest interest rate first. Both keep required payments going on the other debts and roll freed payments into the next debt.</p><p class="note">Planning estimates only, not financial advice. Assumes fixed APR, monthly interest (APR / 12), no new charges or fees, and a constant total monthly budget. Actual lender interest, minimum payments, promotional rates and payoff dates can differ. Keep making required payments and verify payoff amounts with lenders. If required payments are unaffordable, contact your creditors or a reputable nonprofit credit counselor.</p><p class="note">Your entries and checked months stay in this browser using local storage when available. No account needed; avoid entering sensitive information. Clearing saved data removes this tool's records from this browser.</p><p class="no-print"><a href="savings-challenges.html">Visit the Savings Challenge Center</a> &middot; <a href="products/debt-free-journey-planner.html">Explore the Debt-Free Journey Planner</a></p><p class="no-print"><a href="#paycheck-calculator">&larr; Back to the Paycheck Budget Calculator</a></p></section><footer>LissasPrints.com &middot; A little better every day. &#9825;</footer></div></section>
 
