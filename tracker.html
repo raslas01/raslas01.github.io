@@ -187,12 +187,44 @@
   .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
   .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
 
-  /* Paycheck Budget Calculator in Georgia to match My Debt-Free Journey (Melissa's direction, Dec 3, 2026). Scoped to .geo-tool so the site nav, hero intro, and footer keep their own fonts. */
-  .geo-tool{font-family:Georgia,'Times New Roman',serif}
-  .geo-tool h1,.geo-tool h2,.geo-tool h3,.geo-tool h4,.geo-tool .btn,.geo-tool button,.geo-tool .price,
-  .geo-tool .amt,.geo-tool .tag,.geo-tool .paid-toggle,.geo-tool .chip,
-  .geo-tool .lbl,.geo-tool .big,.geo-tool .totals b{font-family:Georgia,'Times New Roman',serif}
-  .geo-tool .hero-rows .cell .v{font-family:Georgia,'Times New Roman',serif}
+  /* Paycheck Budget Calculator restyled to match My Debt-Free Journey (Melissa's direction, Dec 3, 2026):
+     Georgia type and the DFJ palette/treatment, scoped to .geo-tool so the site nav, page intro, and footer keep their own styling. */
+  .geo-tool{font-family:Georgia,'Times New Roman',serif;color:#604837}
+  .geo-tool.geo-tool h1,.geo-tool.geo-tool h2,.geo-tool.geo-tool h3,.geo-tool.geo-tool h4,
+  .geo-tool.geo-tool .btn,.geo-tool.geo-tool button,.geo-tool.geo-tool .price,.geo-tool.geo-tool .amt,
+  .geo-tool.geo-tool .tag,.geo-tool.geo-tool .paid-toggle,.geo-tool.geo-tool .chip,
+  .geo-tool.geo-tool .lbl,.geo-tool.geo-tool .big,.geo-tool.geo-tool .totals b,
+  .geo-tool.geo-tool .hero-rows .cell .k,.geo-tool.geo-tool .hero-rows .cell .v{font-family:Georgia,'Times New Roman',serif}
+  /* DFJ palette: paper cards, 1px solid #dfd0bf borders, no hard offset shadows */
+  section.card.geo-tool{background:#fffdf8;border:1px solid #dfd0bf;box-shadow:none}
+  .geo-tool .sub,.geo-tool .empty,.geo-tool .rowline .meta,.geo-tool .cap{color:#78675a}
+  .geo-tool .rowline{border-bottom-color:#dfd0bf}
+  /* Summary hero: DFJ soft radial gradient */
+  .hero.geo-tool{background:radial-gradient(ellipse at top,#fffdf8,#eee0ce);border:1px solid #dfd0bf;box-shadow:none;color:#604837}
+  .geo-tool .lbl{color:#78675a}
+  .geo-tool .big{color:#604837}
+  .geo-tool .hero-rows .cell{background:#fffdf8;border:1px solid #dfd0bf}
+  .geo-tool .hero-rows .cell .k{color:#78675a}
+  .geo-tool .hero-rows .cell .v{color:#604837}
+  .geo-tool .bar{background:#e9dfd2}
+  .geo-tool .bar > div{background:#75876a}
+  /* Dashed inner boxes become DFJ solid-border result boxes */
+  .geo-tool .setaside{background:#f8f2e8;border:1px solid #dfd0bf}
+  .geo-tool .setaside .amt{color:#76543e}
+  .geo-tool .savefirst{background:#f8f2e8;border:1px solid #dfd0bf}
+  .geo-tool .savefirst h3{color:#76543e}
+  /* Buttons: DFJ primary (accent bg, white text, 8px radius); secondary/chip (paper bg, accent text/border) */
+  .geo-tool .btn{background:#76543e;color:#fff;border:1px solid #76543e;border-radius:8px;box-shadow:none}
+  .geo-tool .btn:hover{box-shadow:none}
+  .geo-tool .chip{background:#fffdf8;color:#76543e;border:1px solid #76543e}
+  .geo-tool .icon-btn{background:#fffdf8;color:#76543e;border:1px solid #76543e;border-radius:8px}
+  .geo-tool .paid-toggle{background:#fffdf8;color:#76543e;border:1px solid #76543e;border-radius:8px}
+  .geo-tool .paid-toggle.on{background:#76543e;color:#fff;border-color:#76543e}
+  .geo-tool .tag{background:#eee0ce;border:1px solid #dfd0bf;color:#604837}
+  .geo-tool .cat{background:#f8f2e8;color:#76543e}
+  /* Inputs/selects: DFJ treatment */
+  .geo-tool input,.geo-tool select{border:1px solid #bca994;border-radius:7px;background:#fff;color:#604837}
+  .fineprint.geo-tool{color:#78675a}
 </style>
   <style>
   /* My Debt-Free Journey: supplied styles, scoped under .dfj so neither calculator disturbs the other */
