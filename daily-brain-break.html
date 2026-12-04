@@ -1,6 +1,110 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Take a cozy daily brain break with six free puzzles from LissasPrints."><meta property="og:title" content="Your Daily Brain Break | LissasPrints"><meta property="og:description" content="Six free daily puzzles. A little escape from adulting."><meta property="og:type" content="website"><meta property="og:url" content="https://lissasprints.com/daily-brain-break.html"><meta property="og:image" content="https://lissasprints.com/assets/daily-brain-break-share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lissasprints.com/assets/daily-brain-break-share.jpg"><title>Daily Brain Break | LissasPrints</title><style>
 *{box-sizing:border-box}body{margin:0;background:#eee0c9;color:#482d20;font:17px/1.55 Georgia,serif;background-image:radial-gradient(ellipse at top left,#c4c6a2,transparent 35%),repeating-linear-gradient(110deg,#ffffff10 0 1px,transparent 1px 5px)}main{max-width:850px;margin:auto;padding:18px}header,footer{text-align:center;padding:18px}a{color:inherit}.brand{font:italic 32px Georgia,serif}.hero,article{background:#f7ebd5;border:1px solid #b89a72;padding:clamp(18px,4vw,36px);box-shadow:0 5px 18px #63472c20;outline:1px dashed #b89a72;outline-offset:-8px;border-radius:6px}h1{font:italic bold clamp(36px,7vw,58px)/1.1 Georgia,serif;margin:12px 0}h2{font-size:30px;line-height:1.15}.hero{text-align:center}.eyebrow{font:bold 11px system-ui;letter-spacing:.16em;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:20px 0}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:1px solid #b89a72;background:#fff3dc;border-radius:7px;padding:10px}button:hover,button[aria-pressed=true]{background:#daddbd}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #737b4e;outline-offset:2px}.primary{background:#59623b;color:#fff9ed}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.muted{color:#735e48;font-size:14px}.board{display:grid;gap:3px;max-width:480px;margin:12px auto}.cell{aspect-ratio:1;padding:0;min-width:0;border-radius:3px;font:bold clamp(14px,3vw,22px) Georgia,serif;text-align:center}.cell.found{background:#bfc9a3}.cell.selected{background:#e6b77d}.cell.given{background:#dfd1b7}.cell.edgeR{border-right:3px solid #72522b}.cell.edgeB{border-bottom:3px solid #72522b}.words{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center}.done{text-decoration:line-through;color:#59623b}input.answer{width:100%;padding:12px;background:#fff9ed;border:1px solid #b89a72;border-radius:6px}.large{font-size:21px}.large .cell{font-size:clamp(17px,4vw,28px)}#status{min-height:1.6em;font-weight:bold}#puzzle{scroll-margin-top:10px}.tag{display:inline-block;padding:3px 10px;border:1px solid #b89a72;border-radius:20px;margin:4px}.sharerow{text-align:center;margin-top:18px}.sharerow .sharelabel{color:#735e48;font-size:14px}.sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}.sharerow .pills a{display:inline-block;padding:9px 18px;border:1px solid #b89a72;border-radius:999px;color:#482d20;text-decoration:none;background:#fff3dc;font-weight:bold}.sharerow .pills a:hover{background:#daddbd} @media(max-width:400px){main{padding:10px}.hero,article{padding:17px}.grid{grid-template-columns:repeat(2,1fr)}}
-</style></head><body><header><a class="brand" href="index.html">LissasPrints</a><div class="muted">Fun &amp; Free · Daily puzzles</div></header><main><section class="hero"><div class="eyebrow">The little puzzle club</div><h1>Your Daily Brain Break</h1><p><i>A little escape from adulting.</i></p><p id="date"></p><div id="stats" aria-live="polite"></div></section><div class="actions"><button id="large" aria-pressed="false">Large print</button><label>Difficulty <select id="level"><option value="easy">Easy</option><option value="standard" selected>Standard</option></select></label></div><nav id="nav" class="grid" aria-label="Choose a puzzle"></nav><article id="puzzle"><h2 id="heading"></h2><div id="content"></div><div id="status" role="status"></div><div class="actions"><button id="hint">Hint</button><button id="reset">Start over</button><button id="graphic" class="primary">Save progress card</button></div><div class="sharerow"><span class="sharelabel">Share today's Brain Break</span><div class="pills"><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html&quote=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21&url=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html">X</a><a target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html&media=https%3A%2F%2Flissasprints.com%2Fassets%2Fdaily-brain-break-share.jpg&description=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21">Pinterest</a><a target="_blank" rel="noopener" href="https://wa.me/?text=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21%20https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html">WhatsApp</a></div></div></article><footer><p>Enjoyed your little brain break? Explore our full puzzle books and cozy printables.</p><a href="shop.html?cat=games">Explore our puzzle books</a><p class="muted">New puzzles by local calendar date. Progress stays in this browser. No account needed.</p></footer></main><script>
+</style><link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+/* Full site navigation, scoped under .sitenav so the page design below is untouched */
+.sitenav{--sn-bg:#FAF5EC;--sn-surface:#F1E7D3;--sn-ink:#43302A;--sn-line:#D8C9AE;--sn-teal:#7C8A64;--sn-teal-deep:#5F6F4B;--sn-shadow:0 2px 6px rgba(32,28,40,.07),0 14px 34px -18px rgba(32,28,40,.25);font-family:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;color:var(--sn-ink);text-align:left}
+.sitenav *{box-sizing:border-box}
+.sitenav .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sitenav.topbar{position:sticky;top:0;z-index:200;background:var(--sn-bg);border-bottom:1px solid var(--sn-line);padding:0;margin:0}
+.sitenav .topbar-in{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.sitenav .brand{text-decoration:none;display:inline-block;margin:0;font-family:inherit}
+.sitenav .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--sn-ink);line-height:1;white-space:nowrap}
+.sitenav .brand-text .p{color:var(--sn-teal)}
+.sitenav .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.sitenav .nav a{color:var(--sn-ink);text-decoration:none;font-weight:700;font-size:15.5px;margin:0}
+.sitenav .nav a:hover{color:var(--sn-teal)}
+.sitenav .navdrop{position:relative}
+.sitenav .navdrop-btn{background:none;border:0;padding:0;font-family:inherit;font-weight:700;font-size:15.5px;color:var(--sn-ink);cursor:pointer;border-radius:0}
+.sitenav .navdrop-btn:hover{color:var(--sn-teal);background:none}
+.sitenav .navdrop-menu{position:absolute;top:calc(100% + 10px);left:0;background:var(--sn-bg);border:1px solid var(--sn-line);border-radius:10px;box-shadow:var(--sn-shadow);padding:8px;min-width:220px;display:none;flex-direction:column;z-index:210;text-align:left}
+.sitenav .navdrop:hover .navdrop-menu,.sitenav .navdrop:focus-within .navdrop-menu{display:flex}
+.sitenav .navdrop.open .navdrop-menu{display:flex}
+.sitenav .navdrop.closed .navdrop-menu{display:none}
+.sitenav .nav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+.sitenav .nav .navdrop-menu a:hover{background:var(--sn-surface)}
+.sitenav .pagenav .navdrop{display:block}
+.sitenav .pagenav .navdrop-btn{font-family:"Archivo",sans-serif;font-size:15px}
+.sitenav .pagenav .navdrop-menu{left:auto;right:0}
+.sitenav .pagenav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+.sitenav .pagenav .navdrop-menu a:hover{background:var(--sn-surface)}
+.sitenav .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 22px;font-size:16px;border:2px solid transparent;cursor:pointer;text-align:center}
+.sitenav .btn-teal{background:var(--sn-teal);color:#FAF5EC}
+.sitenav .btn-teal:hover{background:var(--sn-teal-deep);color:#fff}
+.sitenav .btn-sm{padding:9px 18px;font-size:15px}
+.sitenav .btn-shop{white-space:nowrap}
+.sitenav .pagenav{display:none}
+@media (max-width:760px){
+.sitenav .brand-text{font-size:26px}
+.sitenav .nav a:not(.btn){display:none}
+.sitenav .nav .navdrop{display:none}
+.sitenav .pagenav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:12px;border-top:1px solid var(--sn-line)}
+.sitenav .pagenav a{color:var(--sn-ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;margin:0}
+}
+</style>
+</head><body>
+<header class="topbar sitenav">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
+    </nav>
+  </div>
+  <nav class="pagenav wrap" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+  </nav>
+</header>
+<header><a class="brand" href="index.html">LissasPrints</a><div class="muted">Fun &amp; Free · Daily puzzles</div></header><main><section class="hero"><div class="eyebrow">The little puzzle club</div><h1>Your Daily Brain Break</h1><p><i>A little escape from adulting.</i></p><p id="date"></p><div id="stats" aria-live="polite"></div></section><div class="actions"><button id="large" aria-pressed="false">Large print</button><label>Difficulty <select id="level"><option value="easy">Easy</option><option value="standard" selected>Standard</option></select></label></div><nav id="nav" class="grid" aria-label="Choose a puzzle"></nav><article id="puzzle"><h2 id="heading"></h2><div id="content"></div><div id="status" role="status"></div><div class="actions"><button id="hint">Hint</button><button id="reset">Start over</button><button id="graphic" class="primary">Save progress card</button></div><div class="sharerow"><span class="sharelabel">Share today's Brain Break</span><div class="pills"><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html&quote=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21">Facebook</a><a target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21&url=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html">X</a><a target="_blank" rel="noopener" href="https://pinterest.com/pin/create/button/?url=https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html&media=https%3A%2F%2Flissasprints.com%2Fassets%2Fdaily-brain-break-share.jpg&description=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21">Pinterest</a><a target="_blank" rel="noopener" href="https://wa.me/?text=I%20took%20today%27s%20Daily%20Brain%20Break%20at%20LissasPrints%3A%20six%20free%20puzzles%2C%20a%20little%20escape%20from%20adulting.%20Come%20play%20today%27s%20set%21%20https%3A%2F%2Flissasprints.com%2Fdaily-brain-break-share.html">WhatsApp</a></div></div></article><footer><p>Enjoyed your little brain break? Explore our full puzzle books and cozy printables.</p><a href="shop.html?cat=games">Explore our puzzle books</a><p class="muted">New puzzles by local calendar date. Progress stays in this browser. No account needed.</p></footer></main><script>
 'use strict';
 const $=id=>document.getElementById(id), names=['Word Search','Sudoku','Cryptogram','Trivia','Word Scramble','Riddle'], icons=['▦','▩','⌘','✦','⇄','☼'];
 let date=new Date(), dayKey=`${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`, ordinal=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000), key='lissas-brain-break-v1', state={};try{state=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{};let daily=state[dayKey]||(state[dayKey]={}), current=0, hint=()=>{}, reset=()=>{};function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{}}function rng(seed){let a=seed>>>0;return()=>{a=(Math.imul(a,1664525)+1013904223)>>>0;return a/4294967296}}function shuffle(a,r){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function randomFor(n){return rng(ordinal*7919+n*1031+($('level').value==='easy'?7:0))}function progress(){let count=Object.values(daily).filter(x=>x&&x.done).length, streak=0;for(let i=count?0:1;i<4000;i++){let d=new Date((ordinal-i)*86400000).toISOString().slice(0,10);if(!Object.values(state[d]||{}).some(x=>x&&x.done))break;streak++} $('stats').textContent=`${count}/6 completed today · ${streak} day streak`;document.querySelectorAll('#nav button').forEach((b,i)=>{b.textContent=icons[i]+' '+names[i]+(daily[i]?.done?' ✓':'')})}function record(){let p=daily[current]||(daily[current]={});p.done=true;save();progress();$('status').textContent='Lovely work! Puzzle complete. ♡'}function msg(t){$('status').textContent=t}function el(tag,text,cls){let n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n}function button(text,fn,cls){let b=el('button',text,cls);b.type='button';b.onclick=fn;return b}function prompt(t){$('content').append(el('p',t))}function answerBox(check,placeholder='Your answer'){let input=el('input',undefined,'answer');input.placeholder=placeholder;input.setAttribute('aria-label',placeholder);let b=button('Check answer',()=>check(input.value),'primary');input.onkeydown=e=>{if(e.key==='Enter')b.click()};$('content').append(input,b);return input}function normalize(x){return x.toUpperCase().replace(/[^A-Z0-9]/g,'')}
@@ -21,4 +125,47 @@ riddles.push(...[["I have 3 baskets with 2 apples in each. How many apples are t
 riddles.splice(0,riddles.length,...shuffle(riddles,rng(2027)));
 function riddle(){let q=riddles[ordinal%riddles.length];prompt(q[0]);answerBox(v=>q.slice(1).some(a=>normalize(a)===normalize(v)||normalize('a '+a)===normalize(v)||normalize('the '+a)===normalize(v))?record():msg('Not quite the intended answer. Keep thinking!'));hint=()=>msg(/^\d+$/.test(q[1])?'The answer is a number with '+q[1].length+' digit(s).':'Starts with '+q[1][0].toUpperCase()+'.')}
 const games=[wordSearch,sudoku,cryptogram,triviaGame,scramble,riddle];function render(i){current=i;$('heading').textContent=names[i];$('content').replaceChildren();msg('');document.querySelectorAll('#nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));games[i]();if(daily[i]?.done)msg('Already completed today. Play again for fun!')}names.forEach((n,i)=>$('nav').append(button(n,()=>render(i))));$('date').textContent=date.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric',year:'numeric'});$('hint').onclick=()=>hint();$('reset').onclick=()=>render(current);$('level').onchange=()=>render(current);$('large').onclick=()=>{let v=document.body.classList.toggle('large');$('large').setAttribute('aria-pressed',String(v))};$('graphic').onclick=()=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d');x.fillStyle='#eee0c9';x.fillRect(0,0,1080,1080);x.fillStyle='#f7ebd5';x.fillRect(42,42,996,996);x.strokeStyle='#b89a72';x.lineWidth=3;x.strokeRect(60,60,960,960);x.textAlign='center';x.fillStyle='#56321f';x.font='24px Georgia';x.fillText('THE LITTLE PUZZLE CLUB',540,130);x.font='italic bold 66px Georgia';x.fillText('Your Daily Brain Break',540,235);x.font='28px Georgia';x.fillText($('date').textContent,540,300);let count=Object.values(daily).filter(v=>v?.done).length;x.font='bold 140px Georgia';x.fillText(count+' / 6',540,465);x.font='34px Georgia';x.fillText('puzzles completed today',540,525);names.forEach((n,i)=>{let xx=300+(i%2)*480,yy=625+Math.floor(i/2)*80;x.fillStyle=daily[i]?.done?'#59623b':'#735e48';x.font='30px Georgia';x.fillText((daily[i]?.done?'✓  ':'○  ')+n,xx,yy)});x.fillStyle='#56321f';x.font='italic 32px Georgia';x.fillText('A little escape from adulting.',540,930);x.font='bold 35px Georgia';x.fillText('LissasPrints.com',540,990);let a=document.createElement('a');a.download='lissas-brain-break-'+dayKey+'.png';a.href=c.toDataURL('image/png');a.click();msg('Your progress card is ready.');};progress();render(0);setInterval(()=>{let d=new Date();if(d.getFullYear()!==date.getFullYear()||d.getMonth()!==date.getMonth()||d.getDate()!==date.getDate())location.reload()},30000);
-</script></body></html>
+</script><script>
+/* Fun & Free dropdown: tap/click toggle for touch devices (hover still works on desktop) */
+(function(){
+  var drops=document.querySelectorAll('.navdrop');
+  function closeDrop(drop){
+    drop.classList.remove('open');
+    drop.classList.add('closed');
+    var b=drop.querySelector('.navdrop-btn');
+    if(b){
+      b.setAttribute('aria-expanded','false');
+      if(document.activeElement===b){b.blur();}
+    }
+  }
+  function closeAll(except){
+    for(var i=0;i<drops.length;i++){
+      if(drops[i]!==except){closeDrop(drops[i]);}
+    }
+  }
+  for(var i=0;i<drops.length;i++){
+    (function(drop){
+      var btn=drop.querySelector('.navdrop-btn');
+      if(!btn){return;}
+      btn.setAttribute('aria-expanded','false');
+      btn.addEventListener('click',function(e){
+        e.stopPropagation();
+        var willOpen=!drop.classList.contains('open');
+        closeAll(drop);
+        if(willOpen){drop.classList.remove('closed');drop.classList.add('open');btn.setAttribute('aria-expanded','true');}
+        else{closeDrop(drop);}
+      });
+      drop.addEventListener('mouseenter',function(){drop.classList.remove('closed');});
+      var menu=drop.querySelector('.navdrop-menu');
+      if(menu){
+        menu.addEventListener('click',function(e){e.stopPropagation();});
+      }
+    })(drops[i]);
+  }
+  document.addEventListener('click',function(){closeAll(null);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'||e.key==='Esc'||e.keyCode===27){closeAll(null);}
+  });
+})();
+</script>
+</body></html>
