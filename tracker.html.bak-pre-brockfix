@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Paycheck Budget Tracker, Free Monthly Budget Calculator | LissasPrints</title>
+<meta name="description" content="A free, simple monthly budget calculator from LissasPrints. Add your paychecks and bills for the month, save first, and see what to set aside for bills each week and what is left over. Your numbers never leave your device. Caring for your mind and money in everyday life." />
+<link rel="canonical" href="https://lissasprints.com/tracker.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LissasPrints" />
+<meta property="og:title" content="Paycheck Budget Tracker | LissasPrints" />
+<meta property="og:description" content="A free, simple monthly budget calculator. Add your paychecks and bills, save first, and see what is left over. Your numbers never leave your device. Caring for your mind and money in everyday life." />
+<meta property="og:url" content="https://lissasprints.com/tracker.html" />
+<meta property="og:image" content="https://lissasprints.com/icon.webp" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Karla:wght@400;600;700&display=swap" rel="stylesheet" />
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZSR5CQ5RC"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Paycheck Budget Tracker",
+  "alternateName": "Free Monthly Budget Calculator",
+  "url": "https://lissasprints.com/tracker.html",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript",
+  "description": "A free monthly budget calculator and budget by paycheck tracker. Add all your paychecks and bills for the month, save first, set up sinking funds, and see how much to set aside for bills each week and how much is left over. No sign-up; your numbers never leave your device.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "LissasPrints", "url": "https://lissasprints.com/", "slogan": "Caring for your mind and money in everyday life" }
+}
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZSR5CQ5RC');
+</script>
+<style>
+  :root{
+    color-scheme: light;
+    --teal:#7C8A64; --teal-dark:#5F6F4B; --ink:#43302A; --ink-soft:#75604F;
+    --paper:#FFF9F1; --card:#FFF9F1; --line:#D8C9AE; --yellow:#D8C9AE; --coral:#B0824F;
+    --green:#5F6F4B; --mint:#F1E7D3; --blush:#F1E7D3; --sky:#FFF9F1;
+    --bg:#FAF5EC; --teal-deep:#5F6F4B;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Karla',system-ui,sans-serif;font-size:17px;line-height:1.55}
+  h1,h2,h3,.btn,.price{font-family:'Archivo',sans-serif}
+  a{color:var(--teal-dark)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+  .brand img{height:34px;width:auto}
+  .brand .logo-dark{display:none}
+  .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15.5px}
+  .nav a:hover{color:var(--teal)}
+  .nav a.cur{color:var(--teal)}
+  .topbar .btn{border:none;box-shadow:none;font-family:"Archivo",sans-serif}
+  .topbar .btn:hover{transform:none;box-shadow:none}
+  .topbar .btn-teal{background:var(--teal);color:#FAF5EC}
+  .topbar .btn-teal:hover{background:var(--teal-deep);color:#FAF5EC}
+  .topbar .btn-sm{padding:9px 18px;font-size:15px}
+  .topbar .btn-shop{white-space:nowrap}
+  .pagenav{display:none}
+  footer{border-top:1px solid var(--line);padding:38px 0 46px;margin-top:44px}
+  .foot{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:flex-start;justify-content:space-between}
+  .foot img{height:30px;width:auto}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+  .foot nav a{color:var(--ink-soft);text-decoration:none;font-weight:700;font-size:15px}
+  .foot nav a:hover{color:var(--teal)}
+  .foot small{display:block;width:100%;color:var(--ink-soft);font-size:13.5px;margin-top:8px}
+  .btn{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:9px 18px;font-weight:800;font-size:15px;text-decoration:none;color:var(--ink);background:var(--card);box-shadow:3px 3px 0 var(--ink);transition:transform .08s, box-shadow .08s;cursor:pointer}
+  .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--ink)}
+  .btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+  .btn.teal{background:var(--teal);color:#FAF5EC}
+  .btn.yellow{background:var(--yellow)}
+  .btn.small{padding:6px 13px;font-size:14px;box-shadow:2px 2px 0 var(--ink)}
+  main{padding:36px 0 10px}
+  .page-head{max-width:760px}
+  .kicker{display:inline-block;background:var(--teal);color:#FAF5EC;font-family:'Archivo';font-weight:800;font-size:12.5px;letter-spacing:1.6px;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:14px}
+  h1{font-size:clamp(32px,5vw,46px);line-height:1.06;font-weight:900;letter-spacing:-1px;margin:0 0 12px}
+  h1 .hl{background:linear-gradient(transparent 62%, var(--yellow) 62%)}
+  .page-head p{color:var(--ink-soft);font-size:18.5px;margin:0 0 10px}
+  .privacy-note{display:inline-block;background:var(--mint);border:2px solid var(--green);color:var(--green);font-weight:700;border-radius:10px;padding:7px 14px;font-size:15.5px}
+  section.card{background:var(--card);border:2px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:22px;margin:26px 0}
+  section.card h2{font-size:23px;font-weight:900;margin:0 0 4px;letter-spacing:-.3px}
+  section.card .sub{color:var(--ink-soft);margin:0 0 14px;font-size:16px}
+  label{display:block;font-weight:700;font-size:14.5px;margin-bottom:5px}
+  input,select{width:100%;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;background:#FFF9F1;color:var(--ink)}
+  input:focus,select:focus{outline:3px solid var(--coral);outline-offset:1px}
+  .form-grid{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:12px;align-items:end}
+  .form-grid.bills{grid-template-columns:2fr 1fr 1fr 1.3fr auto}
+  .form-grid.funds{grid-template-columns:2fr 1fr 1fr auto}
+  .rowline{display:flex;align-items:center;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
+  .rowline:last-child{border-bottom:none}
+  .rowline .grow{flex:1;min-width:0}
+  .rowline .nm{font-weight:700}
+  .rowline .meta{color:var(--ink-soft);font-size:14px}
+  .rowline .amt{font-family:'Archivo';font-weight:800;white-space:nowrap}
+  .tag{display:inline-block;background:var(--yellow);border:1.5px solid var(--ink);border-radius:999px;font-family:'Archivo';font-weight:800;font-size:11px;letter-spacing:.6px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+  .cat{display:inline-block;background:var(--sky);border-radius:999px;font-size:12.5px;font-weight:700;padding:1px 9px;margin-left:8px;color:var(--teal-dark)}
+  .icon-btn{border:2px solid var(--ink);background:#FFF9F1;border-radius:9px;width:34px;height:34px;font-size:16px;cursor:pointer;line-height:1;flex:none}
+  .icon-btn:hover{background:var(--blush)}
+  .paid-toggle{border:2px solid var(--ink);background:#FFF9F1;border-radius:999px;padding:5px 13px;font-weight:800;font-size:13.5px;cursor:pointer;flex:none;font-family:'Archivo'}
+  .paid-toggle.on{background:var(--green);color:#FAF5EC;border-color:var(--green)}
+  .is-paid .nm,.is-paid .amt{opacity:.45;text-decoration:line-through}
+  .empty{color:var(--ink-soft);padding:14px 2px;font-size:16px}
+  .hero{background:#F1E7D3;color:#43302A;border:2px solid #43302A;border-radius:18px;padding:24px;box-shadow:5px 5px 0 #7C8A64}
+  .hero .lbl{font-family:'Archivo';font-weight:800;letter-spacing:1.4px;text-transform:uppercase;font-size:13px;color:#5F6F4B}
+  .hero .big{font-family:'Archivo';font-weight:900;font-size:clamp(40px,7vw,58px);line-height:1;margin:4px 0 2px;color:#43302A}
+  .hero .big.neg{color:var(--coral)}
+  .hero .cap{color:#75604F;font-size:15.5px;margin:0 0 16px}
+  .hero-rows{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .hero-rows .cell{background:#FFF9F1;border:1.5px solid #D8C9AE;border-radius:12px;padding:11px 13px}
+  .hero-rows .cell .k{font-size:13px;color:#75604F;font-weight:700;text-transform:uppercase;letter-spacing:.7px}
+  .hero-rows .cell .v{font-family:'Archivo';font-weight:800;font-size:20px;color:#43302A}
+  .bar{height:12px;background:#D8C9AE;border-radius:999px;overflow:hidden;margin-top:16px}
+  .bar > div{height:100%;background:#B0824F;border-radius:999px;transition:width .3s}
+  .setaside{background:var(--sky);border:2px dashed var(--teal-dark);border-radius:14px;padding:15px 17px;margin-top:18px}
+  .setaside h3{margin:0 0 3px;font-size:18px;font-weight:900}
+  .setaside p{margin:0;color:var(--ink-soft);font-size:15.5px}
+  .setaside .amt{color:var(--teal-dark)}
+  .savefirst{background:var(--mint);border:2px dashed var(--green);border-radius:14px;padding:16px 18px;margin-top:6px}
+  .savefirst h3{margin:0 0 4px;font-size:19px;font-weight:900;color:var(--green)}
+  .savefirst p{margin:0 0 12px;color:var(--ink-soft);font-size:15.5px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .chip{border:2px solid var(--ink);background:#FFF9F1;border-radius:999px;padding:6px 15px;font-family:'Archivo';font-weight:800;cursor:pointer;font-size:15px}
+  .chip:hover{background:var(--yellow)}
+  .save-row{display:grid;grid-template-columns:1fr 1.4fr auto;gap:12px;align-items:end}
+  .fund-progress{height:10px;background:var(--line);border-radius:999px;overflow:hidden;margin-top:6px}
+  .fund-progress > div{height:100%;background:var(--teal)}
+  .totals{display:flex;gap:22px;flex-wrap:wrap;border-top:2px solid var(--line);margin-top:12px;padding-top:12px;font-size:15.5px}
+  .totals b{font-family:'Archivo'}
+  .month-row{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+  .month-row .grow{flex:1;min-width:200px}
+  .danger-link{color:var(--coral);font-weight:700;cursor:pointer;background:none;border:none;font:inherit;padding:0}
+  .fineprint{color:var(--ink-soft);font-size:14.5px;text-align:center;margin:22px 0 6px}
+  .cta-strip{background:var(--yellow);border:2px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:22px;margin:26px 0 8px;text-align:center}
+  .cta-strip h2{margin:0 0 6px;font-size:24px;font-weight:900}
+  .cta-strip p{margin:0 0 14px;color:var(--ink-soft)}
+  
+  
+  
+  
+  
+  
+  @media (max-width:760px){
+    .nav a:not(.btn){display:none}
+    .brand img{height:29px}
+    .pagenav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:12px;border-top:1px solid var(--line)}
+    .pagenav a{color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px}
+    .pagenav a.cur{color:var(--teal)}
+    .form-grid,.form-grid.bills,.form-grid.funds,.save-row{grid-template-columns:1fr}
+    .hero-rows{grid-template-columns:1fr 1fr}
+  }
+
+  .brand{text-decoration:none}
+  .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--ink);line-height:1;white-space:nowrap}
+  .brand-text .p{color:var(--teal)}
+  .foot .brand-text{font-size:27px}
+  @media (max-width:760px){ .brand-text{font-size:26px} }
+  .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
+  .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html" class="cur">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
+    </nav>
+  </div>
+  <nav class="pagenav wrap" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html" class="cur">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="page-head">
+    <span class="kicker">Free tool, no sign-up</span>
+    <h1>The Paycheck Budget <span class="hl">Tracker</span></h1>
+    <p>The simple version of my whole system, and it works just like my budget worksheet. Put in the whole month: every paycheck and every bill. The calculator does the math and tells you what to set aside for bills each week, and what is left over.</p>
+    <span class="privacy-note">Your numbers stay on your device. Nothing is sent anywhere, ever.</span>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol style="margin:8px 0 4px;padding-left:22px">
+      <li style="margin-bottom:8px"><b>Add this month's paychecks.</b> Every check that lands this month, with the amount.</li>
+      <li style="margin-bottom:8px"><b>Save first.</b> Tap Save First and set money aside before the bills get a dollar. Even $25 counts.</li>
+      <li style="margin-bottom:8px"><b>Add all your bills for the month.</b> Rent, electric, car payment, all of it. The tracker adds them up and tells you what to set aside from each paycheck, and about how much that is a week, so the money is sitting there when each bill comes due.</li>
+      <li><b>See what is left over.</b> Whatever is left after bills, savings, and sinking funds is yours to spend or send somewhere smart.</li>
+    </ol>
+    <div class="savefirst" style="margin-top:16px">
+      <h3>Your information stays yours</h3>
+      <p>Here is how this page works. When you type a number in, the page saves it inside your own browser, on this phone or computer. That is the only place it ever goes.</p>
+      <p>There is no account and no sign-up, and the page has no way to send your numbers anywhere. I never see them. They do not sit on my website, and nobody at LissasPrints can look at your budget. It is your money and your business; this page just does the math.</p>
+      <p style="margin-bottom:0">That is also why your budget is still here when you come back on this same device, and why it will not be there on a different phone or after you clear your browser data. It lives on your screen, and only your screen.</p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 id="monthTitle">This month</h2>
+    <p class="sub">Start with the money coming in. Add every paycheck that lands this month.</p>
+    <div class="month-row">
+      <div class="grow">
+        <label for="monthName">Month</label>
+        <input id="monthName" type="text" placeholder="October 2026" />
+      </div>
+    </div>
+    <div id="paycheckList" style="margin-top:8px"></div>
+    <form class="form-grid" id="paycheckForm" style="margin-top:14px">
+      <div><label for="pcLabel">Paycheck from</label><input id="pcLabel" type="text" placeholder="Job, side hustle, benefits..." /></div>
+      <div><label for="pcDate">Pay date</label><input id="pcDate" type="date" /></div>
+      <div><label for="pcAmount">Amount ($)</label><input id="pcAmount" type="number" min="0" step="0.01" placeholder="0.00" /></div>
+      <button class="btn teal" type="submit">Add paycheck</button>
+    </form>
+  </section>
+
+  <div class="hero" id="summary">
+    <div class="lbl">Left over this month</div>
+    <div class="big" id="leftOver">$0.00</div>
+    <p class="cap">What is left after save first, every bill, and this month's sinking fund money. That is the money you can spend, or send somewhere smart.</p>
+    <div class="hero-rows">
+      <div class="cell"><div class="k">Paychecks</div><div class="v" id="sumIncome">$0</div></div>
+      <div class="cell"><div class="k">Save first</div><div class="v" id="sumSave">$0</div></div>
+      <div class="cell"><div class="k">Bills</div><div class="v" id="sumBills">$0</div></div>
+      <div class="cell"><div class="k">Sinking funds</div><div class="v" id="sumFunds">$0</div></div>
+    </div>
+    <div class="bar"><div id="paidBar" style="width:0%"></div></div>
+    <p class="cap" id="paidCap" style="margin:8px 0 0">Bills paid so far: $0 of $0</p>
+    <div class="setaside">
+      <h3>Set aside for bills: <span class="amt" id="setAsideCheck">$0</span> from each paycheck</h3>
+      <p id="setAsideText">Add your bills and paychecks, and this tells you what to hold back from every check so the bills are covered when they come due. That works out to about <b id="setAsideWeek">$0 a week</b>.</p>
+    </div>
+  </div>
+
+  <section class="card">
+    <h2>Save first</h2>
+    <p class="sub">Before the bills get a dollar, pay yourself. This is the habit the whole system is built on.</p>
+    <div class="savefirst">
+      <h3>Save first, on purpose</h3>
+      <p>Pick a quick amount or type your own. It comes off the top of the month, before bills, and shows up in your bills list with a SAVE FIRST tag so you can mark it done.</p>
+      <div class="chips" id="saveChips">
+        <button type="button" class="chip" data-amt="25">$25</button>
+        <button type="button" class="chip" data-amt="50">$50</button>
+        <button type="button" class="chip" data-amt="100">$100</button>
+        <button type="button" class="chip" data-pct="10">10% of paychecks</button>
+      </div>
+      <form class="save-row" id="saveForm">
+        <div><label for="saveAmount">Amount ($)</label><input id="saveAmount" type="number" min="0" step="0.01" placeholder="0.00" /></div>
+        <div><label for="saveFund">Send it to a sinking fund (optional)</label><select id="saveFund"><option value="">General savings</option></select></div>
+        <button class="btn yellow" type="submit">Save first</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>This month's bills</h2>
+    <p class="sub">Every bill this month has to cover, all in one list. Tap Paid as each one goes out.</p>
+    <div id="billList"></div>
+    <form class="form-grid bills" id="billForm" style="margin-top:14px">
+      <div><label for="billName">Bill name</label><input id="billName" type="text" placeholder="Rent, electric, car payment..." /></div>
+      <div><label for="billAmount">Amount ($)</label><input id="billAmount" type="number" min="0" step="0.01" placeholder="0.00" /></div>
+      <div><label for="billDue">Due day</label><input id="billDue" type="number" min="1" max="31" placeholder="15" /></div>
+      <div><label for="billCat">Category</label>
+        <select id="billCat">
+          <option>Housing</option><option>Utilities</option><option>Car</option><option>Insurance</option>
+          <option>Food</option><option>Debt</option><option>Subscriptions</option><option>Kids</option>
+          <option>Pets</option><option>Personal</option><option>Other</option>
+        </select></div>
+      <button class="btn teal" type="submit">Add bill</button>
+    </form>
+    <div class="totals">
+      <span>Total bills <b id="totBills">$0.00</b></span>
+      <span>Paid <b id="totPaid">$0.00</b></span>
+      <span>Still due <b id="totDue">$0.00</b></span>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Sinking funds</h2>
+    <p class="sub">The big, predictable bills that like to pretend they are emergencies. Christmas, car insurance every six months, tires, property taxes. Tell it the goal and the date; it tells you what this month needs to carry.</p>
+    <div id="fundList"></div>
+    <form class="form-grid funds" id="fundForm" style="margin-top:14px">
+      <div><label for="fundName">Fund name</label><input id="fundName" type="text" placeholder="Christmas, car insurance..." /></div>
+      <div><label for="fundTarget">Goal ($)</label><input id="fundTarget" type="number" min="0" step="0.01" placeholder="0.00" /></div>
+      <div><label for="fundDate">Needed by</label><input id="fundDate" type="date" /></div>
+      <button class="btn teal" type="submit">Add fund</button>
+    </form>
+  </section>
+
+  <p class="fineprint">Your budget is saved only in this browser, on this device. Clearing your browser data or switching devices starts you fresh. <button class="danger-link" id="wipeBtn" type="button">Start the month over (clears everything)</button></p>
+
+  <div class="cta-strip">
+    <h2>Want the paper version too?</h2>
+    <p>The printable planners run the same system: budget by paycheck, sinking funds, save first. Print them, put them in a binder, and never lose your numbers to a dead phone battery.</p>
+    <a class="btn" href="shop.html">See the planners</a>
+    <a class="btn teal" href="shop.html?p=free-paycheck-spending-plan">Grab the free plan</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="index.html#free">Free plan</a>
+      <a href="index.html#turo">Turo pack</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ &amp; Policies</a>
+    </nav>
+    <p class="slogan">Caring for your mind and money in everyday life</p>
+    <small>© 2026 LissasPrints · Wellsburg, West Virginia. Digital planners are instant-download files. Paperback journals are printed to order; see each listing for shipping details. As an Amazon Associate I earn from qualifying purchases.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var KEY = "lp-tracker-v2";
+  var CATS = ["Housing","Utilities","Car","Insurance","Food","Debt","Subscriptions","Kids","Pets","Personal","Other"];
+  function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+  function toCents(v){ var n = parseFloat(v); return isNaN(n) ? 0 : Math.round(n * 100); }
+  function fmt(c){
+    var neg = c < 0; c = Math.abs(c);
+    var s = (c/100).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-$" : "$") + s;
+  }
+  function fmt0(c){ return fmt(Math.round(c/100)*100).replace(/\.00$/, ""); }
+  function load(){
+    try {
+      var raw = localStorage.getItem(KEY);
+      if (raw) { var s = JSON.parse(raw); if (s && s.paychecks && s.bills && s.funds) return s; }
+    } catch(e){}
+    var now = new Date();
+    var monthName = now.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    return { month: monthName, paychecks: [], bills: [], funds: [] };
+  }
+  var state = load();
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e){} }
+
+  function monthsLeft(dateStr){
+    if (!dateStr) return 0;
+    var t = new Date(dateStr + "T12:00:00");
+    if (isNaN(t.getTime())) return 0;
+    var now = new Date();
+    var m = (t.getFullYear() - now.getFullYear()) * 12 + (t.getMonth() - now.getMonth()) + 1;
+    return Math.max(1, m);
+  }
+  function fundMonthly(f){
+    var remaining = Math.max(0, f.target - f.saved);
+    if (remaining <= 0) return 0;
+    var m = monthsLeft(f.date);
+    if (!m) return 0;
+    return Math.ceil(remaining / m);
+  }
+  function totals(){
+    var income = 0, saveFirst = 0, billsTotal = 0, paid = 0, due = 0, fundsMonthly = 0;
+    state.paychecks.forEach(function(p){ income += p.cents; });
+    state.bills.forEach(function(b){
+      if (b.save) saveFirst += b.cents; else billsTotal += b.cents;
+      if (b.paid) paid += b.cents; else due += b.cents;
+    });
+    state.funds.forEach(function(f){ fundsMonthly += fundMonthly(f); });
+    return { income: income, saveFirst: saveFirst, billsTotal: billsTotal, paid: paid, due: due,
+             fundsMonthly: fundsMonthly,
+             leftOver: income - saveFirst - billsTotal - fundsMonthly };
+  }
+
+  var $ = function(id){ return document.getElementById(id); };
+  var pcList = $("paycheckList"), billList = $("billList"), fundList = $("fundList");
+
+  function render(){
+    $("monthTitle").textContent = state.month ? state.month : "This month";
+    if ($("monthName").value !== (state.month || "")) $("monthName").value = state.month || "";
+
+    if (!state.paychecks.length) {
+      pcList.innerHTML = '<div class="empty">No paychecks yet. Add the first one below.</div>';
+    } else {
+      pcList.innerHTML = state.paychecks.map(function(p){
+        var d = p.date ? new Date(p.date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "";
+        return '<div class="rowline"><div class="grow"><span class="nm">' + esc(p.label || "Paycheck") + '</span>' +
+          (d ? '<div class="meta">Pays ' + d + '</div>' : '') + '</div>' +
+          '<span class="amt">' + fmt(p.cents) + '</span>' +
+          '<button class="icon-btn" data-del-pc="' + p.id + '" title="Remove paycheck" aria-label="Remove paycheck">&times;</button></div>';
+      }).join("");
+    }
+
+    if (!state.bills.length) {
+      billList.innerHTML = '<div class="empty">No bills yet. Add the month\'s bills below, or tap Save First above.</div>';
+    } else {
+      var sorted = state.bills.slice().sort(function(a,b){
+        var da = a.due ? parseInt(a.due, 10) : 99, db = b.due ? parseInt(b.due, 10) : 99;
+        return da - db;
+      });
+      billList.innerHTML = sorted.map(function(b){
+        var meta = [];
+        if (b.due) meta.push("Due the " + ordinal(parseInt(b.due, 10)));
+        return '<div class="rowline' + (b.paid ? ' is-paid' : '') + '"><div class="grow"><span class="nm">' + esc(b.name) + '</span>' +
+          (b.save ? '<span class="tag">SAVE FIRST</span>' : '<span class="cat">' + esc(b.cat || "Other") + '</span>') +
+          (meta.length ? '<div class="meta">' + meta.join(" · ") + '</div>' : '') + '</div>' +
+          '<span class="amt">' + fmt(b.cents) + '</span>' +
+          '<button class="paid-toggle' + (b.paid ? ' on' : '') + '" data-paid="' + b.id + '">' + (b.paid ? 'Paid' : 'Mark paid') + '</button>' +
+          '<button class="icon-btn" data-del-bill="' + b.id + '" title="Remove bill" aria-label="Remove bill">&times;</button></div>';
+      }).join("");
+    }
+
+    var sel = $("saveFund");
+    var cur = sel.value;
+    sel.innerHTML = '<option value="">General savings</option>' + state.funds.map(function(f){
+      return '<option value="' + f.id + '">' + esc(f.name) + '</option>';
+    }).join("");
+    sel.value = cur;
+
+    if (!state.funds.length) {
+      fundList.innerHTML = '<div class="empty">No sinking funds yet. Christmas is a good first one.</div>';
+    } else {
+      fundList.innerHTML = state.funds.map(function(f){
+        var pct = f.target > 0 ? Math.min(100, Math.round(f.saved / f.target * 100)) : 0;
+        var monthly = fundMonthly(f);
+        var d = f.date ? new Date(f.date + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
+        return '<div class="rowline"><div class="grow"><span class="nm">' + esc(f.name) + '</span>' +
+          '<div class="meta">' + fmt(f.saved) + ' saved of ' + fmt(f.target) + (d ? ' · needed by ' + d : '') +
+          (f.target > f.saved && monthly ? ' · set aside <b>' + fmt(monthly) + '</b> this month' : '') +
+          (f.target <= f.saved ? ' · fully funded' : '') + '</div>' +
+          '<div class="fund-progress"><div style="width:' + pct + '%"></div></div></div>' +
+          '<button class="btn small" data-add-fund="' + f.id + '">Add money</button>' +
+          '<button class="icon-btn" data-del-fund="' + f.id + '" title="Remove fund" aria-label="Remove fund">&times;</button></div>';
+      }).join("");
+    }
+
+    var t = totals();
+    $("leftOver").textContent = fmt(t.leftOver);
+    $("leftOver").className = "big" + (t.leftOver < 0 ? " neg" : "");
+    $("sumIncome").textContent = fmt0(t.income);
+    $("sumSave").textContent = fmt0(t.saveFirst);
+    $("sumBills").textContent = fmt0(t.billsTotal);
+    $("sumFunds").textContent = fmt0(t.fundsMonthly);
+    var assignedTotal = t.saveFirst + t.billsTotal;
+    var pctPaid = assignedTotal > 0 ? Math.round(t.paid / assignedTotal * 100) : 0;
+    $("paidBar").style.width = pctPaid + "%";
+    $("paidCap").textContent = "Bills paid so far: " + fmt(t.paid) + " of " + fmt(assignedTotal);
+    $("totBills").textContent = fmt(t.billsTotal);
+    $("totPaid").textContent = fmt(t.paid);
+    $("totDue").textContent = fmt(t.due);
+
+    var n = Math.max(1, state.paychecks.length);
+    var perCheck = Math.ceil(t.billsTotal / n);
+    var perWeek = Math.ceil(t.billsTotal / 4.33);
+    $("setAsideCheck").textContent = fmt(perCheck);
+    $("setAsideWeek").textContent = fmt(perWeek) + " a week";
+    if (t.billsTotal > 0) {
+      $("setAsideText").innerHTML = "Your bills this month total <b>" + fmt(t.billsTotal) + "</b>. Hold back <b>" + fmt(perCheck) + "</b> from each paycheck (" + n + (n === 1 ? " paycheck" : " paychecks") + " this month) and every bill is covered when it comes due. That works out to about <b>" + fmt(perWeek) + " a week</b>.";
+    }
+    save();
+  }
+  function ordinal(n){
+    var s = ["th","st","nd","rd"], v = n % 100;
+    return n + (s[(v - 20) % 10] || s[v] || s[0]);
+  }
+  function esc(s){
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  $("monthName").addEventListener("change", function(){
+    state.month = this.value.trim(); render();
+  });
+
+  $("paycheckForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var cents = toCents($("pcAmount").value);
+    if (cents <= 0) { $("pcAmount").focus(); return; }
+    state.paychecks.push({ id: uid(), label: $("pcLabel").value.trim() || "Paycheck", date: $("pcDate").value || "", cents: cents });
+    $("pcLabel").value = ""; $("pcAmount").value = "";
+    render();
+  });
+
+  $("billForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var cents = toCents($("billAmount").value);
+    var name = $("billName").value.trim();
+    if (!name) { $("billName").focus(); return; }
+    if (cents <= 0) { $("billAmount").focus(); return; }
+    state.bills.push({ id: uid(), name: name, cents: cents, due: $("billDue").value || "", cat: $("billCat").value, paid: false, save: false, fundId: "" });
+    $("billName").value = ""; $("billAmount").value = ""; $("billDue").value = "";
+    render();
+  });
+
+  $("saveForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var cents = toCents($("saveAmount").value);
+    if (cents <= 0) { $("saveAmount").focus(); return; }
+    addSave(cents, $("saveFund").value || "");
+    $("saveAmount").value = "";
+  });
+  $("saveChips").addEventListener("click", function(e){
+    var b = e.target.closest("[data-amt],[data-pct]");
+    if (!b) return;
+    if (b.hasAttribute("data-amt")) $("saveAmount").value = b.getAttribute("data-amt");
+    else {
+      var t = totals();
+      $("saveAmount").value = (Math.round(t.income * 0.10) / 100).toFixed(2);
+    }
+    $("saveAmount").focus();
+  });
+  function addSave(cents, fundId){
+    var fund = null;
+    state.funds.forEach(function(f){ if (f.id === fundId) fund = f; });
+    state.bills.push({ id: uid(), name: fund ? ("Save first: " + fund.name) : "Save first", cents: cents, due: "", cat: "Other", paid: false, save: true, fundId: fundId || "" });
+    if (fund) fund.saved += cents;
+    render();
+  }
+
+  $("fundForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var target = toCents($("fundTarget").value);
+    var name = $("fundName").value.trim();
+    if (!name) { $("fundName").focus(); return; }
+    if (target <= 0) { $("fundTarget").focus(); return; }
+    state.funds.push({ id: uid(), name: name, saved: 0, target: target, date: $("fundDate").value || "" });
+    $("fundName").value = ""; $("fundTarget").value = ""; $("fundDate").value = "";
+    render();
+  });
+
+  document.addEventListener("click", function(e){
+    var delPc = e.target.closest("[data-del-pc]");
+    if (delPc) {
+      var id = delPc.getAttribute("data-del-pc");
+      state.paychecks = state.paychecks.filter(function(p){ return p.id !== id; });
+      render(); return;
+    }
+    var paidBtn = e.target.closest("[data-paid]");
+    if (paidBtn) {
+      var bid = paidBtn.getAttribute("data-paid");
+      state.bills.forEach(function(b){ if (b.id === bid) b.paid = !b.paid; });
+      render(); return;
+    }
+    var delBill = e.target.closest("[data-del-bill]");
+    if (delBill) {
+      var did = delBill.getAttribute("data-del-bill");
+      state.bills = state.bills.filter(function(b){
+        if (b.id === did && b.save && b.fundId) {
+          state.funds.forEach(function(f){ if (f.id === b.fundId) f.saved = Math.max(0, f.saved - b.cents); });
+        }
+        return b.id !== did;
+      });
+      render(); return;
+    }
+    var addFund = e.target.closest("[data-add-fund]");
+    if (addFund) {
+      var fid = addFund.getAttribute("data-add-fund");
+      var fund = null;
+      state.funds.forEach(function(f){ if (f.id === fid) fund = f; });
+      if (fund) {
+        var ans = window.prompt("Add how much to " + fund.name + "? ($)", "25");
+        if (ans !== null) {
+          var cents = toCents(ans);
+          if (cents > 0) { fund.saved += cents; render(); }
+        }
+      }
+      return;
+    }
+    var delFund = e.target.closest("[data-del-fund]");
+    if (delFund) {
+      var fdid = delFund.getAttribute("data-del-fund");
+      state.funds = state.funds.filter(function(f){ return f.id !== fdid; });
+      state.bills.forEach(function(b){ if (b.fundId === fdid) b.fundId = ""; });
+      render(); return;
+    }
+  });
+
+  $("wipeBtn").addEventListener("click", function(){
+    if (window.confirm("Clear this month and start over? This removes every paycheck, bill, and sinking fund saved in this browser.")) {
+      try { localStorage.removeItem(KEY); } catch(e){}
+      state = load();
+      render();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Discover your money personality with ten fun questions from LissasPrints. Five personalities, just for fun." />
+<link rel="canonical" href="https://lissasprints.com/money-personality-quiz.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LissasPrints" />
+<meta property="og:title" content="What’s Your Money Personality?" />
+<meta property="og:description" content="Ten questions, five personalities, just for fun. Discover your money personality and share your illustrated result card." />
+<meta property="og:url" content="https://lissasprints.com/money-personality-quiz.html" />
+<meta property="og:image" content="https://lissasprints.com/assets/og-money-quiz.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What’s Your Money Personality?" />
+<meta name="twitter:description" content="Ten questions, five personalities, just for fun. Discover your money personality and share your illustrated result card." />
+<meta name="twitter:image" content="https://lissasprints.com/assets/og-money-quiz.jpg" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<title>What’s Your Money Personality? | LissasPrints</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZSR5CQ5RC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZSR5CQ5RC');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light;
+    --bg:#FAF5EC;
+    --surface:#F1E7D3;
+    --surface-2:#EAE0C8;
+    --ink:#43302A;
+    --ink-soft:#75604F;
+    --line:#D8C9AE;
+    --teal:#7C8A64;
+    --teal-deep:#5F6F4B;
+    --teal-band:#5C6B47;
+    --coral:#B0824F;
+    --coral-soft:#EAE0C8;
+    --sun:#B0824F;
+    --sun-soft:#F1E7D3;
+    --green:#5F6F4B;
+    --radius:14px;
+    --shadow:0 2px 6px rgba(32,28,40,.07),0 14px 34px -18px rgba(32,28,40,.25);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#FAF5EC;
+      --surface:#F1E7D3;
+      --surface-2:#EAE0C8;
+      --ink:#43302A;
+      --ink-soft:#75604F;
+      --line:#D8C9AE;
+      --teal:#7C8A64;
+      --teal-deep:#5F6F4B;
+      --teal-band:#5C6B47;
+      --coral:#B0824F;
+      --coral-soft:#EAE0C8;
+      --sun:#B0824F;
+      --sun-soft:#F1E7D3;
+      --green:#5F6F4B;
+      --shadow:0 2px 6px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.disp{font-family:"Archivo",system-ui,sans-serif;line-height:1.12;margin:0}
+  img{max-width:100%;display:block}
+  a{color:var(--teal-deep)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;background:var(--bg);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+  .salebar{background:var(--teal-band);color:#F2FBFB;text-align:center;padding:9px 16px;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px}
+  .salebar strong{color:var(--sun)}
+  .brand img{height:34px;width:auto}
+  .brand .logo-dark{display:none}
+  @media (prefers-color-scheme: dark){
+    .brand .logo-light{display:none}
+    .brand .logo-dark{display:block}
+  }
+  .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15.5px}
+  .nav a:hover{color:var(--teal)}
+  /* Quizzes dropdown */
+  .navdrop{position:relative}
+  .navdrop-btn{background:none;border:0;padding:0;font-family:inherit;font-weight:700;font-size:15.5px;color:var(--ink);cursor:pointer}
+  .navdrop-btn:hover{color:var(--teal)}
+  .navdrop-menu{position:absolute;top:calc(100% + 10px);left:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:8px;min-width:220px;display:none;flex-direction:column;z-index:60}
+  .navdrop:hover .navdrop-menu,.navdrop:focus-within .navdrop-menu{display:flex}
+  .navdrop.open .navdrop-menu{display:flex}
+  .navdrop.closed .navdrop-menu{display:none}
+  .nav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+  .nav .navdrop-menu a:hover{background:var(--surface)}
+  @media (max-width:760px){ .navdrop{display:none} }
+  .pagenav .navdrop{display:block}
+  .pagenav .navdrop-btn{font-family:"Archivo",sans-serif;font-size:15px}
+  .pagenav .navdrop-menu{left:auto;right:0}
+  .pagenav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+  .pagenav .navdrop-menu a:hover{background:var(--surface)}
+  .btn{
+    display:inline-block;font-family:"Archivo",sans-serif;font-weight:800;
+    text-decoration:none;border-radius:999px;padding:12px 22px;font-size:16px;
+    border:2px solid transparent;cursor:pointer;text-align:center;
+  }
+  .btn-teal{background:var(--teal);color:#FAF5EC}
+  .btn-teal:hover{background:var(--teal-deep);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn-teal:hover{color:#FAF5EC} }
+  .btn-ink{background:var(--ink);color:var(--bg)}
+  .btn-coral{background:var(--coral);color:#fff}
+  .btn-coral:hover{background:#96693F;color:#fff}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-sm{padding:9px 18px;font-size:15px}
+  .btn-shop{white-space:nowrap}
+  @media (max-width:760px){ .nav a:not(.btn){display:none} .brand img{height:29px} }
+
+  /* ---------- hero ---------- */
+  .hero{padding:52px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr} }
+  .hero h1{font-size:clamp(34px,5.2vw,52px);font-weight:900;letter-spacing:-.01em}
+  .hero h1 .hl{color:var(--teal)}
+  .hero p.lede{font-size:19.5px;color:var(--ink-soft);margin:18px 0 26px;max-width:34em}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .hero-note{margin-top:16px;font-size:15px;color:var(--ink-soft)}
+  .freebie{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px;position:relative;
+  }
+  .freebie img{border-radius:9px;width:100%}
+  .freebie-tag{
+    position:absolute;top:-14px;right:18px;background:var(--coral);color:#fff;
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:14.5px;
+    padding:7px 14px;border-radius:999px;transform:rotate(2deg);
+  }
+  .freebie-body{padding:16px 4px 4px}
+  .freebie-body h2{font-size:22px;font-weight:800}
+  .freebie-body p{color:var(--ink-soft);margin:8px 0 16px}
+  #worksheet-form .ml-form-embedContent{display:none}
+  #worksheet-form #mlb2-47741879.ml-form-embedContainer .ml-form-embedWrapper{background:transparent}
+  #worksheet-form #mlb2-47741879.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody{padding:4px 0 0}
+  #worksheet-form #mlb2-47741879.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background-color:var(--teal) !important}
+  .facts{
+    display:flex;flex-wrap:wrap;gap:10px 26px;margin:44px 0 6px;padding:18px 0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:15.5px;
+  }
+  .facts span{display:flex;align-items:center;gap:9px}
+  .facts i{width:9px;height:9px;border-radius:50%;background:var(--teal);flex:none}
+  .facts span:nth-child(2) i{background:var(--coral)}
+  .facts span:nth-child(3) i{background:var(--sun)}
+  .facts span:nth-child(4) i{background:var(--green)}
+
+  /* ---------- sections ---------- */
+  section{padding:58px 0}
+  .sec-head{max-width:44em;margin-bottom:28px}
+  .sec-head h2{font-size:clamp(27px,3.6vw,36px);font-weight:900}
+  .sec-head p{color:var(--ink-soft);font-size:18px;margin:10px 0 0}
+  .band-teal{background:var(--teal-band);color:#FAF5EC}
+  .band-teal .sec-head p{color:#CDE8EA}
+  .band-sun{background:var(--sun-soft)}
+
+  /* ---------- shop ---------- */
+  .shop-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:14.5px;
+    padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);
+    background:var(--surface);color:var(--ink);cursor:pointer;
+  }
+  .chip:hover{border-color:var(--teal)}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .search{
+    margin-left:auto;flex:1 1 220px;max-width:330px;
+    font:inherit;font-size:16px;padding:11px 16px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
+  }
+  .search:focus{outline:2px solid var(--teal);outline-offset:1px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:20px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(32,28,40,.05);
+  }
+  .card img{width:100%;height:auto;object-fit:contain}
+  .cover-frame{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:var(--surface-2)}
+  .cover-frame::before{content:"";position:absolute;inset:-24px;background-image:var(--coverbg);background-size:cover;background-position:center;filter:blur(18px) saturate(1.15)}
+  .cover-frame img{width:100%;height:100%;object-fit:contain;position:relative;display:block}
+  .card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card-cat{font-family:"Archivo",sans-serif;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+  .card h3{font-size:18.5px;font-weight:800;line-height:1.25}
+  .card p{margin:0;color:var(--ink-soft);font-size:15.5px;flex:1}
+  .card-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px}
+  .price{font-family:"Archivo",sans-serif;font-weight:900;font-size:21px}
+  .sizes{font-size:13.5px;color:var(--ink-soft)}
+  .card .btn{margin-top:10px}
+  .noresults{display:none;padding:34px;text-align:center;color:var(--ink-soft);border:1.5px dashed var(--line);border-radius:var(--radius)}
+  .also-etsy{margin-top:26px;color:var(--ink-soft);font-size:16px}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:820px){ .steps{grid-template-columns:1fr} }
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .step b.num{
+    display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;
+    background:var(--sun);color:#43302A;font-family:"Archivo",sans-serif;font-weight:900;font-size:18px;margin-bottom:12px;
+  }
+  .step h3{font-size:19px;font-weight:800;margin-bottom:6px}
+  .step p{margin:0;color:var(--ink-soft)}
+
+  /* ---------- services / feature splits ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media (max-width:880px){ .split{grid-template-columns:1fr} }
+  .split img.frame{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+  .split h2{font-size:clamp(26px,3.4vw,34px);font-weight:900}
+  .split p{color:var(--ink-soft);font-size:17.5px}
+  .band-teal .split p{color:#D7EEEF}
+  .ticks{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
+  .ticks li{padding-left:30px;position:relative;font-size:16.5px}
+  .ticks li::before{
+    content:"";position:absolute;left:0;top:3px;width:19px;height:19px;border-radius:50%;
+    background:var(--teal);
+    -webkit-mask:none;
+  }
+  .ticks li::after{
+    content:"";position:absolute;left:6.5px;top:7.5px;width:6px;height:9px;
+    border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(42deg);
+  }
+  .band-teal .ticks li::before{background:var(--sun)}
+  .band-teal .ticks li::after{border-color:#43302A}
+  .price-line{font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;margin:0 0 14px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){ .duo{grid-template-columns:1fr} }
+  .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .svc-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .svc-body h3{font-size:21px;font-weight:800}
+  .svc-body p{margin:0;color:var(--ink-soft);flex:1}
+  .svc-body .btn{align-self:flex-start;margin-top:8px}
+
+  /* ---------- blurred cover fill beyond the cards ---------- */
+  .freebie .cover-frame{border-radius:9px}
+  .svc .cover-frame{border-radius:0}
+  .svc .cover-frame img{aspect-ratio:auto;height:100%;object-fit:contain}
+  .cover-frame.frame-mat{border-radius:var(--radius);box-shadow:var(--shadow);padding:5.5%}
+  .cover-frame.frame-mat img{object-fit:contain;box-shadow:0 2px 12px rgba(32,28,40,.22)}
+
+  /* ---------- things I use ---------- */
+  .use-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .use-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .use-group h3{font-size:18px;font-weight:800;margin-bottom:12px;color:var(--teal-deep)}
+  @media (prefers-color-scheme: dark){ .use-group h3{color:var(--teal)} }
+  .use-group ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+  .use-group li{font-size:15.5px;color:var(--ink-soft)}
+  .use-group li b{color:var(--ink);display:block;font-size:16px}
+  .use-group a{font-weight:700;font-size:14.5px;text-decoration:none}
+  .use-group a:hover{text-decoration:underline}
+  .disclosure{
+    margin-top:22px;font-size:14.5px;color:var(--ink-soft);
+    background:var(--surface-2);border-radius:var(--radius);padding:16px 20px;
+  }
+
+  /* ---------- blog / group / about ---------- */
+  .blog-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){ .blog-grid{grid-template-columns:1fr} }
+  .post{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .post .date{font-family:"Archivo",sans-serif;font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral)}
+  .post h3{font-size:22px;font-weight:800;margin:8px 0 10px}
+  .post p{color:var(--ink-soft);margin:0 0 18px}
+  .group-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;box-shadow:var(--shadow);
+  }
+  @media (max-width:700px){ .group-card{grid-template-columns:1fr} }
+  .group-card img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+  .group-card h3{font-size:24px;font-weight:900;margin-bottom:8px}
+  .group-card p{color:var(--ink-soft);margin:0 0 18px;max-width:46em}
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  @media (max-width:880px){ .about-grid{grid-template-columns:1fr} }
+  .about-photo{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+  .about-grid h2{font-size:clamp(26px,3.4vw,34px);font-weight:900;margin-bottom:14px}
+  .about-grid p{color:var(--ink-soft);font-size:17.5px}
+  .channels{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+  .channels a{
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:14.5px;text-decoration:none;
+    border:1.5px solid var(--line);border-radius:999px;padding:8px 15px;color:var(--ink);background:var(--surface);
+  }
+  .channels a:hover{border-color:var(--teal);color:var(--teal)}
+
+  footer{border-top:1px solid var(--line);padding:38px 0 46px;margin-top:10px}
+  .foot{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:flex-start;justify-content:space-between}
+  .foot img{height:30px;width:auto}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+  .foot nav a{color:var(--ink-soft);text-decoration:none;font-weight:700;font-size:15px}
+  .foot nav a:hover{color:var(--teal)}
+  .foot small{display:block;width:100%;color:var(--ink-soft);font-size:13.5px;margin-top:8px}
+
+  .nav a.cur{color:var(--teal)}
+  .pagenav{display:none}
+  @media (max-width:760px){
+    .pagenav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:12px;border-top:1px solid var(--line)}
+    .pagenav a{color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px}
+    .pagenav a.cur{color:var(--teal)}
+  }
+  .feat-more{margin-top:26px}
+
+  .brand{text-decoration:none}
+  .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--ink);line-height:1;white-space:nowrap}
+  .brand-text .p{color:var(--teal)}
+  .foot .brand-text{font-size:27px}
+  @media (max-width:760px){ .brand-text{font-size:26px} }
+  .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
+  .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
+</style>
+<style>
+  /* What\u2019s Your Money Personality? quiz: design supplied by Melissa (Dec 2, 2026), scoped to .quizwrap and #app so the site chrome is untouched */
+  .quizwrap{background:#eee0c9;background-image:radial-gradient(ellipse at top left,#c4c6a2 0,transparent 32%),repeating-linear-gradient(110deg,#ffffff10 0 1px,transparent 1px 5px);padding:22px 16px 48px;color:#482d20;font:17px/1.5 Georgia,serif}
+  .money-main{max-width:680px;margin:0 auto}
+  .quiz-mast{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#56321f}
+  .quiz-mast span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  #app, #app *{box-sizing:border-box}
+  #app{position:relative;background:#f7ebd5;padding:clamp(20px,5vw,40px);border:1px solid #c8ae88;box-shadow:0 8px 24px #63472c33;border-radius:5px;background-image:repeating-linear-gradient(0deg,#9c744907 0 1px,transparent 1px 4px);color:#482d20;font:17px/1.5 Georgia,serif}
+  #app:before{content:'';position:absolute;inset:8px;border:1px dashed #b89a72;pointer-events:none}
+  #app h1,#app h2{font-family:Georgia,serif;line-height:1.15;margin:18px 0}
+  #app h1{font-size:clamp(34px,7vw,55px);text-align:center;font-style:italic}
+  #app h2{font-size:clamp(25px,5vw,34px)}
+  #app small{letter-spacing:2px;font:bold 12px system-ui;display:block;text-align:center}
+  #app button{display:block;width:100%;min-height:48px;padding:16px;margin:12px 0;border:1px solid #bca17b;border-radius:9px;background:#fff3dc;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 3px 4px #72522b14}
+  #app button:hover,#app button:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
+  #app button.primary{background:#59623b;color:#fff9ed;text-align:center;font-weight:bold;border-color:#46502e}
+  #app #answers button:before{content:'\u25cb';margin-right:12px}
+  #app a{color:inherit}
+  #app .center{text-align:center}
+  #app .ribbon{background:#e9d2ad;padding:10px;text-align:center;border-block:1px solid #c5a47b}
+  #app .dots{display:flex;justify-content:center;gap:7px;margin:18px 0}
+  #app .dots span{width:clamp(13px,3vw,20px);aspect-ratio:1;border:1px solid #9d8b6a;border-radius:50%}
+  #app .dots .done{background:#59623b}
+  #app .hero,#app canvas{display:block;width:100%;height:auto;border:1px solid #c5a47b;margin:16px auto}
+  #app .actions button{text-align:center}
+  #app #status{font-size:14px;overflow-wrap:anywhere}
+  #app button:disabled{opacity:.45;cursor:default}
+  #app .sharerow{margin-top:20px}
+  #app .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+  #app .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
+  #app .sharerow a:hover,#app .sharerow a:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
+  .quiz-foot{font:12px/1.6 system-ui;color:#735b47;text-align:center;margin:24px 8px}
+  @media(max-width:400px){.quiz-mast{font-size:30px}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
+    </nav>
+  </div>
+  <nav class="pagenav wrap" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+  </nav>
+</header>
+<div class="salebar">50% off all printables. Use code <strong>PRINTABLES50</strong> at checkout.</div>
+
+<main>
+  <section class="quizwrap">
+    <div class="money-main">
+      <div class="quiz-mast">LissasPrints<span>Caring about your mind and your money</span></div>
+      <article id="app" aria-live="polite"><div class="center"><small>THE MONEY EDITION \u00b7 10 QUESTIONS</small><h1>What's Your <span style="color:#59623b">Money</span> Personality?</h1><p class="ribbon">Your bank account has stories to tell.</p><img class="hero" alt="Vintage budgeting journal and savings illustration" src="assets/money-art-0.jpg"><p>Five personalities. Ten quick questions. A little financial self-discovery, just for fun.</p><button class="primary" id="start">Take the quiz \u2192</button><p>Free \u00b7 No email needed \u00b7 Unlimited retakes</p></div></article>
+      <p class="quiz-foot">Just for fun, not a financial assessment. No answers are sent or stored by this quiz.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="index.html#free">Free plan</a>
+      <a href="index.html#turo">Turo pack</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ &amp; Policies</a>
+    </nav>
+    <p class="slogan">Caring for your mind and money in everyday life</p>
+    <small>© 2026 LissasPrints · Wellsburg, West Virginia. Digital planners are instant-download files. Paperback journals are printed to order; see each listing for shipping details. As an Amazon Associate I earn from qualifying purchases.</small>
+  </div>
+</footer>
+<script src="https://app.lemonsqueezy.com/js/lemon.js" defer></script>
+<script>
+const bank=[["It's payday! What's your first move?", "Pay rent or mortgage, update my spreadsheet and give every dollar a job.", "Save first, then cover my bills.", "Buy myself something nice after working so hard.", "Buy a new outfit. Payday is practically a holiday.", "Pay the rent and worry about the rest later."], ["You unexpectedly receive $500. What are you doing with it?", "Updating my budget and giving every dollar a job.", "Straight into savings. You never know what's around the corner.", "Treating myself. I've had a rough week and deserve something nice.", "Shopping spree! It's practically free money.", "Leaving it in checking and figuring it out later."], ["What's your first reaction when you see a 70% off sale?", "Check the budget before deciding.", "Only buy if I truly need it.", "A little treat would brighten my day.", "Add to cart before it disappears.", "Scroll past the price and decide later."], ["How often do you check your bank account?", "Every day; the spreadsheet must be current.", "Regularly, to make sure savings are on track.", "More often when I'm feeling worried.", "Mostly when I'm about to buy something.", "Whenever I can no longer avoid it."], ["You're having a terrible day. What's your go-to pick-me-up?", "A planned treat from my fun-money category.", "A free walk or something I already own.", "Retail therapy, with a side of coffee.", "Order something fun because why not?", "Distract myself and avoid thinking about the cost."], ["Friends invite you out, but your entertainment budget is spent. What do you do?", "Suggest a cheaper plan or rearrange my categories.", "Invite them over instead.", "Go along if I really need the company.", "Go! I'll deal with the bill later.", "Say maybe and avoid checking my balance."], ["How do you feel about credit cards?", "Track purchases and payment dates carefully.", "Use them sparingly and aim to pay in full.", "Tempting when I need a little comfort.", "A convenient way to buy what I want now.", "I would rather not open the statement."], ["How do you approach your savings account?", "I track goals and transfers in detail.", "I love putting away whatever I can.", "I save, but sometimes dip in for a mood boost.", "It's hard to save when there's so much to enjoy.", "I keep meaning to check it."], ["You find $20 in an old coat pocket. What happens next?", "Record it and assign it a purpose.", "Add it to my savings jar.", "Buy a little something to make me smile.", "Spend it before I lose it again.", "Leave it in the pocket until next time."], ["How do you prepare financially for the holidays?", "Make a gift spreadsheet with a spending cap.", "Put money aside throughout the year.", "Buy meaningful gifts, sometimes getting carried away.", "Shop as soon as I see something exciting.", "Put it off until the holidays arrive."], ["Your car unexpectedly needs a $600 repair. How do you react?", "Rework my budget and compare quotes.", "Check what I have set aside for emergencies.", "Feel stressed and seek a little comfort afterward.", "Wish I hadn't spent so much on other things.", "Put off looking at the estimate for a bit."], ["What's your relationship with Amazon?", "My purchases have a category in my budget.", "I compare prices and buy essentials.", "My cart grows when my mood drops.", "The delivery driver practically knows my schedule.", "I try not to look at my order history."], ["How do you manage subscriptions?", "A tracker with prices and renewal dates.", "Keep only the ones I use regularly.", "Keep the ones that bring me comfort.", "Sign up whenever something looks interesting.", "I genuinely don't know how many I have."], ["What does your grocery trip look like?", "A list, a budget and a running total.", "Compare unit prices and stock up on essentials.", "A few comfort snacks find their way into the cart.", "Go in for milk, leave with a feast.", "Grab what I need without checking the total until checkout."], ["How do you feel the night before payday?", "My next paycheck already has a plan.", "Excited to make another savings transfer.", "Ready for a little reward after a long week.", "Already browsing things to buy.", "Relieved I can stop worrying about my balance for a minute."], ["What happens when you receive a tax refund?", "Divide it among my planned goals and bills.", "Save as much as possible.", "Buy something meaningful I've been wanting.", "Time for a major shopping trip.", "Let it sit while I decide what to do."], ["Someone asks to borrow money. What's your response?", "Check whether I can afford it and agree on terms.", "Protect my own essentials and savings first.", "I want to help because I care about them.", "Sure, if I have the cash right now.", "Avoid the conversation until I know what to say."], ["How do you decide whether you can afford something?", "Consult my budget, including upcoming expenses.", "Ask whether it is worth delaying a savings goal.", "Ask whether it will make me feel better.", "If the money is there, it's affordable.", "I try not to think too hard about it."], ["What's your biggest financial weakness?", "Spending more time tracking than actually deciding.", "Feeling guilty about spending even when I can afford it.", "Buying things to change my mood.", "Wanting everything right now.", "Putting money tasks off."], ["You're planning a vacation. Where do you start?", "Build a budget for every part of the trip.", "Save toward it before booking.", "Choose somewhere that feels like a much-needed escape.", "Book the exciting stuff first.", "Avoid the numbers until the trip gets closer."], ["How do you feel about spending money on yourself?", "Great when it's in the plan.", "I think carefully before treating myself.", "It can feel like a little act of self-care.", "Life is short; enjoy it.", "I would rather not think about the total."], ["You receive a raise at work. What changes?", "Update my budget and allocate the extra.", "Increase my savings if I can.", "Allow myself a few more comforts.", "Upgrade my lifestyle immediately.", "Enjoy the extra breathing room without a plan."], ["What happens when you go into Target for one thing?", "Stick to my list and spending limit.", "Buy the one thing, preferably on sale.", "Add something cozy because I've earned it.", "Somehow I need a cart now.", "Avoid checking the receipt afterward."], ["How do you handle unexpected bills?", "Adjust my budget and schedule the payment.", "Use my emergency savings if available.", "Feel overwhelmed and seek a comforting distraction.", "Pay it and wish I had more left for fun.", "Leave it unopened until I feel ready."], ["What's your relationship with budgeting?", "I love a good spreadsheet.", "It's a tool to help me save.", "I try, but my feelings sometimes change the plan.", "Budgets tend to get in the way of spontaneous fun.", "I keep promising myself I'll start."], ["What does financial freedom look like to you?", "Knowing exactly where my money goes.", "Having a comfortable cushion for the future.", "Being able to enjoy life without money guilt.", "Being able to buy what I want.", "Not feeling anxious every time money comes up."], ["If your bank account could talk, what would it say?", "She has a spreadsheet for everything.", "I've never felt safer.", "We need to talk about those little treats.", "We barely had time to say hello!", "Remember me? It's been a while."], ["You have money left over at the end of the month. What happens to it?", "Give it a job in next month's budget.", "Move it into savings.", "Celebrate with a small treat.", "Spend it while I can.", "Leave it there and decide later."], ["Something has been in your online cart for a week. What's stopping you?", "Waiting for the budget to allow it.", "Deciding whether I actually need it.", "Waiting for a day when it feels like the perfect treat.", "Honestly, I'm surprised I haven't bought it yet.", "I don't want to look at my balance."], ["How do you feel when someone says, “We need to talk about money”?", "Excellent, I can bring my spreadsheet.", "I hope we can make a plan for the future.", "I worry the conversation will feel personal.", "I hope nobody asks about my latest purchases.", "Suddenly I have something else to do."], ["You're offered a buy now, pay later option. What's your reaction?", "Check the total cost and payment schedule.", "I'd rather save up and pay once.", "Tempting if it's something that would cheer me up.", "Wonderful, I can get it today.", "I don't want to think about future payments."], ["What's your biggest temptation when scrolling social media?", "A new budgeting tool with beautiful charts.", "A deal on something I already need.", "Cozy things that promise a better mood.", "All the shiny new products.", "Scrolling past anything about managing money."], ["How do you handle buying birthday gifts?", "Set a gift budget and keep a list.", "Shop ahead and look for good value.", "Choose sentimental gifts, even if I get carried away.", "Buy all the fun things I see.", "Leave it until the last minute."], ["You spot a forgotten subscription charge. What do you do?", "Update my tracker and cancel if it's unnecessary.", "Cancel it and put the money toward savings.", "Keep it if it gives me comfort.", "Maybe keep it; I might use it again.", "Close the app and promise to deal with it later."], ["What's your relationship with coupons and discount codes?", "Track discounts against my planned purchases.", "Use them to spend less on essentials.", "Use them to justify an occasional treat.", "A discount is practically an invitation to shop.", "I forget to use them until after checkout."], ["Someone compliments your outfit. What's your response?", "Thanks! It came out of my clothing budget.", "Thanks! I got a great deal.", "Thanks! It always makes me feel good.", "Thanks! I just bought three more things like it.", "Thanks! Please don't ask what it cost."], ["How do you decide when to replace something you own?", "Plan for replacement in my budget.", "Use it until it no longer works.", "Replace it when a fresh start feels good.", "When I see a newer version I love.", "When I can no longer put it off."], ["What would you do on a completely free weekend?", "Plan a fun day within my budget.", "Enjoy free activities and save the rest.", "Treat myself to something comforting.", "Go shopping and see where the day takes me.", "Relax and leave the financial admin for another day."], ["Which financial habit would your friends tease you about?", "My color-coded spreadsheets.", "My talent for finding a cheaper option.", "My “I deserve it” purchases.", "My packages arriving almost daily.", "My unopened financial emails."], ["What would your bank account's New Year's resolution be?", "Give every dollar a purpose.", "Grow a little more each month.", "Find comfort without always spending.", "Survive until the next payday.", "Finally get some attention."]];const results=[["The Spreadsheet Queen", "Every dollar has a job. And probably its own tab.", "You love a plan, a tracker and knowing where your money goes. Your strength is turning intentions into organized action.", "Leave a little room in your plan for spontaneity.", "#59623b", "#dce2c4"], ["The Savvy Saver", "My savings account is my love language.", "You enjoy making money stretch and building a cushion for future goals. Your strength is patience and resourcefulness.", "Make room for a small, guilt-free treat when your budget allows.", "#8a632f", "#f2dfad"], ["The Emotional Spender", "My cart understands me.", "You connect spending with feelings, celebrations and comfort. Your strength is noticing the little things that bring joy.", "Try a short pause before a purchase and see what you really need.", "#9b4c52", "#efd0ce"], ["The Spendthrift", "My paycheck and I barely had time to say hello.", "You enjoy new experiences and spontaneous finds. Your strength is enthusiasm and making the most of the moment.", "Set aside a fun-money amount so spontaneity has a place in your plan.", "#9b4c2e", "#edc5a9"], ["The Financial Avoider", "I will deal with it later. Probably.", "Money tasks can feel overwhelming or simply unappealing. Your strength is knowing when you need breathing room.", "Try one five-minute money check-in each week.", "#67537c", "#ded3e9"]];const art=['assets/money-art-0.jpg','assets/money-art-1.jpg','assets/money-art-2.jpg','assets/money-art-3.jpg','assets/money-art-4.jpg','assets/money-art-5.jpg'];
+const app=document.querySelector('#app');let round=[],answers=[],i=0,last=[];const shuffle=a=>{a=[...a];for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a};
+function intro(){app.innerHTML=`<div class="center"><small>THE MONEY EDITION · 10 QUESTIONS</small><h1>What's Your <span style="color:#59623b">Money</span> Personality?</h1><p class="ribbon">Your bank account has stories to tell.</p><img class="hero" alt="Vintage budgeting journal and savings illustration" src="${art[0]}"><p>Five personalities. Ten quick questions. A little financial self-discovery, just for fun.</p><button class="primary" id="start">Take the quiz →</button><p>Free · No email needed · Unlimited retakes</p></div>`;app.querySelector('#start').onclick=start}
+function start(){let fresh=shuffle(bank.filter(q=>!last.includes(q)));round=fresh.slice(0,10);last=round;answers=[];i=0;question()}
+function question(){let q=round[i];app.innerHTML=`<div class="dots" aria-hidden="true">${Array.from({length:10},(_,j)=>`<span class="${j<=i?'done':''}"></span>`).join('')}</div><small>QUESTION ${i+1} OF 10</small><h2 tabindex="-1" id="prompt"></h2><div id="answers"></div>`;let h=app.querySelector('#prompt');h.textContent=q[0];for(let k of shuffle([0,1,2,3,4])){let b=document.createElement('button');b.textContent=q[k+1];b.onclick=()=>{answers.push(k);i++;i===10?finish():question()};app.querySelector('#answers').append(b)}h.focus()}
+function score(a){let counts=[0,0,0,0,0];a.forEach(k=>counts[k]++);let max=Math.max(...counts);return {counts,winner:a.find(k=>counts[k]===max),tied:counts.filter(n=>n===max).length>1}}
+function finish(){let s=score(answers),r=results[s.winner];app.innerHTML=`<div class="center"><small>YOUR MONEY PERSONALITY IS...</small><h2 tabindex="-1" style="color:${r[4]}">${r[0]}</h2><p>${r[1]}</p><canvas width="1080" height="1350" aria-label="Shareable ${r[0]} result card"></canvas><p>${r[2]}</p><p><strong>A little tip:</strong> ${r[3]}</p>${s.tied?'<p>You are a blend! Your first matching answer broke the tie.</p>':''}<div class="actions"><button class="primary" id="save" disabled>Save my result image</button><button id="copy">Copy quiz link</button><button id="again">Take again \u21bb</button></div><div class="sharerow"><small>Share your result</small><div class="pills"><a id="shfb" target="_blank" rel="noopener">Facebook</a><a id="shx" target="_blank" rel="noopener">X</a><a id="shpin" target="_blank" rel="noopener">Pinterest</a><a id="shwa" target="_blank" rel="noopener">WhatsApp</a></div></div><p id="status" role="status"></p><a href="https://lissasprints.com/">Explore more at LissasPrints</a></div>`;const c=app.querySelector('canvas'),status=app.querySelector('#status');draw(c,r,s).then(()=>{app.querySelector('#save').disabled=false}).catch(()=>{status.textContent='The result image could not be created.'});app.querySelector('#again').onclick=start;app.querySelector('#save').onclick=()=>{let a=document.createElement('a');a.download='my-money-personality.png';a.href=c.toDataURL('image/png');a.click()};let url='https://lissasprints.com/money-personality-quiz-result-'+s.winner+'.html',msg=`I got ${r[0]} on the What\u2019s Your Money Personality? quiz! What\u2019s yours?`;let eu=encodeURIComponent(url),et=encodeURIComponent(msg),pop=e=>{e.preventDefault();let w=640,h=560;window.open(e.currentTarget.href,'quizshare','width='+w+',height='+h+',left='+Math.max(0,Math.round((screen.width-w)/2))+',top='+Math.max(0,Math.round((screen.height-h)/2)))};let shfb=app.querySelector('#shfb');shfb.href='https://www.facebook.com/sharer/sharer.php?u='+eu+'&quote='+et;shfb.onclick=pop;let shx=app.querySelector('#shx');shx.href='https://twitter.com/intent/tweet?text='+et+'&url='+eu;shx.onclick=pop;let shpin=app.querySelector('#shpin');shpin.href='https://pinterest.com/pin/create/button/?url='+eu+'&media='+encodeURIComponent('https://lissasprints.com/assets/og-money-result-'+s.winner+'.jpg')+'&description='+et;shpin.onclick=pop;let shwa=app.querySelector('#shwa');shwa.href='https://wa.me/?text='+et+'%20'+eu;shwa.onclick=pop;app.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);status.textContent='Quiz link copied.'}catch(e){status.textContent=url}};app.querySelector('h2').focus()}
+async function draw(c,r,s){let x=c.getContext('2d'),w=1080;x.fillStyle='#f7ebd5';x.fillRect(0,0,w,1350);x.strokeStyle=r[4];x.lineWidth=4;x.strokeRect(35,35,1010,1280);x.lineWidth=1;x.strokeRect(48,48,984,1254);x.fillStyle=r[5];x.fillRect(70,76,940,95);x.textAlign='center';function t(v,y,size,color='#482d20',style=''){x.fillStyle=color;x.font=`${style} ${size}px Georgia`;x.fillText(v,w/2,y)}function wrap(v,y,size,width,color,style=''){x.font=`${style} ${size}px Georgia`;let line='';for(let word of v.split(' ')){let n=line?line+' '+word:word;if(x.measureText(n).width>width&&line){t(line,y,size,color,style);y+=size*1.25;line=word}else line=n}if(line)t(line,y,size,color,style);return y+size*1.25}t('LissasPrints · The Money Edition',137,36,r[4],'bold');t('MY MONEY PERSONALITY IS...',224,31,r[4]);wrap(r[0],310,72,920,r[4],'bold italic');let img=new Image();img.src=art[s.winner+1];await img.decode();let scale=Math.min(520/img.width,345/img.height);x.drawImage(img,(w-img.width*scale)/2,430,img.width*scale,img.height*scale);wrap(r[1],840,43,870,r[4],'italic');wrap(r[2],960,32,880,'#482d20');t(`${s.counts[s.winner]} of 10 answers matched my style`,1160,30,r[4]);t('Find yours at LissasPrints.com',1240,42,r[4],'bold')}
+intro();
+</script>
+<script>
+/* Fun & Free dropdown: tap/click toggle for touch devices (hover still works on desktop) */
+(function(){
+  var drops=document.querySelectorAll('.navdrop');
+  function closeDrop(drop){
+    drop.classList.remove('open');
+    drop.classList.add('closed');
+    var b=drop.querySelector('.navdrop-btn');
+    if(b){
+      b.setAttribute('aria-expanded','false');
+      if(document.activeElement===b){b.blur();}
+    }
+  }
+  function closeAll(except){
+    for(var i=0;i<drops.length;i++){
+      if(drops[i]!==except){closeDrop(drops[i]);}
+    }
+  }
+  for(var i=0;i<drops.length;i++){
+    (function(drop){
+      var btn=drop.querySelector('.navdrop-btn');
+      if(!btn){return;}
+      btn.setAttribute('aria-expanded','false');
+      btn.addEventListener('click',function(e){
+        e.stopPropagation();
+        var willOpen=!drop.classList.contains('open');
+        closeAll(drop);
+        if(willOpen){drop.classList.remove('closed');drop.classList.add('open');btn.setAttribute('aria-expanded','true');}
+        else{closeDrop(drop);}
+      });
+      drop.addEventListener('mouseenter',function(){drop.classList.remove('closed');});
+      var menu=drop.querySelector('.navdrop-menu');
+      if(menu){
+        menu.addEventListener('click',function(e){e.stopPropagation();});
+      }
+    })(drops[i]);
+  }
+  document.addEventListener('click',function(){closeAll(null);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'||e.key==='Esc'||e.keyCode===27){closeAll(null);}
+  });
+})();
+</script>
+</body>
+</html>
