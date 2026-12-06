@@ -41,18 +41,26 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .planner::before{content:"";position:absolute;inset:8px;border:1.5px dashed #dcbd97;border-radius:10px 18px 18px 10px;pointer-events:none}
 .spiral{position:absolute;left:14px;top:18px;bottom:18px;width:26px;background-image:radial-gradient(circle at 50% 50%,#fdf6ea 0 4px,#8a6a4e 5px 7.5px,transparent 8px);background-size:26px 44px;background-repeat:repeat-y;pointer-events:none}
 .spiral::before{content:"";position:absolute;left:11px;top:0;bottom:0;width:3px;background:#e5d3b8;border-radius:2px}
-.planner h2{font-style:italic;font-size:clamp(27px,4.4vw,38px);color:var(--accent);margin:2px 0 4px;text-align:center;background-image:linear-gradient(100deg,transparent 4%,rgba(243,198,168,.55) 16%,rgba(243,198,168,.55) 84%,transparent 96%);background-repeat:no-repeat;background-position:center 88%;background-size:min(80%,520px) 46%;padding:2px 10px 8px}
+.planner h2{font-style:italic;font-size:clamp(27px,4.4vw,38px);color:var(--accent);margin:2px 0 0;text-align:center;padding:2px 10px 0}
 .planner .planner-sub{text-align:center;color:var(--ink);margin:4px auto 2px;max-width:440px}
 .planner .planner-note{text-align:center;font-style:italic;color:var(--muted);font-size:15px;margin:2px auto 8px;max-width:440px}
-.planner .heartrow{text-align:center;color:var(--rose);letter-spacing:6px;font-size:14px}
+.planner .heartrow{text-align:center;margin:1px auto 0;line-height:0}
+.planner .heartrow img{width:min(330px,84%);height:auto}
 .print-meta{display:none}
+.deco{pointer-events:none}
+.note-wrap{position:relative;padding:0 58px}
+.note-wrap .note-heart{position:absolute;top:50%;transform:translateY(-50%);height:auto}
+.note-wrap .note-heart.left{left:2px;width:44px}
+.note-wrap .note-heart.right{right:2px;width:42px}
+.sprig{position:absolute;left:-20px;bottom:-12px;width:118px;height:auto;z-index:3}
+@media (max-width:640px){.note-wrap{padding:0 6px}.note-wrap .note-heart{display:none}.sprig{width:92px;left:-10px;bottom:-10px}}
 #custom{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin:12px 0}
 #custom label{display:block;font-size:15px}
 #custom input{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;width:170px;max-width:100%;background:#fff}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:9px;margin:20px 0 6px}
 .tile{position:relative;background:#fdf0dd;color:var(--ink);border:1.5px solid #dec39c;border-radius:12px;padding:10px 4px 9px;min-height:60px;font-size:16px;box-shadow:0 1px 3px #624d3214}
 .tile small{display:block;font-size:11px;font-family:system-ui,sans-serif;font-weight:700;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.tile .tick{position:absolute;top:3px;right:7px;font-size:14px;color:var(--sage-deep);display:none}
+.tile .tick{position:absolute;bottom:2px;right:6px;font-size:17px;color:var(--sage-deep);display:none}
 .tile[aria-pressed="true"]{background:linear-gradient(180deg,#ded8bf,#c6bfa0);border-color:#8b8766;color:#45432c}
 .tile[aria-pressed="true"] small{color:#5d5c3e}
 .tile[aria-pressed="true"] .tick{display:block}
@@ -62,28 +70,36 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .side-accent img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 5px 15px #624d3210}
 .side-card h3{font-style:italic;font-size:23px;color:var(--accent);margin:0 0 12px;text-align:center;background-image:linear-gradient(100deg,transparent 3%,rgba(243,198,168,.5) 15%,rgba(243,198,168,.5) 85%,transparent 97%);background-repeat:no-repeat;background-position:center;background-size:88% 74%;padding:5px 10px;border-radius:12px}
 .bar{height:26px;background:#f0dcc4;border-radius:999px;overflow:hidden;position:relative;border:1px solid var(--line)}
-.bar span.fill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sage),var(--sage-fill));transition:width .25s}
+.bar span.fill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sage),var(--sage-fill));box-shadow:inset 0 3px 3px rgba(255,255,255,.5),inset 0 -3px 3px rgba(0,0,0,.07);transition:width .25s}
 .bar .barpct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:var(--ink)}
 .progress-stats{display:flex;justify-content:space-between;gap:8px;margin-top:14px;text-align:center}
 .progress-stats div{flex:1}
 .progress-stats div+div{border-left:1px solid var(--line)}
-.progress-stats small{display:block;font-family:system-ui,sans-serif;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.progress-stats small{display:block;font-family:Georgia,serif;font-style:italic;font-size:14.5px;color:var(--muted)}
+.spark{width:26px;height:22px;vertical-align:-4px}
+.spark.flip{transform:scaleX(-1)}
 .progress-stats strong{font-size:21px;color:var(--accent)}
 #status{text-align:center;margin:12px 0 0}
 .milestones{list-style:none;margin:0;padding:0}
-.milestones li{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line)}
-.milestones li:last-child{border-bottom:0}
+.milestones li{display:flex;gap:11px;align-items:flex-start;padding:8px 0}
+.ms-card{position:relative;padding-bottom:36px}
+.ms-card .ms-heart{position:absolute;top:12px;right:14px;width:27px;height:auto;transform:rotate(7deg);z-index:1}
+.ms-card .ms-leaves{position:absolute;bottom:10px;right:12px;width:38px;height:auto}
 .milestones .box{flex:none;width:21px;height:21px;margin-top:2px;border:2px solid #c9ab84;border-radius:6px;background:#fdf0dd;color:#fff;font-size:14px;line-height:18px;text-align:center}
 .milestones li.reached .box{background:var(--sage-fill);border-color:var(--sage-fill)}
 .milestones .mpct{font-weight:700;color:var(--accent);white-space:nowrap}
+#ms-75 .mmsg::after{content:" ♡";color:var(--rose);font-weight:700}
 .milestones .mmsg{color:var(--muted);font-size:15px}
 .milestones li.reached .mmsg{color:var(--ink)}
 #milestoneMsg{margin:12px 0 0;text-align:center;font-style:italic;color:var(--rose-deep);min-height:24px}
 #milestoneMsg.pop{animation:mpop .5s ease}
 @keyframes mpop{0%{transform:scale(.92);opacity:.3}100%{transform:scale(1);opacity:1}}
 .next-card select{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fdf0dd;color:var(--ink)}
+.next-card{background:#fdf1de;border-color:#ecd9b4;box-shadow:none;filter:drop-shadow(0 6px 13px rgba(98,77,50,.16));padding:24px 22px;clip-path:polygon(1% 2%,8% .4%,16% 1.8%,25% .2%,34% 2%,43% .6%,52% 1.6%,61% .3%,70% 1.9%,79% .5%,88% 1.7%,96% .4%,99.4% 1.4%,99.7% 50%,99.4% 98.6%,95% 99.6%,86% 98.2%,77% 99.8%,68% 98.4%,59% 99.5%,50% 98.3%,41% 99.7%,32% 98.5%,23% 99.6%,14% 98.2%,6% 99.5%,.6% 98.8%,.3% 50%)}
+.heart-badge{display:inline-flex;align-items:center;justify-content:center;width:37px;height:37px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff8ec,#f3ddba);box-shadow:inset 0 0 0 1.5px #e6cf9f,0 1px 3px rgba(98,77,50,.25);color:var(--rose-deep);font-style:normal;font-size:19px;margin-right:7px;vertical-align:-10px}
 /* Action buttons */
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.actions button{border-radius:16px;box-shadow:0 0 0 2px #f8ead2,0 3px 9px rgba(98,77,50,.18)}
 .btn-rose{background:var(--rose);border-color:var(--rose)}
 .btn-rose:hover{background:var(--rose-deep)}
 .btn-sage{background:var(--sage-fill);border-color:var(--sage-fill)}
@@ -98,7 +114,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .amounts-toggle{display:inline-flex;gap:8px;align-items:center;font-size:15px;color:var(--muted);cursor:pointer}
 .amounts-toggle input{width:19px;height:19px;accent-color:var(--sage-fill)}
 .progressblock .cardshare{border-top:0;padding-top:4px;margin-top:16px}
-.promo{text-align:center;margin:34px auto 4px;font-style:italic;font-size:17px}
+.promo{display:flex;align-items:center;justify-content:center;gap:18px;text-align:center;margin:36px auto 6px;padding:22px 36px;max-width:900px;font-style:italic;font-size:17.5px;background:linear-gradient(100deg,#f9e9cd,#f7e4c3 55%,#f4dbb4);border-radius:8px 42px 10px 38px/34px 10px 40px 12px;transform:rotate(-.4deg);box-shadow:0 4px 14px rgba(98,77,50,.10)}
+.promo .promo-coins{width:52px;height:auto;flex:none}
+@media (max-width:640px){.promo{flex-direction:column;gap:8px;padding:20px 22px}}
 .promo a{color:var(--accent)}
 footer{text-align:center;padding:22px;background:var(--paper);border-top:1px solid var(--line);margin-top:10px}
 #confettiCanvas{position:fixed;inset:0;pointer-events:none;z-index:999}
@@ -112,6 +130,7 @@ footer{text-align:center;padding:22px;background:var(--paper);border-top:1px sol
 @media print{
 .sitenav,footer,.hero,.cards,.intro,.promo,.actions,.progressblock,.sidepanel,#back,.planner-note,.tracker-head{display:none!important}
 body{background:#fff}
+.deco{display:none!important}
 main{padding:0;max-width:none}
 .panel{margin:0}
 .planner{box-shadow:none;border:1px solid #999;padding:18px}
@@ -231,27 +250,27 @@ main{padding:0;max-width:none}
 <section id="tracker" class="panel" hidden>
 <div class="tracker-head"><button class="secondary" id="back" type="button">← All challenges</button></div>
 <div class="planner-wrap">
-<div class="planner"><div class="spiral" aria-hidden="true"></div>
+<div class="planner"><div class="spiral" aria-hidden="true"></div><img class="deco sprig" src="assets/savings-floral.png" alt="" width="128" height="220" aria-hidden="true">
 <h2 id="heading"></h2>
-<div class="heartrow" aria-hidden="true">♡</div>
+<div class="heartrow" aria-hidden="true"><img class="deco" src="assets/savings-divider.png" alt="" width="326" height="51"></div>
 <p class="planner-sub" id="description"></p>
-<p class="planner-note">Save the amount in each box and check it off as you go. You can save in any order!</p>
+<div class="note-wrap"><img class="deco note-heart left" src="assets/savings-heart-left.png" alt="" width="66" height="90" aria-hidden="true"><p class="planner-note">Save the amount in each box and check it off as you go. You can save in any order!</p><img class="deco note-heart right" src="assets/savings-hearts-right.png" alt="" width="64" height="76" aria-hidden="true"></div>
 <p class="print-meta" id="printMeta"></p>
 <div id="custom" hidden><label>Goal ($) <input id="goal" type="number" min="1" max="1000000" step="0.01" value="500"></label><label>Number of deposits <input id="count" type="number" min="1" max="365" value="20"></label><button id="apply" type="button">Set my goal</button></div>
 <div id="tiles" class="tiles"></div>
 </div>
 <aside class="sidepanel">
 <div class="side-accent" aria-hidden="true"><img src="assets/savings-accent-mug.jpg" alt="" width="244" height="255"></div>
-<div class="side-card"><h3>≫ My Progress ≪</h3>
+<div class="side-card"><h3><svg class="spark" viewBox="0 0 26 22" aria-hidden="true" focusable="false"><path d="M25 11 L7 11 M23 3.5 L10 8.5 M23 18.5 L10 13.5" stroke="#8a5a3b" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg> My Progress <svg class="spark flip" viewBox="0 0 26 22" aria-hidden="true" focusable="false"><path d="M25 11 L7 11 M23 3.5 L10 8.5 M23 18.5 L10 13.5" stroke="#8a5a3b" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg></h3>
 <div class="bar" role="progressbar" aria-label="Challenge completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="mainBar"><span class="fill" id="mainBarFill"></span><span class="barpct" id="barPct">0%</span></div>
 <div class="progress-stats"><div><small>Saved</small><strong id="savedAmt">$0</strong></div><div><small>Goal</small><strong id="goalAmt">$0</strong></div><div><small>Remaining</small><strong id="remainAmt">$0</strong></div></div>
 <p id="status" class="note" aria-live="polite"></p>
 </div>
-<div class="side-card"><h3>Milestone Checkpoints</h3>
+<div class="side-card ms-card"><h3>Milestone Checkpoints</h3><img class="deco ms-heart" src="assets/savings-ms-heart.png" alt="" width="63" height="80" aria-hidden="true"><img class="deco ms-leaves" src="assets/savings-ms-leaves.png" alt="" width="60" height="68" aria-hidden="true">
 <ul class="milestones" id="milestones"></ul>
 <p id="milestoneMsg" aria-live="polite"></p>
 </div>
-<div class="side-card next-card"><h3>♡ Next Challenge?</h3>
+<div class="side-card next-card"><h3><span class="heart-badge" aria-hidden="true">♡</span>Next Challenge?</h3>
 <label class="note" for="challengeSelect">Switch challenges any time. Each one saves its own progress.</label>
 <select id="challengeSelect"></select>
 </div>
@@ -260,7 +279,7 @@ main{padding:0;max-width:none}
 <div class="actions">
 <button id="reset" class="btn-rose" type="button">↻ Reset Challenge</button>
 <button id="printBtn" class="btn-sage" type="button">⬇ Download Printable</button>
-<button id="share" class="btn-rose" type="button">Share My Progress</button>
+<button id="share" class="btn-rose" type="button"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="vertical-align:-2px;margin-right:7px"><g fill="#fff"><circle cx="6" cy="12" r="3.1"/><circle cx="17.6" cy="5.4" r="3.1"/><circle cx="17.6" cy="18.6" r="3.1"/></g><path d="M8.7 10.5 L14.9 6.8 M8.7 13.5 L14.9 17.2" stroke="#fff" stroke-width="2.1" fill="none"/></svg>Share My Progress</button>
 </div>
 <div id="progressBlock" class="progressblock"><div class="eyebrow">Share my progress</div><h3 id="progressHeading"></h3><p id="progressSummary" class="note"></p><div id="progressStats" class="progress-stats2" aria-live="polite"></div><div class="bar" id="progressBarWrap" role="progressbar" aria-label="Your progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="fill" id="progressBarFill"></span><span class="barpct" id="progressBarPct">0%</span></div><div class="progress-actions"><button id="saveProgress" type="button">Save my progress image</button><label class="amounts-toggle"><input type="checkbox" id="amountsToggle"> Include dollar amounts on my card and share text</label></div><p class="note">Amounts stay private unless you choose to include them.</p><div class="cardshare"><small>Share your progress</small><div class="pills" id="progressPills"></div></div></div>
 <p id="message" role="status" class="note"></p>
@@ -268,7 +287,7 @@ main{padding:0;max-width:none}
 </section>
 <section class="intro"><h2 style="font-style:italic;color:var(--accent)">Find your kind of challenge</h2><p>Every little deposit counts. Choose one to begin.</p></section>
 <div class="cards" id="cards"></div>
-<p class="promo"><a href="shop.html?cat=budget">Big goals start with little habits. Explore our budgeting planners. ♡</a></p>
+<p class="promo"><img class="deco promo-coins" src="assets/savings-coins.png" alt="" width="83" height="95" aria-hidden="true"><a href="shop.html?cat=budget">Big goals start with little habits. Explore our budgeting planners. ♡</a></p>
 </main>
 <footer>Little wins are still wins. ♡<br><a href="index.html">LissasPrints.com</a></footer>
 <script>
