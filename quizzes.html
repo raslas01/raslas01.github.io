@@ -351,14 +351,14 @@
   /* Adulting Survival Quiz: final design supplied by Melissa, scoped to .quizwrap-a and #appA so the site chrome is untouched */
   .quizwrap-a{max-width:680px;margin:0 auto;padding:16px;color:#482d20}
   .quizwrap-a .quiz-mast{text-align:center;padding:12px;font:italic 36px Georgia,serif;color:#56321f}
-  .quizwrap-a .quiz-mast span{display:block;font-size:22px}
+  .quizwrap-a .quiz-mast span{display:block;font-size:22px;font-family:Georgia,serif}
   #appA, #appA *{box-sizing:border-box}
   #appA{position:relative;background:#f7ebd5;padding:clamp(20px,5vw,40px);border:1px solid #c8ae88;box-shadow:0 8px 24px #63472c33;border-radius:5px;background-image:repeating-linear-gradient(0deg,#9c744907 0 1px,transparent 1px 4px);color:#482d20;font:17px Georgia,serif}
   #appA:before{content:'';position:absolute;inset:8px;border:1px dashed #b89a72;pointer-events:none}
   #appA h1,#appA h2{font-family:Georgia,serif;line-height:1.15;margin:18px 0;font-weight:bold}
   #appA h1{font-size:clamp(34px,7vw,55px);text-align:center;font-style:italic}
   #appA h2{font-size:clamp(25px,5vw,34px)}
-  #appA small{letter-spacing:2px;font:bold 12px system-ui,sans-serif;display:block;text-align:center}
+  #appA small{letter-spacing:2px;font:bold 12px Georgia,serif;display:block;text-align:center}
   #appA p{line-height:1.5}
   #appA button{display:block;width:100%;padding:16px;margin:12px 0;border:1px solid #bca17b;border-radius:9px;background:#fff3dc;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 3px 4px #72522b14}
   #appA button:hover,#appA button:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
@@ -374,7 +374,7 @@
   #appA .teelink a{color:#76543e;text-decoration:underline;text-underline-offset:3px}
   #appA .sharerow{margin-top:20px}
   #appA .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appA .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
+  #appA .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
   #appA .sharerow a:hover,#appA .sharerow a:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
   #appA canvas{width:100%;height:auto;border:1px solid #bd9b71;box-shadow:0 4px 10px #63472c22}
   #appA .hero{display:block;width:100%;padding:0;border:1px solid #c5a47b;border-radius:3px;margin:12px 0}
@@ -382,7 +382,7 @@
   #appA .ribbon{display:block;text-align:center;background:#e9d2ad;padding:10px;font-size:23px;font-style:italic;box-shadow:0 3px 5px #79512722}
   #appA .question{background:#f0ddbd;padding:20px;border:1px solid #d2b58a;box-shadow:0 4px 6px #79512718;position:relative}
   #appA .question:before{content:'';position:absolute;top:-7px;left:12px;width:60px;height:15px;background:#c5a16c88;transform:rotate(-8deg)}
-  .quizwrap-a .quiz-foot{text-align:center;margin:24px 0 8px;font-size:13px}
+  .quizwrap-a .quiz-foot{text-align:center;margin:24px 0 8px;font-size:13px;font-family:Georgia,serif}
   .quizwrap-a .quiz-foot a{color:inherit}
   @media(max-width:400px){.quizwrap-a{padding:9px}#appA{padding:22px}.quizwrap-a .quiz-mast{font-size:30px}}
 </style>
@@ -391,11 +391,11 @@
   .quizwrap-p{background:#eee0c9;background-image:radial-gradient(ellipse at top left,#c4c6a2 0,transparent 32%),repeating-linear-gradient(110deg,#ffffff10 0 1px,transparent 1px 5px);padding:22px 16px 48px;color:#482d20;font:17px/1.5 Georgia,serif}
   .pers-main-p{max-width:680px;margin:0 auto}
   .quiz-mast-p{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#56321f}
-  .quiz-mast-p span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  .quiz-mast-p span{display:block;font:bold 11px Georgia,serif;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
   #appP, #appP *{box-sizing:border-box}
   #appP{--ink:#482d20;--muted:#735b47;--paper:#f7ebd5;--line:#c8ae88;--accent:#9b4c2e;--sage:#747c50;position:relative;background:var(--paper);padding:clamp(22px,5vw,40px);border:1px solid var(--line);box-shadow:0 8px 24px #63472c33;border-radius:5px;background-image:repeating-linear-gradient(0deg,#9c744907 0 1px,transparent 1px 4px);color:var(--ink);font:17px/1.5 Georgia,serif}
   #appP:before{content:'';position:absolute;inset:8px;border:1px dashed #b89a72;pointer-events:none}
-  #appP .kicker{font:bold 12px/1.5 system-ui;letter-spacing:2px;text-transform:uppercase;text-align:center;color:var(--muted)}
+  #appP .kicker{font:bold 12px/1.5 Georgia,serif;letter-spacing:2px;text-transform:uppercase;text-align:center;color:var(--muted)}
   #appP h1,#appP h2{font-family:Georgia,serif;line-height:1.15;margin:18px 0;font-weight:bold}
   #appP h1{font-size:clamp(34px,7vw,55px);text-align:center;font-style:italic}
   #appP h2{font-size:clamp(25px,5vw,34px)}
@@ -403,7 +403,7 @@
   #appP.intro{text-align:center}
   #appP .flourish{font-size:29px;color:var(--accent);letter-spacing:8px;margin:6px 0}
   #appP .rule{height:1px;background:var(--line);margin:20px 0}
-  #appP .ribbon{display:block;text-align:center;background:#e9d2ad;padding:10px;border-block:1px solid #c5a47b;font:bold 12px system-ui;letter-spacing:2px;text-transform:uppercase}
+  #appP .ribbon{display:block;text-align:center;background:#e9d2ad;padding:10px;border-block:1px solid #c5a47b;font:bold 12px Georgia,serif;letter-spacing:2px;text-transform:uppercase}
   #appP .hero{display:block;width:100%;height:auto;border:1px solid #c5a47b;border-radius:3px;margin:16px 0;box-shadow:0 4px 9px #63472c19}
   #appP.intro .facts{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin:16px 0 20px}
   #appP .facts span{border:1px solid #c8ae88;padding:5px 10px;border-radius:20px;background:#fff3dc;font-size:13px}
@@ -414,13 +414,13 @@
   #appP.intro #start{width:100%}
   #appP button.choice{width:100%;text-align:left;margin:12px 0;display:flex;gap:12px;align-items:center}
   #appP .choice.selected{background:#dedfc3;border-color:#737b4e}
-  #appP .letter{font:bold 12px system-ui;border:1px solid #bca17b;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;flex-shrink:0;color:#685438}
+  #appP .letter{font:bold 12px Georgia,serif;border:1px solid #bca17b;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;flex-shrink:0;color:#685438}
   #appP .selected .letter{background:#59623b;color:#fff;border-color:#59623b}
   #appP .progress{height:15px;background:#e9d2ad;border:1px solid #c8ae88;border-radius:20px;overflow:hidden;margin:15px 0 22px}
   #appP .progress span{display:block;height:100%;background:#747c50;transition:width .2s}
   #appP .actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
   #appP.question .actions button.primary{flex:1}
-  #appP .small{font:12px/1.6 system-ui;color:var(--muted)}
+  #appP .small{font:12px/1.6 Georgia,serif;color:var(--muted)}
   #appP.result{text-align:center}
   #appP .result-art{display:block;width:100%;height:auto;max-width:560px;margin:16px auto;border:1px solid #bd9b71;box-shadow:0 4px 10px #63472c22}
   #appP .teelink{margin:0 0 4px;font-size:15px}
@@ -429,9 +429,9 @@
   #appP a{color:inherit}
   #appP .sharerow{margin-top:20px}
   #appP .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appP .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
+  #appP .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
   #appP .sharerow a:hover,#appP .sharerow a:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
-  .quizwrap-p .quiz-foot{font:12px/1.6 system-ui;color:#735b47;text-align:center;margin:24px 8px}
+  .quizwrap-p .quiz-foot{font:12px/1.6 Georgia,serif;color:#735b47;text-align:center;margin:24px 8px}
   #appP.question{min-height:390px}
   #appP.question .ornament{font-size:20px;color:#9b4c2e;text-align:center;letter-spacing:8px;margin:0}
   #appP.question .hint{font-size:14px;font-style:italic;color:var(--muted);margin-top:-8px}
@@ -445,14 +445,14 @@
   .quizwrap-m{background:#eee0c9;background-image:radial-gradient(ellipse at top left,#c4c6a2 0,transparent 32%),repeating-linear-gradient(110deg,#ffffff10 0 1px,transparent 1px 5px);padding:22px 16px 48px;color:#482d20;font:17px/1.5 Georgia,serif}
   .money-main-m{max-width:680px;margin:0 auto}
   .quiz-mast-m{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#56321f}
-  .quiz-mast-m span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  .quiz-mast-m span{display:block;font:bold 11px Georgia,serif;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
   #appM, #appM *{box-sizing:border-box}
   #appM{position:relative;background:#f7ebd5;padding:clamp(20px,5vw,40px);border:1px solid #c8ae88;box-shadow:0 8px 24px #63472c33;border-radius:5px;background-image:repeating-linear-gradient(0deg,#9c744907 0 1px,transparent 1px 4px);color:#482d20;font:17px/1.5 Georgia,serif}
   #appM:before{content:'';position:absolute;inset:8px;border:1px dashed #b89a72;pointer-events:none}
   #appM h1,#appM h2{font-family:Georgia,serif;line-height:1.15;margin:18px 0}
   #appM h1{font-size:clamp(34px,7vw,55px);text-align:center;font-style:italic}
   #appM h2{font-size:clamp(25px,5vw,34px)}
-  #appM small{letter-spacing:2px;font:bold 12px system-ui;display:block;text-align:center}
+  #appM small{letter-spacing:2px;font:bold 12px Georgia,serif;display:block;text-align:center}
   #appM button{display:block;width:100%;min-height:48px;padding:16px;margin:12px 0;border:1px solid #bca17b;border-radius:9px;background:#fff3dc;color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 3px 4px #72522b14}
   #appM button:hover,#appM button:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
   #appM button.primary{background:#59623b;color:#fff9ed;text-align:center;font-weight:bold;border-color:#46502e}
@@ -469,15 +469,15 @@
   #appM button:disabled{opacity:.45;cursor:default}
   #appM .sharerow{margin-top:20px}
   #appM .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appM .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
+  #appM .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #bca17b;border-radius:999px;background:#fff3dc;color:inherit;font-size:15px;text-decoration:none;box-shadow:0 3px 4px #72522b14}
   #appM .sharerow a:hover,#appM .sharerow a:focus-visible{background:#dedfc3;outline:2px solid #737b4e;outline-offset:2px}
-  .quizwrap-m .quiz-foot{font:12px/1.6 system-ui;color:#735b47;text-align:center;margin:24px 8px}
+  .quizwrap-m .quiz-foot{font:12px/1.6 Georgia,serif;color:#735b47;text-align:center;margin:24px 8px}
   @media(max-width:400px){.quiz-mast-m{font-size:30px}}
   /* How Burnt Out Is Your Battery? quiz: design supplied by Melissa (Dec 2, 2026), scoped to .quizwrap-b and #appBB (hub embed) so the site chrome is untouched */
   .quizwrap-b{background:#f5ecdf;padding:22px 16px 48px;color:#35432b;font:17px/1.5 Georgia,serif}
   .battery-main-b{max-width:690px;margin:0 auto}
   .quiz-mast-b{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#35432b}
-  .quiz-mast-b span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  .quiz-mast-b span{display:block;font:bold 11px Georgia,serif;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
   #appB, #appB *{box-sizing:border-box}
   #appB{background:#fff9ee;border:1px solid #c8b698;border-radius:18px;padding:clamp(16px,4vw,32px);box-shadow:0 5px 20px #644d2320;text-align:center;color:#35432b;font:17px/1.5 Georgia,serif}
   #appB h1,#appB h2{font-family:Georgia,serif;line-height:1.1;margin:18px 0;font-weight:bold}
@@ -497,15 +497,15 @@
   #appB #status{font-size:14px;overflow-wrap:anywhere}
   #appB .sharerow{margin-top:20px}
   #appB .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appB .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
+  #appB .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
   #appB .sharerow a:hover,#appB .sharerow a:focus-visible{outline:2px solid #74805b;outline-offset:2px}
-  .quizwrap-b .quiz-foot{font:12px/1.6 system-ui;color:#5c6650;text-align:center;margin:24px 8px}
+  .quizwrap-b .quiz-foot{font:12px/1.6 Georgia,serif;color:#5c6650;text-align:center;margin:24px 8px}
   @media(max-width:400px){.quiz-mast-b{font-size:30px}}
   /* What’s Your Financial Toxic Trait? quiz: design supplied by Melissa (Dec 2, 2026), scoped to .quizwrap-t and #appT so the site chrome is untouched */
   .quizwrap-t{background:#f5ecdf;padding:22px 16px 48px;color:#17494a;font:17px/1.5 Georgia,serif}
   .trait-main-t{max-width:650px;margin:0 auto}
   .quiz-mast-t{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#17494a}
-  .quiz-mast-t span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  .quiz-mast-t span{display:block;font:bold 11px Georgia,serif;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
   #appT, #appT *{box-sizing:border-box}
   #appT{background:#fff9ee;border:1px solid #c8b698;border-radius:18px;padding:clamp(16px,4vw,32px);box-shadow:0 5px 20px #644d2320;text-align:center;color:#17494a;font:17px/1.5 Georgia,serif}
   #appT h1,#appT h2{font-family:Georgia,serif;line-height:1.1;margin:18px 0;font-weight:bold}
@@ -525,15 +525,15 @@
   #appT #status{font-size:14px;overflow-wrap:anywhere}
   #appT .sharerow{margin-top:20px}
   #appT .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appT .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
+  #appT .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
   #appT .sharerow a:hover,#appT .sharerow a:focus-visible{outline:2px solid #74805b;outline-offset:2px}
-  .quizwrap-t .quiz-foot{font:12px/1.6 system-ui;color:#476f70;text-align:center;margin:24px 8px}
+  .quizwrap-t .quiz-foot{font:12px/1.6 Georgia,serif;color:#476f70;text-align:center;margin:24px 8px}
   @media(max-width:400px){.quiz-mast-t{font-size:30px}}
   /* What Kind of Overthinker Are You? quiz: design supplied by Melissa (Dec 2, 2026), scoped to .quizwrap-o and #appO so the site chrome is untouched */
   .quizwrap-o{background:#f5ecdf;padding:22px 16px 48px;color:#17494a;font:17px/1.5 Georgia,serif}
   .overthinker-main-o{max-width:650px;margin:0 auto}
   .quiz-mast-o{text-align:center;padding:12px 0 20px;font:italic 36px Georgia,serif;color:#17494a}
-  .quiz-mast-o span{display:block;font:bold 11px system-ui;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
+  .quiz-mast-o span{display:block;font:bold 11px Georgia,serif;letter-spacing:3px;text-transform:uppercase;margin-top:5px}
   #appO, #appO *{box-sizing:border-box}
   #appO{background:#fff9ee;border:1px solid #c8b698;border-radius:18px;padding:clamp(16px,4vw,32px);box-shadow:0 5px 20px #644d2320;text-align:center;color:#17494a;font:17px/1.5 Georgia,serif}
   #appO h1,#appO h2{font-family:Georgia,serif;line-height:1.1;margin:18px 0;font-weight:bold}
@@ -553,9 +553,9 @@
   #appO #status{font-size:14px;overflow-wrap:anywhere}
   #appO .sharerow{margin-top:20px}
   #appO .sharerow .pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
-  #appO .sharerow a{display:inline-block;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
+  #appO .sharerow a{display:inline-block;font-family:Georgia,serif;padding:10px 18px;border:1px solid #b9a78b;border-radius:999px;background:#fffdf7;color:inherit;font-size:15px;text-decoration:none}
   #appO .sharerow a:hover,#appO .sharerow a:focus-visible{outline:2px solid #74805b;outline-offset:2px}
-  .quizwrap-o .quiz-foot{font:12px/1.6 system-ui;color:#476f70;text-align:center;margin:24px 8px}
+  .quizwrap-o .quiz-foot{font:12px/1.6 Georgia,serif;color:#476f70;text-align:center;margin:24px 8px}
   @media(max-width:400px){.quiz-mast-o{font-size:30px}}
 </style>
 </head>
