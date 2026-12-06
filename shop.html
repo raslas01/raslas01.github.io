@@ -2421,6 +2421,8 @@ function applyFilter(){
     if (show) shown++;
   }
   noresults.style.display = shown ? "none" : "block";
+  var aj = document.getElementById("amazon-journals");
+  if (aj) aj.style.display = (activeCat === "all" || activeCat === "writing") ? "" : "none";
 }
 searchEl.addEventListener("input", applyFilter);
 
