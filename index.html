@@ -299,6 +299,8 @@
   }
   @media (max-width:700px){ .group-card{grid-template-columns:1fr} }
   .group-card img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+  .group-card img.reset-pic{width:320px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+  @media (max-width:700px){ .group-card img.reset-pic{width:100%} }
   .group-card h3{font-size:24px;font-weight:900;margin-bottom:8px}
   .group-card p{color:var(--ink-soft);margin:0 0 18px;max-width:46em}
   .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
@@ -551,7 +553,7 @@
   <section id="daily-reset" style="padding-top:6px">
     <div class="wrap">
       <div class="group-card">
-        <img src="assets/daily-reset-home.jpg" alt="Your Daily Reset, a little better every day. Cozy journal, tea, candle and blush hydrangeas." />
+        <img class="reset-pic" src="assets/daily-reset-home.jpg" alt="Your Daily Reset, a little better every day. Cozy journal, tea, candle and blush hydrangeas." />
         <div>
           <h3>Your Daily Reset</h3>
           <p>A free daily dose of practical budgeting, self-care, journaling and small everyday challenges. Every day brings a money moment, a mindful moment, small steps and a journal corner — money, mindfulness and the everyday things that make life a little lighter. New content each day, no account needed.</p>
