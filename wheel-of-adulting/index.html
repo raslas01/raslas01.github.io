@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Spin the vintage LissasPrints Wheel of Adulting and discover a little fortune for your day.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LissasPrints">
+  <meta property="og:title" content="The Wheel of Adulting | LissasPrints">
+  <meta property="og:description" content="Spin the vintage LissasPrints Wheel of Adulting and discover a little fortune for your day.">
+  <meta property="og:url" content="https://lissasprints.com/wheel-of-adulting/">
+  <meta property="og:image" content="https://lissasprints.com/assets/wheel-of-adulting-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Wheel of Adulting | LissasPrints">
+  <meta name="twitter:description" content="Spin the vintage LissasPrints Wheel of Adulting and discover a little fortune for your day.">
+  <meta name="twitter:image" content="https://lissasprints.com/assets/wheel-of-adulting-share.jpg">
+  <meta name="theme-color" content="#efe0bf">
+  <title>The Wheel of Adulting | LissasPrints</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZSR5CQ5RC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZSR5CQ5RC');
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="wheel.css">
+<style>
+/* Full site navigation, scoped under .sitenav so the page design below is untouched */
+.sitenav{--sn-bg:#FAF5EC;--sn-surface:#F1E7D3;--sn-ink:#43302A;--sn-line:#D8C9AE;--sn-teal:#7C8A64;--sn-teal-deep:#5F6F4B;--sn-shadow:0 2px 6px rgba(32,28,40,.07),0 14px 34px -18px rgba(32,28,40,.25);font-family:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;color:var(--sn-ink);text-align:left}
+.sitenav *{box-sizing:border-box}
+.sitenav .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sitenav.topbar{position:sticky;top:0;z-index:200;background:var(--sn-bg);border-bottom:1px solid var(--sn-line);padding:0;margin:0}
+.sitenav .topbar-in{display:flex;align-items:center;gap:22px;padding-top:12px;padding-bottom:12px}
+.sitenav .brand{text-decoration:none;display:inline-block;margin:0;font-family:inherit}
+.sitenav .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--sn-ink);line-height:1;white-space:nowrap}
+.sitenav .brand-text .p{color:var(--sn-teal)}
+.sitenav .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.sitenav .nav a{color:var(--sn-ink);text-decoration:none;font-weight:700;font-size:15.5px;margin:0}
+.sitenav .nav a:hover{color:var(--sn-teal)}
+.sitenav .navdrop{position:relative}
+.sitenav .navdrop-btn{background:none;border:0;padding:0;font-family:inherit;font-weight:700;font-size:15.5px;color:var(--sn-ink);cursor:pointer;border-radius:0}
+.sitenav .navdrop-btn:hover{color:var(--sn-teal);background:none}
+.sitenav .navdrop-menu{position:absolute;top:calc(100% + 10px);left:0;background:var(--sn-bg);border:1px solid var(--sn-line);border-radius:10px;box-shadow:var(--sn-shadow);padding:8px;min-width:220px;display:none;flex-direction:column;z-index:210;text-align:left}
+.sitenav .navdrop:hover .navdrop-menu,.sitenav .navdrop:focus-within .navdrop-menu{display:flex}
+.sitenav .navdrop.open .navdrop-menu{display:flex}
+.sitenav .navdrop.closed .navdrop-menu{display:none}
+.sitenav .nav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+.sitenav .nav .navdrop-menu a:hover{background:var(--sn-surface)}
+.sitenav .pagenav .navdrop{display:block}
+.sitenav .pagenav .navdrop-btn{font-family:"Archivo",sans-serif;font-size:15px}
+.sitenav .pagenav .navdrop-menu{left:auto;right:0}
+.sitenav .pagenav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+.sitenav .pagenav .navdrop-menu a:hover{background:var(--sn-surface)}
+.sitenav .btn{display:inline-block;font-family:"Archivo",sans-serif;font-weight:800;text-decoration:none;border-radius:999px;padding:12px 22px;font-size:16px;border:2px solid transparent;cursor:pointer;text-align:center}
+.sitenav .btn-teal{background:var(--sn-teal);color:#FAF5EC}
+.sitenav .btn-teal:hover{background:var(--sn-teal-deep);color:#fff}
+.sitenav .btn-sm{padding:9px 18px;font-size:15px}
+.sitenav .btn-shop{white-space:nowrap}
+.sitenav .pagenav{display:none}
+@media (max-width:760px){
+.sitenav .brand-text{font-size:26px}
+.sitenav .nav a:not(.btn){display:none}
+.sitenav .nav .navdrop{display:none}
+.sitenav .pagenav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:12px;border-top:1px solid var(--sn-line)}
+.sitenav .pagenav a{color:var(--sn-ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;margin:0}
+}
+</style>
+<style>
+/* The wheel stylesheet's own .brand rule was written for the package's standalone brand pill, removed above. Keep it from leaking into the site navigation brand. */
+.sitenav .brand{padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+</style>
+  <script src="fortunes.js" defer></script>
+  <script src="poster-art.js" defer></script>
+  <script src="wheel.js" defer></script>
+</head>
+<body>
+<header class="topbar sitenav">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../shop.html">Shop</a>
+      <a href="../tracker.html">Calculator</a>
+      <a href="../things-i-use.html">Things I Use</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="../quizzes.html">Fun &amp; Free</a>
+          <a href="../adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="../personality-quiz.html">Personality Quiz</a>
+          <a href="../money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="../battery-quiz.html">Battery Quiz</a>
+          <a href="../financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="../overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="../savings-challenges.html">Savings Challenges</a>
+          <a href="../daily-reset.html">Daily Reset</a>
+          <a href="../daily-brain-break.html">Daily Brain Break</a>
+          <a href="../adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="../whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
+    </nav>
+  </div>
+  <nav class="pagenav wrap" aria-label="Pages">
+      <a href="../index.html">Home</a>
+      <a href="../shop.html">Shop</a>
+      <a href="../tracker.html">Calculator</a>
+      <a href="../things-i-use.html">Things I Use</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="../quizzes.html">Fun &amp; Free</a>
+          <a href="../adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="../personality-quiz.html">Personality Quiz</a>
+          <a href="../money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="../battery-quiz.html">Battery Quiz</a>
+          <a href="../financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="../overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="../savings-challenges.html">Savings Challenges</a>
+          <a href="../daily-reset.html">Daily Reset</a>
+          <a href="../daily-brain-break.html">Daily Brain Break</a>
+          <a href="../adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="../whats-for-dinner.html">What's for Dinner?</a>
+        </div>
+      </div>
+  </nav>
+</header>
+<main>
+    <header>
+      <h1>The Wheel of Adulting</h1>
+      <p class="tagline">Let fate decide. You've made enough decisions today.</p>
+      <div class="flourish" aria-hidden="true">──────── ♡ ────────</div>
+    </header>
+    <div class="table">
+      <section class="play" aria-label="Spin the Wheel of Adulting">
+        <div class="wheel-case">
+          <canvas id="wheel" width="900" height="900" role="img" aria-label="Eight wheel segments, clockwise from the right of the pointer: Money, Adulting, Treat Yourself, Plot Twist, Wildcard, Life Advice, Small Wins, Permission Slip"></canvas>
+          <svg class="pointer" viewBox="0 0 80 118" aria-hidden="true">
+            <defs>
+              <linearGradient id="brass" x2="1" y2="1"><stop stop-color="#6a421e"/><stop offset=".34" stop-color="#fff0b5"/><stop offset=".56" stop-color="#b37b35"/><stop offset=".76" stop-color="#f0ce83"/><stop offset="1" stop-color="#70451c"/></linearGradient>
+            </defs>
+            <path d="M40 5 64 28Q79 30 73 44Q71 51 59 50L40 112 21 50Q7 52 6 41Q4 30 16 28Z" fill="url(#brass)" stroke="#442c19" stroke-width="4"/>
+            <path d="M40 16 62 38 40 103 18 38Z" fill="#96612c" stroke="#f6d994" stroke-width="2"/>
+            <path d="M40 23 48 42 40 82 32 42Z" fill="#f5d99c" stroke="#5c3719" stroke-width="2"/>
+            <circle cx="16" cy="39" r="5" fill="#f2c57d" stroke="#68441f"/><circle cx="64" cy="39" r="5" fill="#f2c57d" stroke="#68441f"/>
+          </svg>
+        </div>
+        <button id="spin" class="spin" type="button"><span aria-hidden="true">❧</span> <span id="spin-label">Spin Your Fate</span> <span aria-hidden="true">☙</span></button>
+      </section>
+      <section class="result" aria-label="Fortune card">
+        <p class="card-label" id="card-label">Sample fortune card</p>
+        <canvas id="card" width="1080" height="1440" role="img" aria-label="Sample fortune card"></canvas>
+        <div class="actions" id="actions" hidden>
+          <a class="action" id="download" download>Download PNG</a>
+          <button class="action" id="share" type="button">Share card</button>
+        </div>
+        <p class="share-hint" id="share-hint" hidden></p>
+        <div class="status" id="status" role="status" aria-atomic="true"></div>
+      </section>
+    </div>
+    <noscript><p>Enable JavaScript to spin the wheel and save your fortune.</p></noscript>
+    <footer>Let fate decide. ♡<br><a href="../index.html">LissasPrints.com</a></footer>
+  </main>
+
+</body>
+</html>

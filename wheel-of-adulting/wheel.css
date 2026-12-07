@@ -1,0 +1,155 @@
+:root {
+  color-scheme: light;
+  --ink: #382517;
+  --heading: Georgia, serif;
+  --brass: #9a6d37;
+  --sage: #3f4934;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-width: 0;
+  color: var(--ink);
+  font-family: var(--heading);
+  background:
+    radial-gradient(ellipse at 50% 32%, #fff3d9 0%, #f3e4c4 52%, #ddc29a 100%);
+}
+main {
+  isolation: isolate;
+  position: relative;
+  padding: clamp(20px, 4vw, 46px) 16px 22px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+main::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  opacity: .32;
+  background: url(paper.svg) repeat;
+  mix-blend-mode: multiply;
+}
+header, footer { text-align: center; }
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 20px 9px;
+  color: inherit;
+  text-decoration: none;
+  border: 3px double #977343;
+  border-radius: 40px 22px;
+  background: #f9e9c6;
+  box-shadow: 0 3px 7px #56351638;
+}
+.brand strong { display: block; font-size: clamp(24px, 4vw, 34px); }
+.brand small { display: block; font-size: 15px; font-style: italic; }
+.brand > span:first-child, .brand > span:last-child { color: #525d37; font-size: 30px; }
+h1 {
+  max-width: 910px;
+  margin: 22px auto 13px;
+  padding: 11px 12px 18px;
+  border-block: 3px double #ad7c46;
+  border-radius: 48% 48% 6% 6% / 28% 28% 10% 10%;
+  background: linear-gradient(90deg,#dbb181,#fff0cf 12%,#fae5be 86%,#d2a575);
+  box-shadow: 0 7px 12px #76512830, inset 0 0 22px #ad71464f;
+  color: #4c2915;
+  font-size: clamp(34px, 6.2vw, 74px);
+  font-style: italic;
+  line-height: 1.07;
+  text-wrap: balance;
+}
+.tagline {
+  margin: 12px auto 0;
+  max-width: 30em;
+  font-size: clamp(17px, 2.55vw, 23px);
+  font-style: italic;
+  line-height: 1.45;
+}
+.flourish { margin: 9px 0 5px; color: #835a32; font-size: 17px; }
+.table {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+  gap: clamp(18px, 3vw, 36px);
+  align-items: start;
+  margin: 0 auto;
+}
+.play, .result { text-align: center; min-width: 0; }
+.wheel-case { position: relative; padding-top: 18px; }
+#wheel { display: block; width: 100%; height: auto; filter: drop-shadow(0 8px 6px #4b2a1f4d); }
+.pointer {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 12%;
+  height: auto;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 3px 2px #4027139c);
+  pointer-events: none;
+}
+button, .action { font: inherit; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid #59351b; outline-offset: 4px; }
+.spin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35em;
+  margin: 13px 0 4px;
+  padding: 9px clamp(14px, 4vw, 32px) 12px;
+  width: min(100%, 460px);
+  min-height: 56px;
+  border: 5px double #edd49b;
+  border-radius: 31px 21px;
+  background: var(--sage);
+  color: #fff3d5;
+  box-shadow: 0 0 0 1px #693f22, 0 5px 9px #59301755, inset 0 0 16px #191c1380;
+  font-size: clamp(23px, 4.4vw, 37px);
+  font-weight: bold;
+  font-style: italic;
+  text-shadow: 1px 2px #281d11;
+}
+.spin span[aria-hidden] { color: #dfbf81; }
+.spin:hover:not([aria-disabled="true"]), .action:hover { background: #525e42; }
+.spin[aria-disabled="true"] { cursor: wait; }
+.card-label { margin: 11px 0 8px; color: #66482f; font-style: italic; }
+#card {
+  display: block;
+  width: 100%;
+  max-width: 410px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6%;
+  box-shadow: 0 7px 15px #6844244c;
+}
+.actions { display: flex; justify-content: center; gap: 9px; flex-wrap: wrap; margin: 13px auto 0; }
+.actions[hidden] { display: none; }
+.action {
+  display: inline-block;
+  padding: 11px 13px;
+  min-height: 44px;
+  border-radius: 6px;
+  border: 1px solid #72562f;
+  color: #fff4d9;
+  background: #3f4934;
+  text-decoration: none;
+}
+.status { font-size: 15px; line-height: 1.4; margin: 6px auto 0; }
+.status:empty { margin: 0; }
+footer { margin: 20px auto 0; font-size: 14px; }
+footer a { color: #674629; }
+@media (max-width: 650px) {
+  .table { display: block; max-width: 470px; }
+  .result { margin: 21px auto 0; max-width: 360px; }
+}
+#spin-label { white-space: nowrap; }
+.status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.share-hint { margin: 8px 0 0; font-size: 15px; line-height: 1.4; }
