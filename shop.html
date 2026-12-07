@@ -2129,6 +2129,16 @@
             <a class="btn btn-teal btn-sm" href="books/shadow-work-journal-paperback.html">See the book</a>
           </div>
         </article>
+        <article class="card">
+          <a href="books/symptom-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/symptom-journal-paperback.jpg')"><img src="assets/print-covers/symptom-journal-paperback.jpg" alt="Symptom Journal, paperback cover" /></span></a>
+          <div class="card-body">
+            <span class="card-cat">Paperback</span>
+            <h3><a href="books/symptom-journal-paperback.html" style="color:inherit;text-decoration:none">Symptom Journal</a></h3>
+            <p>Prefer a printed book? This is the paperback edition of the Symptom Journal.</p>
+            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">Paperback</span></div>
+            <a class="btn btn-teal btn-sm" href="books/symptom-journal-paperback.html">See the book</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -2423,6 +2433,8 @@ function applyFilter(){
   noresults.style.display = shown ? "none" : "block";
   var aj = document.getElementById("amazon-journals");
   if (aj) aj.style.display = (activeCat === "all" || activeCat === "writing") ? "" : "none";
+  var ms = document.getElementById("merch");
+  if (ms) ms.style.display = (activeCat === "all") ? "" : "none";
 }
 searchEl.addEventListener("input", applyFilter);
 
