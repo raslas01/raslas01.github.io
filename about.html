@@ -102,6 +102,7 @@
   .navdrop-btn{background:none;border:0;padding:0;font-family:inherit;font-weight:700;font-size:15.5px;color:var(--ink);cursor:pointer}
   .navdrop-btn:hover{color:var(--teal)}
   .navdrop-menu{position:absolute;top:calc(100% + 10px);left:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:8px;min-width:220px;display:none;flex-direction:column;z-index:60}
+  .navdrop-menu{max-height:min(72vh,560px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
   .navdrop:hover .navdrop-menu,.navdrop:focus-within .navdrop-menu{display:flex}
   .navdrop.open .navdrop-menu{display:flex}
   .navdrop.closed .navdrop-menu{display:none}
@@ -329,7 +330,6 @@
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
       <a href="about.html" class="cur">About</a>
-      <a href="contact.html">Contact</a>
       <div class="navdrop">
         <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
         <div class="navdrop-menu">
@@ -348,6 +348,7 @@
           <a href="wheel-of-adulting/">Wheel of Adulting</a>
         </div>
       </div>
+      <a href="contact.html">Contact</a>
       <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
       <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
     </nav>
@@ -360,7 +361,6 @@
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
       <a href="about.html" class="cur">About</a>
-      <a href="contact.html">Contact</a>
       <div class="navdrop">
         <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
         <div class="navdrop-menu">
@@ -379,6 +379,7 @@
           <a href="wheel-of-adulting/">Wheel of Adulting</a>
         </div>
       </div>
+      <a href="contact.html">Contact</a>
   </nav>
 </header>
 
