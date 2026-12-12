@@ -124,12 +124,24 @@
     .pagenav a{color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px}
     .pagenav a.cur{color:var(--teal)}
   }
+
+  /* Mobile compact header: full header at the top of the page; after scrolling, a compact sticky bar with only the logo and a menu button */
+  .compact-toggle{display:none}
+  @media (max-width:760px){
+    .topbar .topbar-in{transition:padding .25s ease}
+    .topbar.compact .topbar-in{padding-top:7px;padding-bottom:7px}
+    .topbar.compact .nav{display:none}
+    .topbar.compact .pagenav{display:none}
+    .topbar.compact.menu-open .pagenav{display:flex}
+    .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
+  }
 </style>
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="../index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <button class="compact-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <nav class="nav">
       <a href="../index.html">Home</a>
       <a href="../shop.html" class="cur">Shop</a>
@@ -257,6 +269,31 @@
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape'||e.key==='Esc'||e.keyCode===27){closeAll(null);}
   });
+})();
+</script>
+<script>
+/* Mobile compact header: shrink the sticky header once the visitor scrolls; the full header returns at the top */
+(function(){
+  var bar=document.querySelector('header.topbar');
+  if(!bar){return;}
+  var toggle=bar.querySelector('.compact-toggle');
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset||0;
+    if(y>140){bar.classList.add('compact');}
+    else if(y<50){
+      bar.classList.remove('compact');
+      bar.classList.remove('menu-open');
+      if(toggle){toggle.setAttribute('aria-expanded','false');}
+    }
+  }
+  if(toggle){
+    toggle.addEventListener('click',function(){
+      var open=bar.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
 })();
 </script>
 </body>

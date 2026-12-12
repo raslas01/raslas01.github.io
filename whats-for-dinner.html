@@ -22,6 +22,17 @@
 textarea{font:inherit;width:100%;padding:10px;border:1px solid #cdb2a2;border-radius:6px;background:#fffdf8;color:inherit}.modes{margin:18px 0}.checkline{display:flex;align-items:center;gap:8px}.checkline input{width:auto}.stock{color:#874c46}.missing{color:#94564b}@media print{.checkline{display:none}}
 body{background:#f5ebe2;background-image:radial-gradient(ellipse at top,#f9e8e4,transparent 65%);color:#56382f}header,footer{background:transparent}header a{font:italic 30px Georgia,serif;text-decoration:none;color:#773f35}.hero,article,.panel{outline:none;border:1px solid #d6bfb0;border-radius:18px;background:#fffaf5;box-shadow:0 5px 20px #80534412}.hero{padding:clamp(12px,3vw,26px)}.hero-art{display:block;width:100%;max-width:700px;height:auto;margin:0 auto 18px;border-radius:12px;border:1px solid #d6bfb0}.hero h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.hero .eyebrow{display:none}.hero p{margin:10px 0;color:#80675d}h2,h3{color:#773f35}button{border-radius:10px;transition:background .15s}button:hover{filter:brightness(.96)}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #995e59;outline-offset:2px}.card{background:#fff7f0;border-color:#d6bfb0;border-radius:14px}.primary,.modes button{background:#874c46;color:#fffaf5;border-color:#874c46}#nav button{background:#f7e3dc;color:#773f35;min-height:56px;border-color:#d6bfb0}#nav button[aria-pressed=true]{background:#e9b8ab}.cell.found{background:#d8dfcd}.cell.selected{background:#e9b8ab}.stock,.done{color:#526748}#stats{padding:10px;background:#f8e6df;border-radius:10px;color:#773f35} @media(max-width:480px){main{padding:12px}.hero{padding:10px}.hero-art{border-radius:9px}} @media print{.hero-art{display:none}}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.chipwrap{grid-column:1/-1}.chip{background:#fff7f0;color:#56382f;border:1px solid #cdb2a2;border-radius:999px;padding:5px 12px;font-size:15px}.chip[aria-pressed="true"]{background:#874c46;color:#fffaf5;border-color:#874c46}.empty-note{grid-column:1/-1;background:#fff7f0;border:1px dashed #cdb2a2;border-radius:10px;padding:16px;margin:0}
+
+  /* Mobile compact header: full header at the top of the page; after scrolling, a compact sticky bar with only the logo and a menu button */
+  .compact-toggle{display:none}
+  @media (max-width:760px){
+    .topbar .topbar-in{transition:padding .25s ease}
+    .topbar.compact .topbar-in{padding-top:7px;padding-bottom:7px}
+    .topbar.compact .nav{display:none}
+    .topbar.compact .pagenav{display:none}
+    .topbar.compact.menu-open .pagenav{display:flex}
+    .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
+  }
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,6 +86,7 @@ body{background:#f5ebe2;background-image:radial-gradient(ellipse at top,#f9e8e4,
 <header class="topbar sitenav">
   <div class="wrap topbar-in">
     <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <button class="compact-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
@@ -210,5 +222,30 @@ $('planWeek').onclick=planMyWeek;$('planWeek2').onclick=planMyWeek;$('pantry').v
   });
 })();
 
+</script>
+<script>
+/* Mobile compact header: shrink the sticky header once the visitor scrolls; the full header returns at the top */
+(function(){
+  var bar=document.querySelector('header.topbar');
+  if(!bar){return;}
+  var toggle=bar.querySelector('.compact-toggle');
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset||0;
+    if(y>140){bar.classList.add('compact');}
+    else if(y<50){
+      bar.classList.remove('compact');
+      bar.classList.remove('menu-open');
+      if(toggle){toggle.setAttribute('aria-expanded','false');}
+    }
+  }
+  if(toggle){
+    toggle.addEventListener('click',function(){
+      var open=bar.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
 </script>
 </body></html>
