@@ -332,6 +332,32 @@
     .pagenav a.cur{color:var(--teal)}
   }
   .feat-more{margin-top:26px}
+  /* Simple stacked sections, mockup style: centered text, letter-spaced heads, light line separation */
+  .mk{padding:40px 0 14px}
+  .mk-head{text-align:center;max-width:44em;margin:0 auto 4px}
+  .mk-head h2{font-family:"Archivo",sans-serif;font-size:21px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--ink)}
+  .mk-head p{color:var(--ink-soft);margin:8px auto 0;max-width:36em}
+  .mk-entry{text-align:center;padding:22px 8px;border-top:1px solid var(--line);max-width:720px;margin:0 auto}
+  .mk-entry b.num{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--sun);color:#43302A;font-family:"Archivo",sans-serif;font-weight:900;font-size:18px;margin-bottom:12px}
+  .mk-entry h3{margin:0 0 6px;font-size:21px}
+  .mk-entry h3 a{color:inherit;text-decoration:none}
+  .mk-entry h3 a:hover{color:var(--teal-deep);text-decoration:underline}
+  .mk-entry p{color:var(--ink-soft);margin:0 auto;max-width:34em}
+  .mk-entry .btn{margin-top:12px}
+  .mk-entry .ticks{max-width:560px;margin-left:auto;margin-right:auto;text-align:left}
+  .mk-cta{display:inline-block;margin-top:10px;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;color:var(--teal-deep)}
+  .mk-more{text-align:center;color:var(--ink-soft);margin-top:20px}
+  .mk-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:920px;margin:0 auto}
+  @media (max-width:720px){ .mk-grid{grid-template-columns:1fr} }
+  .mk-prod{text-align:center;padding:24px 4px;border-top:1px solid var(--line)}
+  .mk-prod>img{height:180px;width:auto;max-width:100%;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:12px}
+  .mk-prod .mk-imgs{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+  .mk-prod .mk-imgs img{height:150px;width:auto;max-width:48%;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .mk-prod h3{margin:4px 0 6px;font-size:19px}
+  .mk-prod p{color:var(--ink-soft);margin:0 auto;max-width:26em;font-size:15.5px}
+  .mk-prod .card-meta{margin:10px 0 12px}
+  .mk-photo{width:150px;height:150px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:14px}
+  .mk-cover{height:190px;width:auto;max-width:100%;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:14px}
 
   .brand{text-decoration:none}
   .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--ink);line-height:1;white-space:nowrap}
@@ -462,192 +488,201 @@
   </section>
 
   <!-- EXPLORE EVERYTHING -->
-  <section style="padding-top:34px">
+  <section class="mk">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="mk-head">
         <h2>Explore LissasPrints</h2>
         <p>LissasPrints started with budget planners, and it has grown well beyond them. Here is the whole business, in one place.</p>
       </div>
-      <div class="steps">
-        <div class="step"><h3>Budgeting &amp; Finances</h3><p>Budget-by-paycheck planners, debt trackers, and a free paycheck calculator that gives every dollar a job.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="tracker.html">Try the free calculator</a></div>
-        <div class="step"><h3>Wellness &amp; Self-Care</h3><p>Gentle planners and journals for rest, mood, sleep, and the hard seasons, made for real energy levels.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="shop.html?cat=wellness">Browse wellness &amp; self-care</a></div>
-        <div class="step"><h3>Planners &amp; Journals</h3><p>Printable planners and guided journals, plus printed paperbacks, for money, health, home, and everything in between.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="shop.html">Browse planners &amp; journals</a></div>
-        <div class="step"><h3>Fun &amp; Free Activities</h3><p>Six playful quizzes, a daily reset, brain break puzzles, savings challenges, and the Wheel of Adulting. All free, no account needed.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="quizzes.html">Visit Fun &amp; Free</a></div>
-        <div class="step"><h3>Meal Planning</h3><p>What's for Dinner? picks tonight's meal from the ingredients already in your pantry, then builds your week and your shopping list.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="whats-for-dinner.html">Decide dinner</a></div>
-        <div class="step"><h3>Merchandise</h3><p>Cozy hoodies, funny tees, mugs, tumblers, and desk mats with the LissasPrints designs, over in the merch shop.</p><a class="btn btn-ghost btn-sm" style="margin-top:12px" href="merch.html">Browse the merch</a></div>
+      <div class="mk-entry">
+        <h3><a href="tracker.html">Budgeting</a></h3>
+        <p>Budget-by-paycheck planners, debt trackers, and a free paycheck calculator that gives every dollar a job.</p>
+        <a class="mk-cta" href="tracker.html">Try the free calculator</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="shop.html?cat=wellness">Wellness</a></h3>
+        <p>Gentle planners and journals for rest, mood, sleep, and the hard seasons, made for real energy levels.</p>
+        <a class="mk-cta" href="shop.html?cat=wellness">Browse wellness &amp; self-care</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="shop.html">Planners</a></h3>
+        <p>Printable planners and guided journals, plus printed paperbacks, for money, health, home, and everything in between.</p>
+        <a class="mk-cta" href="shop.html">Browse planners &amp; journals</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="quizzes.html">Fun &amp; Free</a></h3>
+        <p>Six playful quizzes, a daily reset, brain break puzzles, savings challenges, and the Wheel of Adulting. All free, no account needed.</p>
+        <a class="mk-cta" href="quizzes.html">Visit Fun &amp; Free</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="whats-for-dinner.html">Meal Planning</a></h3>
+        <p>What's for Dinner? picks tonight's meal from the ingredients already in your pantry, then builds your week and your shopping list.</p>
+        <a class="mk-cta" href="whats-for-dinner.html">Decide dinner</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="merch.html">Merchandise</a></h3>
+        <p>Cozy hoodies, funny tees, mugs, tumblers, and desk mats with the LissasPrints designs, over in the merch shop.</p>
+        <a class="mk-cta" href="merch.html">Browse the merch</a>
       </div>
     </div>
   </section>
 
   <!-- FUN & FREE FAVORITES -->
-  <section style="padding-top:6px">
+  <section class="mk">
     <div class="wrap">
-      <div class="sec-head">
+      <div class="mk-head">
         <h2>Fun &amp; Free Favorites</h2>
         <p>The most-loved free corners of the site. No account and no email needed, just play.</p>
       </div>
-      <div class="duo">
-        <article class="svc">
-          <img src="assets/adulting-hero.jpg" alt="Adulting Survival Quiz: a cozy illustrated coffee and planner desk" />
-          <div class="svc-body">
-            <h3>Adulting Survival Quiz</h3>
-            <p>Ten random questions, two minutes, no judgment. Find out your adulting survival score and save your result card.</p>
-            <a class="btn btn-teal btn-sm" href="adulting-quiz.html">Take the quiz</a>
-          </div>
-        </article>
-        <article class="svc">
-          <img src="assets/wheel-of-adulting-card.jpg" alt="The Wheel of Adulting: a vintage prize wheel with money, adulting, treat yourself and small wins wedges" />
-          <div class="svc-body">
-            <h3>Wheel of Adulting</h3>
-            <p>Spin the vintage wheel and let fate pick a little fortune for your day: a money nudge, a small win, or a permission slip.</p>
-            <a class="btn btn-teal btn-sm" href="wheel-of-adulting/">Spin the wheel</a>
-          </div>
-        </article>
-        <article class="svc">
-          <img src="assets/daily-brain-break-hero.jpg" alt="Daily Brain Break: tea, pink flowers, a cozy blanket and an open puzzle book" />
-          <div class="svc-body">
-            <h3>Daily Brain Break</h3>
-            <p>Six free puzzles every day: a word search, Sudoku, a cryptogram, trivia, a word scramble, and a riddle. A little escape from adulting.</p>
-            <a class="btn btn-teal btn-sm" href="daily-brain-break.html">Take a brain break</a>
-          </div>
-        </article>
-              <article class="svc">
-          <img src="assets/daily-reset-home.jpg" alt="Your Daily Reset, a little better every day. Cozy journal, tea, candle and blush hydrangeas." />
-          <div class="svc-body">
-            <h3>Your Daily Reset</h3>
-            <p>A free daily dose of budgeting, self-care, journaling and small everyday challenges: a money moment, a mindful moment, small steps and a journal corner. New content each day, no account needed.</p>
-            <a class="btn btn-teal btn-sm" href="daily-reset.html">See today&rsquo;s reset</a>
-          </div>
-        </article>
-        <article class="svc">
-          <img src="assets/savings-accent-mug.jpg" alt="Savings Challenges: a cozy speckled mug of tea with a heart on it, resting on a knitted blanket" />
-          <div class="svc-body">
-            <h3>Savings Challenges</h3>
-            <p>Free interactive challenges for real-life budgets: the 100 Envelope Challenge, the 52-Week Challenge, paycheck savings, and no-spend days, all tracked right in your browser.</p>
-            <a class="btn btn-teal btn-sm" href="savings-challenges.html">Start a challenge</a>
-          </div>
-        </article>
-</div>
-      <p class="feat-more">Plus the <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a> and all six quizzes over in the <a href="quizzes.html">Fun &amp; Free corner</a>.</p>
+      <div class="mk-entry">
+        <h3><a href="adulting-quiz.html">Adulting Survival Quiz</a></h3>
+        <p>Ten random questions, two minutes, no judgment. Find out your adulting survival score and save your result card.</p>
+        <a class="mk-cta" href="adulting-quiz.html">Take the quiz</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="wheel-of-adulting/">Wheel of Adulting</a></h3>
+        <p>Spin the vintage wheel and let fate pick a little fortune for your day: a money nudge, a small win, or a permission slip.</p>
+        <a class="mk-cta" href="wheel-of-adulting/">Spin the wheel</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="daily-brain-break.html">Daily Brain Break</a></h3>
+        <p>Six free puzzles every day: a word search, Sudoku, a cryptogram, trivia, a word scramble, and a riddle. A little escape from adulting.</p>
+        <a class="mk-cta" href="daily-brain-break.html">Take a brain break</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="daily-reset.html">Your Daily Reset</a></h3>
+        <p>A free daily dose of budgeting, self-care, journaling and small everyday challenges: a money moment, a mindful moment, small steps and a journal corner. New content each day, no account needed.</p>
+        <a class="mk-cta" href="daily-reset.html">See today&rsquo;s reset</a>
+      </div>
+      <div class="mk-entry">
+        <h3><a href="savings-challenges.html">Savings Challenges</a></h3>
+        <p>Free interactive challenges for real-life budgets: the 100 Envelope Challenge, the 52-Week Challenge, paycheck savings, and no-spend days, all tracked right in your browser.</p>
+        <a class="mk-cta" href="savings-challenges.html">Start a challenge</a>
+      </div>
+      <p class="mk-more">Plus the <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a> and all six quizzes over in the <a href="quizzes.html">Fun &amp; Free corner</a>.</p>
     </div>
   </section>
 
-    <!-- FEATURED -->
-  <section id="featured" style="padding-top:26px">
+  <!-- FEATURED PRODUCTS -->
+  <section id="featured" class="mk">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Featured products</h2>
-        <p>The ones people reach for first, plus a few funny adulting tees from the merch shop. The full shop has planners, journals, trackers and puzzle books, with category filters and search so you can find yours fast.</p>
+      <div class="mk-head">
+        <h2>Featured Products</h2>
+        <p>Planners · Journals · Shirts · Mugs</p>
       </div>
-      <div class="grid">
-        <article class="card">
-          <span class="cover-frame" style="--coverbg:url('assets/plain-covers/2027-budget-planner-bundle.jpg')"><img src="assets/plain-covers/2027-budget-planner-bundle.jpg" alt="2027 Budget Planner Complete Bundle, LissasPrints printable cover" /></span>
-          <div class="card-body">
-            <span class="card-cat">Budget by Paycheck</span>
-            <h3>2027 Budget Planner Complete Bundle</h3>
-            <p>The whole 2027 money plan in one download: starting point, goals, bills, savings, sinking funds, and debt payoff, tied together month by month.</p>
-            <div class="card-meta"><span class="price">$5.98</span><span class="sizes">Letter · Half-Letter · A5</span></div>
-            <a class="btn btn-teal btn-sm" href="products/2027-budget-planner-bundle.html">See it in the shop</a>
-          </div>
+      <div class="mk-grid">
+        <article class="mk-prod">
+          <img src="assets/plain-covers/2027-budget-planner-bundle.jpg" alt="2027 Budget Planner Complete Bundle, LissasPrints printable cover" />
+          <div class="card-cat">Budget by Paycheck</div>
+          <h3>2027 Budget Planner Complete Bundle</h3>
+          <p>The whole 2027 money plan in one download: starting point, goals, bills, savings, sinking funds, and debt payoff, tied together month by month.</p>
+          <div class="card-meta"><span class="price">$5.98</span> <span class="sizes">Letter · Half-Letter · A5</span></div>
+          <a class="btn btn-teal btn-sm" href="products/2027-budget-planner-bundle.html">See it in the shop</a>
         </article>
-        <article class="card">
-          <span class="cover-frame" style="--coverbg:url('assets/plain-covers/first-year-after-loss.jpg')"><img src="assets/plain-covers/first-year-after-loss.jpg" alt="The First Year After Loss Binder, LissasPrints printable cover" /></span>
-          <div class="card-body">
-            <span class="card-cat">Caregiver &amp; Family</span>
-            <h3>The First Year After Loss Binder</h3>
-            <p>When you lose a spouse or partner, the paperwork does not wait. A practical binder that keeps the first year in a gentle order: what to do first, who to call, what you sent, and what is still open.</p>
-            <div class="card-meta"><span class="price">$5.98</span><span class="sizes">Letter · Half-Letter · A5</span></div>
-            <a class="btn btn-teal btn-sm" href="products/first-year-after-loss.html">See it in the shop</a>
-          </div>
+        <article class="mk-prod">
+          <img src="assets/plain-covers/first-year-after-loss.jpg" alt="The First Year After Loss Binder, LissasPrints printable cover" />
+          <div class="card-cat">Caregiver &amp; Family</div>
+          <h3>The First Year After Loss Binder</h3>
+          <p>When you lose a spouse or partner, the paperwork does not wait. A practical binder that keeps the first year in a gentle order: what to do first, who to call, what you sent, and what is still open.</p>
+          <div class="card-meta"><span class="price">$5.98</span> <span class="sizes">Letter · Half-Letter · A5</span></div>
+          <a class="btn btn-teal btn-sm" href="products/first-year-after-loss.html">See it in the shop</a>
         </article>
-        <article class="card">
-          <span class="cover-frame" style="--coverbg:url('assets/plain-covers/mental-health-journal-roses.jpg')"><img src="assets/plain-covers/mental-health-journal-roses.jpg" alt="Mental Health Journal, A Little More Peace, LissasPrints printable cover" /></span>
-          <div class="card-body">
-            <span class="card-cat">Writing &amp; Journals</span>
-            <h3>Mental Health Journal, A Little More Peace</h3>
-            <p>A guided ten week self-care journal with intentions, mood maps, daily check-ins, and closing reflections on gratitude, rest, and boundaries.</p>
-            <div class="card-meta"><span class="price">$5.98</span><span class="sizes">Letter · Half-Letter · A5</span></div>
-            <a class="btn btn-teal btn-sm" href="products/mental-health-journal-roses.html">See it in the shop</a>
-          </div>
+        <article class="mk-prod">
+          <img src="assets/plain-covers/mental-health-journal-roses.jpg" alt="Mental Health Journal, A Little More Peace, LissasPrints printable cover" />
+          <div class="card-cat">Writing &amp; Journals</div>
+          <h3>Mental Health Journal, A Little More Peace</h3>
+          <p>A guided ten week self-care journal with intentions, mood maps, daily check-ins, and closing reflections on gratitude, rest, and boundaries.</p>
+          <div class="card-meta"><span class="price">$5.98</span> <span class="sizes">Letter · Half-Letter · A5</span></div>
+          <a class="btn btn-teal btn-sm" href="products/mental-health-journal-roses.html">See it in the shop</a>
         </article>
-        <article class="card">
-          <span class="cover-frame" style="--coverbg:url('assets/merch/progress-not-perfection-mug-1.webp')"><img src="assets/merch/progress-not-perfection-mug-1.webp" alt="Progress, Not Perfection Mug, a white 11 oz mug with the Progress, Not Perfection design" /></span>
-          <div class="card-body">
-            <span class="card-cat">Merch</span>
-            <h3>Progress, Not Perfection Mug</h3>
-            <p>A white mug with the Progress, Not Perfection design, from the merch shop.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
-            <a class="btn btn-teal btn-sm" href="merch.html">See it in the shop</a>
-          </div>
+        <article class="mk-prod">
+          <img src="assets/merch/progress-not-perfection-mug-1.webp" alt="Progress, Not Perfection Mug, a white 11 oz mug with the Progress, Not Perfection design" />
+          <div class="card-cat">Merch</div>
+          <h3>Progress, Not Perfection Mug</h3>
+          <p>A white mug with the Progress, Not Perfection design, from the merch shop.</p>
+          <div class="card-meta"><span class="price">$19.98</span> <span class="sizes">15 oz $21.98</span></div>
+          <a class="btn btn-teal btn-sm" href="merch.html">See it in the shop</a>
         </article>
-        <article class="card">
-          <img src="assets/merch/cancel-adult-subscription-tee-1.webp" alt="I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt, a lightweight T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design" />
-          <img src="assets/merch/cancel-adult-subscription-tee-2.webp" alt="I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt, a lightweight T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design, in Turquoise" />
-          <div class="card-body">
-            <span class="card-cat">Lightweight T-Shirt</span>
-            <h3>I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt</h3>
-            <p>A lightweight 4.3 oz T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">$19.98 to $21.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732932987662733673" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+        <article class="mk-prod">
+          <div class="mk-imgs">
+            <img src="assets/merch/cancel-adult-subscription-tee-1.webp" alt="I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt, a lightweight T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design" />
+            <img src="assets/merch/cancel-adult-subscription-tee-2.webp" alt="I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt, a lightweight T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design, in Turquoise" />
           </div>
+          <div class="card-cat">Lightweight T-Shirt</div>
+          <h3>I&rsquo;d Like to Cancel My Adult Subscription Lightweight T-Shirt</h3>
+          <p>A lightweight 4.3 oz T-shirt with the I&rsquo;d Like to Cancel My Adult Subscription design.</p>
+          <div class="card-meta"><span class="price">$19.98</span> <span class="sizes">$19.98 to $21.98 by size</span></div>
+          <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732932987662733673" target="_blank" rel="noopener">Buy on TikTok Shop</a>
         </article>
-        <article class="card">
-          <img src="assets/merch/professionally-winging-it-tee-1.webp" alt="Professionally Winging It Lightweight T-Shirt, a lightweight T-shirt with the Professionally Winging It design" />
-          <img src="assets/merch/professionally-winging-it-tee-2.webp" alt="Professionally Winging It Lightweight T-Shirt, a lightweight T-shirt with the Professionally Winging It design, in Light Pink" />
-          <div class="card-body">
-            <span class="card-cat">Lightweight T-Shirt</span>
-            <h3>Professionally Winging It Lightweight T-Shirt</h3>
-            <p>A lightweight 4.3 oz T-shirt with the Professionally Winging It design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">$19.98 to $21.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732933090020594025" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+        <article class="mk-prod">
+          <div class="mk-imgs">
+            <img src="assets/merch/professionally-winging-it-tee-1.webp" alt="Professionally Winging It Lightweight T-Shirt, a lightweight T-shirt with the Professionally Winging It design" />
+            <img src="assets/merch/professionally-winging-it-tee-2.webp" alt="Professionally Winging It Lightweight T-Shirt, a lightweight T-shirt with the Professionally Winging It design, in Light Pink" />
           </div>
+          <div class="card-cat">Lightweight T-Shirt</div>
+          <h3>Professionally Winging It Lightweight T-Shirt</h3>
+          <p>A lightweight 4.3 oz T-shirt with the Professionally Winging It design.</p>
+          <div class="card-meta"><span class="price">$19.98</span> <span class="sizes">$19.98 to $21.98 by size</span></div>
+          <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732933090020594025" target="_blank" rel="noopener">Buy on TikTok Shop</a>
         </article>
-        <article class="card">
-          <img src="assets/merch/surprisingly-functional-tee-1.webp" alt="Surprisingly Functional Adult Lightweight T-Shirt, a lightweight T-shirt with the Surprisingly Functional Adult design" />
-          <img src="assets/merch/surprisingly-functional-tee-2.webp" alt="Surprisingly Functional Adult Lightweight T-Shirt, a lightweight T-shirt with the Surprisingly Functional Adult design, in Light Grey" />
-          <div class="card-body">
-            <span class="card-cat">Lightweight T-Shirt</span>
-            <h3>Surprisingly Functional Adult Lightweight T-Shirt</h3>
-            <p>A lightweight 4.3 oz T-shirt with the Surprisingly Functional Adult design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">$19.98 to $21.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732933085685846377" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+        <article class="mk-prod">
+          <div class="mk-imgs">
+            <img src="assets/merch/surprisingly-functional-tee-1.webp" alt="Surprisingly Functional Adult Lightweight T-Shirt, a lightweight T-shirt with the Surprisingly Functional Adult design" />
+            <img src="assets/merch/surprisingly-functional-tee-2.webp" alt="Surprisingly Functional Adult Lightweight T-Shirt, a lightweight T-shirt with the Surprisingly Functional Adult design, in Light Grey" />
           </div>
+          <div class="card-cat">Lightweight T-Shirt</div>
+          <h3>Surprisingly Functional Adult Lightweight T-Shirt</h3>
+          <p>A lightweight 4.3 oz T-shirt with the Surprisingly Functional Adult design.</p>
+          <div class="card-meta"><span class="price">$19.98</span> <span class="sizes">$19.98 to $21.98 by size</span></div>
+          <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732933085685846377" target="_blank" rel="noopener">Buy on TikTok Shop</a>
         </article>
-        <article class="card">
-          <img src="assets/merch/caffeine-sarcasm-tee-1.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design" />
-          <img src="assets/merch/caffeine-sarcasm-tee-2.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design, in Pepper" />
-          <div class="card-body">
-            <span class="card-cat">Heavyweight T-Shirt</span>
-            <h3>Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt</h3>
-            <p>A heavyweight 6.1 oz T-shirt with the Running on Caffeine and Pure Sarcasm design.</p>
-            <div class="card-meta"><span class="price">$22.98</span><span class="sizes">$22.98 to $25.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732901080147136873" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+        <article class="mk-prod">
+          <div class="mk-imgs">
+            <img src="assets/merch/caffeine-sarcasm-tee-1.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design" />
+            <img src="assets/merch/caffeine-sarcasm-tee-2.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design, in Pepper" />
           </div>
+          <div class="card-cat">Heavyweight T-Shirt</div>
+          <h3>Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt</h3>
+          <p>A heavyweight 6.1 oz T-shirt with the Running on Caffeine and Pure Sarcasm design.</p>
+          <div class="card-meta"><span class="price">$22.98</span> <span class="sizes">$22.98 to $25.98 by size</span></div>
+          <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732901080147136873" target="_blank" rel="noopener">Buy on TikTok Shop</a>
         </article>
-      </div>
-  </section>
-
-<!-- HOW IT WORKS -->
-  <section class="band-sun" style="padding:44px 0">
-    <div class="wrap">
-      <div class="steps">
-        <div class="step"><b class="num">1</b><h3>Pick your planner</h3><p>Find the one that matches the problem, this paycheck, the debt, the big goal, and check out right here on this site.</p></div>
-        <div class="step"><b class="num">2</b><h3>Download instantly</h3><p>Your files are ready the second you check out. Many planners include US Letter, Half Letter and A5. Check each listing for its exact sizes and files.</p></div>
-        <div class="step"><b class="num">3</b><h3>Print &amp; fill it in</h3><p>Print at home, slip it in a binder, and fill it in by hand. Print fresh pages whenever you need them. Buy once, use forever.</p></div>
       </div>
     </div>
   </section>
 
-    <!-- FREE PAYCHECK SPENDING PLAN -->
-  <section id="free" style="padding-top:6px">
+  <!-- HOW IT WORKS -->
+  <section class="mk">
+    <div class="wrap">
+      <div class="mk-entry">
+        <b class="num">1</b>
+        <h3>Pick your planner</h3>
+        <p>Find the one that matches the problem, this paycheck, the debt, the big goal, and check out right here on this site.</p>
+      </div>
+      <div class="mk-entry">
+        <b class="num">2</b>
+        <h3>Download instantly</h3>
+        <p>Your files are ready the second you check out. Many planners include US Letter, Half Letter and A5. Check each listing for its exact sizes and files.</p>
+      </div>
+      <div class="mk-entry">
+        <b class="num">3</b>
+        <h3>Print &amp; fill it in</h3>
+        <p>Print at home, slip it in a binder, and fill it in by hand. Print fresh pages whenever you need them. Buy once, use forever.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE PAYCHECK SPENDING PLAN -->
+  <section id="free" class="mk">
     <div class="wrap" style="max-width:680px">
-<article class="freebie">
-        <span class="freebie-tag">FREE · $0</span>
-        <span class="cover-frame" style="--coverbg:url('assets/free-paycheck.jpg')"><img src="assets/free-paycheck.jpg" alt="Cover of the Free Paycheck Spending Plan: a one-page plan that gives every paycheck deposit a job" /></span>
-        <div class="freebie-body">
-          <h2>Free Paycheck Spending Plan</h2>
-          <p>Give every deposit a job the day it lands: bills first, everyday spending with an honest number, a little to savings, and a clear view of what is left over. It is the free one-page version of my Paycheck to Paycheck Budget Planner, over on Payhip.</p>
-          <div id="worksheet-form">
+      <div class="mk-head">
+        <h2>Free Paycheck Spending Plan</h2>
+        <p>Free · $0</p>
+      </div>
+      <div class="mk-entry">
+        <img class="mk-cover" src="assets/free-paycheck.jpg" alt="Cover of the Free Paycheck Spending Plan: a one-page plan that gives every paycheck deposit a job" />
+        <p>Give every deposit a job the day it lands: bills first, everyday spending with an honest number, a little to savings, and a clear view of what is left over. It is the free one-page version of my Paycheck to Paycheck Budget Planner, over on Payhip.</p>
+<div id="worksheet-form">
 <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1793197");</style>
 <style type="text/css">
 /* LOADER */
@@ -751,37 +786,27 @@
   fetch("https://assets.mailerlite.com/jsonp/2750946/forms/202602332935948109/takel")
 </script>
 </div>
-        </div>
-      </article>
+      </div>
     </div>
   </section>
 
-<!-- SERVICES -->
-  <section id="services">
+  <!-- PERSONALIZED SERVICES & SPECIALTY PRODUCTS -->
+  <section id="services" class="mk">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Want it done with you?</h2>
-        <p>Get a planner set up for your actual life, with your name, your paydays, and your real categories already filled in.</p>
+      <div class="mk-head">
+        <h2>Personalized Services &amp; Specialty Products</h2>
+        <p>Make It Mine · Turo Starter Pack</p>
       </div>
-      <div class="duo" style="grid-template-columns:1fr;max-width:640px">
-        <article class="svc">
-          <span class="cover-frame" style="--coverbg:url('assets/make-it-mine.jpg')"><img src="assets/make-it-mine.jpg" alt="Make It Mine, Personalized Planner Setup service cover" /></span>
-          <div class="svc-body">
-            <h3>Make It Mine: Personalized Planner Setup · $5.98</h3>
-            <p>Add this to any planner and it arrives already set up for <em>your</em> life: your name on the cover, your payday dates marked through the planner, your real spending categories written in, and your first month's budget pages started for you. Answer four quick questions at checkout; your personalized PDF lands within 48 hours, alongside the original blank planner.</p>
-            <p class="price-line">One planner per setup · Your details are used only in your file, never shared</p>
-            <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4598691914/" target="_blank" rel="noopener">Add it on Etsy</a>
-          </div>
-        </article>
+      <div class="mk-entry">
+        <img class="mk-cover" src="assets/make-it-mine.jpg" alt="Make It Mine, Personalized Planner Setup service cover" />
+        <h3>Make It Mine: Personalized Planner Setup · $5.98</h3>
+        <p>Add this to any planner and it arrives already set up for <em>your</em> life: your name on the cover, your payday dates marked through the planner, your real spending categories written in, and your first month's budget pages started for you. Answer four quick questions at checkout; your personalized PDF lands within 48 hours, alongside the original blank planner.</p>
+        <p class="price-line" style="margin-top:12px">One planner per setup · Your details are used only in your file, never shared</p>
+        <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4598691914/" target="_blank" rel="noopener">Add it on Etsy</a>
       </div>
-    </div>
-  </section>
-
-  <!-- TURO FEATURE -->
-  <section class="band-teal" id="turo">
-    <div class="wrap split">
-      <div>
-        <h2>The Turo Host Starter Pack</h2>
+      <div class="mk-entry" id="turo">
+        <img class="mk-cover" src="assets/turo-featured.jpg" alt="Turo Host Starter Pack cover, guest messages, checklists and damage-proofing from a 4-year, 3-car host" />
+        <h3>The Turo Host Starter Pack</h3>
         <p>Four years. Three cars. One host doing everything solo, the messages, the turnovers, the 2 a.m. problems, and the claims. This is the starter pack I wish someone had handed me in 2021, when I bought my first car for Turo and got my first booking while I was still signing the papers. Everything in it was used on real trips, not theory, and not templates copied from someone else's course.</p>
         <ul class="ticks">
           <li>My actual guest messages, word for word: welcome, reminders, pickup, fuel, and return instructions</li>
@@ -791,38 +816,28 @@
           <li>My biggest beginner mistake, and what to do instead</li>
         </ul>
         <p class="price-line" style="font-size:19px">59 pages · Printable PDF · $5.98</p>
-        <div class="hero-cta">
-          <a class="btn lemonsqueezy-button" style="background:var(--sun);color:#43302A" href="https://payhip.com/b/G3gev" onclick="gtag('event','buy_now_click',{product_name:'Turo Host Starter Pack',product_slug:'turo-host-starter-pack'})">Get the Starter Pack</a>
-        </div>
-      </div>
-      <span class="cover-frame frame-mat" style="--coverbg:url('assets/turo-featured.jpg')"><img src="assets/turo-featured.jpg" alt="Turo Host Starter Pack cover, guest messages, checklists and damage-proofing from a 4-year, 3-car host" /></span>
-    </div>
-  </section>
-
-  <!-- ABOUT TEASER -->
-  <section style="padding-top:6px">
-    <div class="wrap">
-      <div class="group-card">
-        <img src="assets/melissa.jpg" alt="Melissa Smith, owner of LissasPrints" />
-        <div>
-          <h3>Hi, I'm Melissa</h3>
-          <p>I'm a night-shift worker, wife, and mom in Wellsburg, West Virginia, and I budget the way real life actually happens, one paycheck at a time. LissasPrints started with the planners I made for my own binder, because the budgeting advice out there rarely matched a payday-to-payday life.</p>
-          <a class="btn btn-teal btn-sm" href="about.html">More about me</a>
-        </div>
+        <a class="btn lemonsqueezy-button" style="background:var(--sun);color:#43302A" href="https://payhip.com/b/G3gev" onclick="gtag('event','buy_now_click',{product_name:'Turo Host Starter Pack',product_slug:'turo-host-starter-pack'})">Get the Starter Pack</a>
       </div>
     </div>
   </section>
 
-<!-- GROUP -->
-  <section style="padding-top:6px">
+  <!-- MEET MELISSA -->
+  <section class="mk">
     <div class="wrap">
-      <div class="group-card">
-        <img src="assets/melissa.jpg" alt="Melissa Smith, owner of LissasPrints" />
-        <div>
-          <h3>Budget by Paycheck: Real-Life Budgets &amp; Payday Wins</h3>
-          <p>A friendly corner for people who budget by paycheck: payday routines, sinking funds, no-spend wins, and real-life money talk, no judgment, no spam, no get-rich-quick anything. Share your wins (small ones count double), ask your questions, and cheer each other on. It's my free Facebook group. Come find us from the Page.</p>
-          <a class="btn btn-teal btn-sm" href="https://www.facebook.com/LissasPrints" target="_blank" rel="noopener">Find the group on Facebook</a>
-        </div>
+      <div class="mk-head">
+        <h2>Meet Melissa</h2>
+      </div>
+      <div class="mk-entry">
+        <img class="mk-photo" src="assets/melissa.jpg" alt="Melissa Smith, owner of LissasPrints" />
+        <h3>Hi, I'm Melissa</h3>
+        <p>I'm a night-shift worker, wife, and mom in Wellsburg, West Virginia, and I budget the way real life actually happens, one paycheck at a time. LissasPrints started with the planners I made for my own binder, because the budgeting advice out there rarely matched a payday-to-payday life.</p>
+        <a class="btn btn-teal btn-sm" href="about.html">More about me</a>
+      </div>
+      <div class="mk-entry">
+        <img class="mk-photo" src="assets/melissa.jpg" alt="Melissa Smith, owner of LissasPrints" />
+        <h3>Budget by Paycheck: Real-Life Budgets &amp; Payday Wins</h3>
+        <p>A friendly corner for people who budget by paycheck: payday routines, sinking funds, no-spend wins, and real-life money talk, no judgment, no spam, no get-rich-quick anything. Share your wins (small ones count double), ask your questions, and cheer each other on. It's my free Facebook group. Come find us from the Page.</p>
+        <a class="btn btn-teal btn-sm" href="https://www.facebook.com/LissasPrints" target="_blank" rel="noopener">Find the group on Facebook</a>
       </div>
     </div>
   </section>
