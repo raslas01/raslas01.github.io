@@ -347,6 +347,15 @@
   .mk-entry .ticks{max-width:560px;margin-left:auto;margin-right:auto;text-align:left}
   .mk-entry img.mk-pic{display:block;width:min(340px,100%);height:auto;margin:0 auto 14px;border-radius:var(--radius);box-shadow:var(--shadow)}
   .mk-cta{display:inline-block;margin-top:10px;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;color:var(--teal-deep)}
+  .explore-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:28px 24px;max-width:960px;margin:18px auto 4px}
+  .explore-card{display:block;grid-column:span 2;text-decoration:none;color:inherit;text-align:center}
+  .explore-card.wide{grid-column:span 3}
+  .explore-card img{display:block;width:100%;height:auto;border-radius:var(--radius);box-shadow:var(--shadow)}
+  .explore-card p{color:var(--ink-soft);margin:12px auto 0;max-width:30em;font-size:15.5px}
+  .explore-card .mk-cta{margin-top:8px}
+  .explore-card:hover .mk-cta{text-decoration:underline}
+  .explore-card:focus-visible{outline:2px solid var(--teal-deep);outline-offset:4px;border-radius:var(--radius)}
+  @media (max-width:720px){ .explore-grid{grid-template-columns:1fr;gap:26px} .explore-card,.explore-card.wide{grid-column:span 1} }
   .mk-more{text-align:center;color:var(--ink-soft);margin-top:20px}
   .mk-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:920px;margin:0 auto}
   @media (max-width:720px){ .mk-grid{grid-template-columns:1fr} }
@@ -495,35 +504,32 @@
         <h2>Explore LissasPrints</h2>
         <p>LissasPrints started with budget planners, and it has grown well beyond them. Here is the whole business, in one place.</p>
       </div>
-      <div class="mk-entry">
-        <h3><a href="tracker.html">Budgeting</a></h3>
-        <p>Budget-by-paycheck planners, debt trackers, and a free paycheck calculator that gives every dollar a job.</p>
-        <a class="mk-cta" href="tracker.html">Try the free calculator</a>
-      </div>
-      <div class="mk-entry">
-        <h3><a href="shop.html?cat=wellness">Wellness</a></h3>
-        <p>Gentle planners and journals for rest, mood, sleep, and the hard seasons, made for real energy levels.</p>
-        <a class="mk-cta" href="shop.html?cat=wellness">Browse wellness &amp; self-care</a>
-      </div>
-      <div class="mk-entry">
-        <h3><a href="shop.html">Planners</a></h3>
-        <p>Printable planners and guided journals, plus printed paperbacks, for money, health, home, and everything in between.</p>
-        <a class="mk-cta" href="shop.html">Browse planners &amp; journals</a>
-      </div>
-      <div class="mk-entry">
-        <h3><a href="quizzes.html">Fun &amp; Free</a></h3>
-        <p>Six playful quizzes, a daily reset, brain break puzzles, savings challenges, and the Wheel of Adulting. All free, no account needed.</p>
-        <a class="mk-cta" href="quizzes.html">Visit Fun &amp; Free</a>
-      </div>
-      <div class="mk-entry">
-        <h3><a href="whats-for-dinner.html">Meal Planning</a></h3>
-        <p>What's for Dinner? picks tonight's meal from the ingredients already in your pantry, then builds your week and your shopping list.</p>
-        <a class="mk-cta" href="whats-for-dinner.html">Decide dinner</a>
-      </div>
-      <div class="mk-entry">
-        <h3><a href="merch.html">Merchandise</a></h3>
-        <p>Cozy hoodies, funny tees, mugs, tumblers, and desk mats with the LissasPrints designs, over in the merch shop.</p>
-        <a class="mk-cta" href="merch.html">Browse the merch</a>
+      <div class="explore-grid">
+        <a class="explore-card" href="tracker.html" aria-label="Budgeting and Finances: try the free paycheck calculator">
+          <img src="assets/explore-budgeting-finances.webp" alt="Budgeting and Finances artwork: a budget planner, a calculator, cash envelopes and stacks of coins" width="506" height="393" loading="lazy" decoding="async" />
+          <p>Budget-by-paycheck planners, debt trackers, and a free paycheck calculator that gives every dollar a job.</p>
+          <span class="mk-cta">Try the free calculator</span>
+        </a>
+        <a class="explore-card" href="shop.html?cat=wellness" aria-label="Wellness and Self-Care: browse wellness and self-care planners and journals">
+          <img src="assets/explore-wellness-self-care.webp" alt="Wellness and Self-Care artwork: a mug of tea, a lit candle, a cozy knit blanket and self-care books" width="501" height="393" loading="lazy" decoding="async" />
+          <p>Gentle planners and journals for rest, mood, sleep, and the hard seasons, made for real energy levels.</p>
+          <span class="mk-cta">Browse wellness &amp; self-care</span>
+        </a>
+        <a class="explore-card" href="shop.html" aria-label="Planners and Journals: browse planners and journals">
+          <img src="assets/explore-planners-journals.webp" alt="Planners and Journals artwork: a life planner, a goal planner and a journal with a pen" width="511" height="393" loading="lazy" decoding="async" />
+          <p>Printable planners and guided journals, plus printed paperbacks, for money, health, home, and everything in between.</p>
+          <span class="mk-cta">Browse planners &amp; journals</span>
+        </a>
+        <a class="explore-card wide" href="quizzes.html" aria-label="Fun and Free: visit the free quizzes, games and activities">
+          <img src="assets/explore-fun-free.webp" alt="Fun and Free artwork: a checklist of quizzes, games, puzzles and activities with a prize wheel and a crossword" width="673" height="396" loading="lazy" decoding="async" />
+          <p>Six playful quizzes, a daily reset, brain break puzzles, savings challenges, and the Wheel of Adulting. All free, no account needed.</p>
+          <span class="mk-cta">Visit Fun &amp; Free</span>
+        </a>
+        <a class="explore-card wide" href="merch.html" aria-label="Merchandise: browse the merch shop">
+          <img src="assets/explore-merchandise.webp" alt="Merchandise artwork: a folded T-shirt, a cozy hoodie and a mug with LissasPrints designs" width="687" height="396" loading="lazy" decoding="async" />
+          <p>Cozy hoodies, funny tees, mugs, tumblers, and desk mats with the LissasPrints designs, over in the merch shop.</p>
+          <span class="mk-cta">Browse the merch</span>
+        </a>
       </div>
     </div>
   </section>
@@ -560,6 +566,7 @@
         <a class="mk-cta" href="daily-reset.html">See today&rsquo;s reset</a>
       </div>
       <div class="mk-entry">
+        <a href="savings-challenges.html"><img class="mk-pic" src="assets/savings-challenges-art.webp" alt="Savings Challenges artwork: a savings challenge tracker notebook with challenge envelopes, coins and a mug" width="900" height="675" loading="lazy" decoding="async" /></a>
         <h3><a href="savings-challenges.html">Savings Challenges</a></h3>
         <p>Free interactive challenges for real-life budgets: the 100 Envelope Challenge, the 52-Week Challenge, paycheck savings, and no-spend days, all tracked right in your browser.</p>
         <a class="mk-cta" href="savings-challenges.html">Start a challenge</a>
