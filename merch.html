@@ -170,7 +170,7 @@
   /* ---------- sections ---------- */
   section{padding:58px 0}
   .sec-head{max-width:44em;margin-bottom:28px}
-  .sec-head h2{font-size:clamp(27px,3.6vw,36px);font-weight:900}
+  .sec-head h2,.sec-head h1{font-size:clamp(27px,3.6vw,36px);font-weight:900}
   .sec-head p{color:var(--ink-soft);font-size:18px;margin:10px 0 0}
   .band-teal{background:var(--teal-band);color:#FAF5EC}
   .band-teal .sec-head p{color:#CDE8EA}
@@ -337,6 +337,11 @@
   @media (max-width:760px){ .brand-text{font-size:26px} }
   .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
   .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
+  .merch-cat{font-size:clamp(24px,3.2vw,31px);font-weight:900;margin:40px 0 18px}
+  .merch-info{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px}
+  .merch-info h2{font-size:22px;font-weight:800;margin-bottom:10px}
+  .merch-info p{color:var(--ink-soft);margin:0 0 12px}
+  .merch-info p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -347,6 +352,7 @@
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
       <a href="tracker.html">Calculator</a>
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
@@ -377,6 +383,7 @@
   <nav class="pagenav wrap" aria-label="Pages">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
       <a href="tracker.html">Calculator</a>
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
@@ -412,309 +419,22 @@
     <div class="wrap">
       <div class="sec-head">
         <p class="slogan">Everyday help for everyday life.</p>
-        <h2>Merch</h2>
+        <h1>Merch</h1>
         <p>The LissasPrints designs on hoodies, mugs, notebooks and more, sold through my TikTok Shop. Every item below links to its TikTok Shop listing, where TikTok handles payment and shipping.</p>
         <p>On TikTok Shop right now: buy 2 get 5% off, buy 3 get 10% off, free shipping on orders over $50, and $5 off $30 or more with the claimable coupon through Dec 23.</p>
       </div>
       <div class="shop-tools">
-        <div class="chips" role="group" aria-label="Shop categories">
-          <a class="chip" href="shop.html">All</a>
-          <a class="chip" href="shop.html?cat=budget">Budget by Paycheck</a>
-          <a class="chip" href="shop.html?cat=debt">Debt &amp; Savings</a>
-          <a class="chip" href="shop.html?cat=caregiver">Caregiver &amp; Pet Care</a>
-          <a class="chip" href="shop.html?cat=wellness">Wellness &amp; Self-Care</a>
-          <a class="chip" href="shop.html?cat=writing">Writing &amp; Journals</a>
-          <a class="chip" href="shop.html?cat=business">Business Tools</a>
-          <a class="chip" href="shop.html?cat=games">Games &amp; Puzzles</a>
-          <a class="chip on" href="merch.html">Merch</a>
+        <div class="chips" role="group" aria-label="Merch categories">
+          <a class="chip" href="#t-shirts">T-Shirts</a>
+          <a class="chip" href="#hoodies">Hoodies &amp; Sweatshirts</a>
+          <a class="chip" href="#mugs-tumblers">Mugs &amp; Tumblers</a>
+          <a class="chip" href="#home-living">Home &amp; Living</a>
+          <a class="chip" href="#accessories">Accessories</a>
+          <a class="chip" href="shop.html">Printable shop</a>
         </div>
       </div>
+      <h2 class="merch-cat" id="t-shirts">T-Shirts</h2>
       <div class="grid">
-        <article class="card">
-          <img src="assets/merch/cozy-days-hoodie-1.webp" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model" />
-          <img src="assets/merch/cozy-days-hoodie-2.jpeg" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Cozy Days Hoodie</h3>
-            <p>The front reads &ldquo;Cozy Days, It&rsquo;s Okay, Breathe&rdquo; and the back reads &ldquo;You&rsquo;re Doing Your Best.&rdquo;</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732875605468025193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/rainy-day-hoodie-1.webp" alt="Saving for a Rainy Day Hoodie, a maroon hoodie with the Saving for a Rainy Day design, worn by a model" />
-          <img src="assets/merch/rainy-day-hoodie-2.webp" alt="Saving for a Rainy Day Hoodie, a maroon hoodie with the Saving for a Rainy Day design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Saving for a Rainy Day Hoodie</h3>
-            <p>A cozy hoodie with the Saving for a Rainy Day design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732882275922317673" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/mentally-exhausted-hoodie-1.webp" alt="Mentally Exhausted Hoodie, a blue hoodie with the Mentally Exhausted design, worn by a model" />
-          <img src="assets/merch/mentally-exhausted-hoodie-2.webp" alt="Mentally Exhausted Hoodie, a blue hoodie with the Mentally Exhausted design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Mentally Exhausted Hoodie</h3>
-            <p>A cozy hoodie with the Mentally Exhausted design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732881956995961193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/ive-tried-nothing-hoodie-1.webp" alt="I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie, a grey hoodie with the design, worn by a model" />
-          <img src="assets/merch/ive-tried-nothing-hoodie-2.webp" alt="I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie, a grey hoodie with the design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie</h3>
-            <p>A cozy hoodie with the I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732882343436259689" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/personality-hoodie.jpg" alt="Funny Personality Quote Hoodie, a white hoodie with I Can&rsquo;t Afford My Personality printed on the front" />
-          <img src="assets/merch/personality-hoodie-2.webp" alt="Funny Personality Quote Hoodie, the back view with Apparently, Bills Are Mandatory printed on the back" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Funny Personality Quote Hoodie</h3>
-            <p>The front reads &ldquo;I Can&rsquo;t Afford My Personality&rdquo; and the back reads &ldquo;Apparently, Bills Are Mandatory.&rdquo;</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732881943217017193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/christmas-nap-hoodie-1.webp" alt="All I Want for Christmas Is a Nap Hoodie, a black holiday hoodie with the design, worn by a model" />
-          <img src="assets/merch/christmas-nap-hoodie-2.webp" alt="All I Want for Christmas Is a Nap Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>All I Want for Christmas Is a Nap Hoodie</h3>
-            <p>A cozy holiday hoodie with the All I Want for Christmas Is a Nap design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894806067220841" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/financially-festive-hoodie-1.webp" alt="Financially Festive, Emotionally Overdrawn Hoodie, a black holiday hoodie with the design, worn by a model" />
-          <img src="assets/merch/financially-festive-hoodie-2.webp" alt="Financially Festive, Emotionally Overdrawn Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Financially Festive, Emotionally Overdrawn Hoodie</h3>
-            <p>A cozy holiday hoodie with the Financially Festive, Emotionally Overdrawn design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894785810239849" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/festively-dressed-hoodie-1.webp" alt="Mentally Exhausted but Festively Dressed Hoodie, a black holiday hoodie with the design, worn by a model" />
-          <img src="assets/merch/festively-dressed-hoodie-2.webp" alt="Mentally Exhausted but Festively Dressed Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>Mentally Exhausted but Festively Dressed Hoodie</h3>
-            <p>A cozy holiday hoodie with the Mentally Exhausted but Festively Dressed design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894777087201641" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/you-reap-what-you-sow-hoodie-1.webp" alt="You Reap What You Sow Heavy Blend Hoodie, a light pink hoodie with the You Reap What You Sow design, worn by a model" />
-          <img src="assets/merch/you-reap-what-you-sow-hoodie-2.webp" alt="You Reap What You Sow Heavy Blend Hoodie, a white hoodie with the You Reap What You Sow design, flat front" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>You Reap What You Sow Heavy Blend Hoodie</h3>
-            <p>A heavy blend hoodie with the You Reap What You Sow design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732897086096183657" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/it-all-comes-out-in-the-wash-hoodie-1.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, a military green hoodie with the It All Comes Out in the Wash design, worn by a model" />
-          <img src="assets/merch/it-all-comes-out-in-the-wash-hoodie-2.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, a black hoodie with the It All Comes Out in the Wash design, flat front" />
-          <div class="card-body">
-            <span class="card-cat">Hoodie</span>
-            <h3>It All Comes Out in the Wash Heavy Blend Hoodie</h3>
-            <p>A heavy blend hoodie with the It All Comes Out in the Wash design.</p>
-            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732897028424634729" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/budgeting-love-language-mug-1.webp" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design" />
-          <img src="assets/merch/budgeting-love-language-mug-2.webp" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design, second view" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>Budgeting Is My Love Language Mug</h3>
-            <p>A mug with the Budgeting Is My Love Language design.</p>
-            <div class="card-meta"><span class="price">$19.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869278001041769" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/cute-but-financially-responsible-mug-1.webp" alt="Cute but Financially Responsible Mug, a white mug with the floral budgeting design" />
-          <img src="assets/merch/cute-but-financially-responsible-mug-2.webp" alt="Cute but Financially Responsible Mug, a white mug with the floral budgeting design, second view" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>Cute but Financially Responsible Mug</h3>
-            <p>A mug with the Cute but Financially Responsible design.</p>
-            <div class="card-meta"><span class="price">$19.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869258318352745" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/floral-mirror-makeup-mug-1.webp" alt="Floral Mirror Makeup Mug, a white mug with a mirror and the words Today, I Choose Me" />
-          <img src="assets/merch/floral-mirror-makeup-mug-2.webp" alt="Floral Mirror Makeup Mug, a white mug with a mirror and the words Today, I Choose Me, second view" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>Floral Mirror Makeup Mug</h3>
-            <p>A floral mug with the words &ldquo;Today, I Choose Me.&rdquo;</p>
-            <div class="card-meta"><span class="price">$19.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732874097032335721" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/progress-not-perfection-mug-1.webp" alt="Progress, Not Perfection Mug, a white 11 oz mug with the Progress, Not Perfection design" />
-          <img src="assets/merch/progress-not-perfection-mug-2.webp" alt="Progress, Not Perfection Mug, a white 15 oz mug with the Progress, Not Perfection design" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>Progress, Not Perfection Mug</h3>
-            <p>A mug with the Progress, Not Perfection design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869280765809001" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/my-peace-is-my-priority-mug-1.webp" alt="My Peace Is My Priority Mug, a white 11 oz mug with the My Peace Is My Priority floral butterfly design" />
-          <img src="assets/merch/my-peace-is-my-priority-mug-2.webp" alt="My Peace Is My Priority Mug, a white 15 oz mug with the My Peace Is My Priority floral butterfly design" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>My Peace Is My Priority Mug</h3>
-            <p>A mug with the My Peace Is My Priority floral butterfly design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869246980821353" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/life-is-better-with-tea-mug-1.webp" alt="Life Is Better with a Cup of Tea Mug, a white 11 oz mug with the Life Is Better with a Cup of Tea design" />
-          <img src="assets/merch/life-is-better-with-tea-mug-2.webp" alt="Life Is Better with a Cup of Tea Mug, a white 15 oz mug with the Life Is Better with a Cup of Tea design" />
-          <div class="card-body">
-            <span class="card-cat">Mug</span>
-            <h3>Life Is Better with a Cup of Tea Mug</h3>
-            <p>A mug with the Life Is Better with a Cup of Tea design.</p>
-            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869245494333801" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/progress-not-perfection-notebook-1.webp" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design" />
-          <img src="assets/merch/progress-not-perfection-notebook-2.webp" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design, second view" />
-          <div class="card-body">
-            <span class="card-cat">Notebook</span>
-            <h3>Progress, Not Perfection Notebook</h3>
-            <p>A notebook with the Progress, Not Perfection design.</p>
-            <div class="card-meta"><span class="price">$17.99</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873658481938793" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/rest-is-part-of-the-plan-notebook-1.webp" alt="Rest Is Part of the Plan Notebook, a spiral notebook with the cozy floral design" />
-          <img src="assets/merch/rest-is-part-of-the-plan-notebook-2.webp" alt="Rest Is Part of the Plan Notebook, a spiral notebook with the cozy floral design, second view" />
-          <div class="card-body">
-            <span class="card-cat">Notebook</span>
-            <h3>Rest Is Part of the Plan Notebook</h3>
-            <p>A notebook with the Rest Is Part of the Plan design.</p>
-            <div class="card-meta"><span class="price">$17.99</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873645475467625" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/a-little-better-every-day-tote-1.webp" alt="A Little Better Every Day Tote, a canvas tote bag with the design on the front" />
-          <img src="assets/merch/a-little-better-every-day-tote-2.webp" alt="A Little Better Every Day Tote, a canvas tote bag with the design on the front, second view" />
-          <div class="card-body">
-            <span class="card-cat">Tote</span>
-            <h3>A Little Better Every Day Tote</h3>
-            <p>A tote bag with the A Little Better Every Day design.</p>
-            <div class="card-meta"><span class="price">$29.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873747458527593" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/my-peace-is-my-priority-tapestry-1.webp" alt="My Peace Is My Priority Wall Tapestry, with the lake sunrise design" />
-          <div class="card-body">
-            <span class="card-cat">Wall Tapestry</span>
-            <h3>My Peace Is My Priority Wall Tapestry</h3>
-            <p>A wall tapestry with the My Peace Is My Priority design.</p>
-            <div class="card-meta"><span class="price">$30.99</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873583720829289" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/spreadsheet-desk-mat-1.webp" alt="I&rsquo;ve Got a Spreadsheet for That Desk Mat, the flat design" />
-          <img src="assets/merch/spreadsheet-desk-mat-2.webp" alt="I&rsquo;ve Got a Spreadsheet for That Desk Mat, the flat design, second view" />
-          <div class="card-body">
-            <span class="card-cat">Desk Mat</span>
-            <h3>I&rsquo;ve Got a Spreadsheet for That Desk Mat</h3>
-            <p>A desk mat with the I&rsquo;ve Got a Spreadsheet for That design.</p>
-            <div class="card-meta"><span class="price">from $14.98</span><span class="sizes">$14.98 to $32.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732887596727767401" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/budgeting-love-language-desk-mat-1.webp" alt="Budgeting Is My Love Language Desk Mat, shown on a desk from above" />
-          <img src="assets/merch/budgeting-love-language-desk-mat-2.webp" alt="Budgeting Is My Love Language Desk Mat, shown on a desk from above, second view" />
-          <div class="card-body">
-            <span class="card-cat">Desk Mat</span>
-            <h3>Budgeting Is My Love Language Desk Mat</h3>
-            <p>A desk mat with the Budgeting Is My Love Language design.</p>
-            <div class="card-meta"><span class="price">from $14.98</span><span class="sizes">$14.98 to $32.98 by size</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732887714939441513" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/ive-tried-nothing-tumbler-1.webp" alt="I&rsquo;ve Tried Nothing Viking Tumbler, a black stainless tumbler with the design" />
-          <img src="assets/merch/ive-tried-nothing-tumbler-2.webp" alt="I&rsquo;ve Tried Nothing Viking Tumbler, a white stainless tumbler with the design" />
-          <div class="card-body">
-            <span class="card-cat">Stainless Tumbler</span>
-            <h3>I&rsquo;ve Tried Nothing Viking Tumbler</h3>
-            <p>A stainless tumbler with the I&rsquo;ve Tried Nothing Viking design.</p>
-            <div class="card-meta"><span class="price">$34.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888428646994281" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/patience-tumbler-1.webp" alt="Patience Viking Tumbler, a white stainless tumbler with the My Patience Is on Backorder design" />
-          <img src="assets/merch/patience-tumbler-2.webp" alt="Patience Viking Tumbler, a black stainless tumbler with the My Patience Is on Backorder design" />
-          <div class="card-body">
-            <span class="card-cat">Stainless Tumbler</span>
-            <h3>Patience Viking Tumbler</h3>
-            <p>A stainless tumbler with the Patience Viking design.</p>
-            <div class="card-meta"><span class="price">$34.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888487207735657" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/adulting-tumbler-1.webp" alt="Adulting Viking Tumbler, a white stainless tumbler with the Currently Unavailable for Adulting design" />
-          <img src="assets/merch/adulting-tumbler-2.webp" alt="Adulting Viking Tumbler, a black stainless tumbler with the Currently Unavailable for Adulting design" />
-          <div class="card-body">
-            <span class="card-cat">Stainless Tumbler</span>
-            <h3>Adulting Viking Tumbler</h3>
-            <p>A stainless tumbler with the Adulting Viking design.</p>
-            <div class="card-meta"><span class="price">$34.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888533528580457" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
-        <article class="card">
-          <img src="assets/merch/mentally-exhausted-tumbler-1.webp" alt="Mentally Exhausted Viking Tumbler, a white stainless tumbler with the Mentally Exhausted design" />
-          <img src="assets/merch/mentally-exhausted-tumbler-2.webp" alt="Mentally Exhausted Viking Tumbler, a black stainless tumbler with the Mentally Exhausted design" />
-          <div class="card-body">
-            <span class="card-cat">Stainless Tumbler</span>
-            <h3>Mentally Exhausted Viking Tumbler</h3>
-            <p>A stainless tumbler with the Mentally Exhausted Viking design.</p>
-            <div class="card-meta"><span class="price">$34.98</span></div>
-            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888993923502441" target="_blank" rel="noopener">Buy on TikTok Shop</a>
-          </div>
-        </article>
         <article class="card">
           <img src="assets/merch/caffeine-sarcasm-tee-1.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design" />
           <img src="assets/merch/caffeine-sarcasm-tee-2.webp" alt="Running on Caffeine and Pure Sarcasm Heavyweight T-Shirt, a heavyweight T-shirt with the Running on Caffeine and Pure Sarcasm design, in Pepper" />
@@ -902,6 +622,309 @@
             <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732917957738926441" target="_blank" rel="noopener">Buy on TikTok Shop</a>
           </div>
         </article>
+      </div>
+      <h2 class="merch-cat" id="hoodies">Hoodies &amp; Sweatshirts</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/merch/cozy-days-hoodie-1.webp" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model" />
+          <img src="assets/merch/cozy-days-hoodie-2.jpeg" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Cozy Days Hoodie</h3>
+            <p>The front reads &ldquo;Cozy Days, It&rsquo;s Okay, Breathe&rdquo; and the back reads &ldquo;You&rsquo;re Doing Your Best.&rdquo;</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732875605468025193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/rainy-day-hoodie-1.webp" alt="Saving for a Rainy Day Hoodie, a maroon hoodie with the Saving for a Rainy Day design, worn by a model" />
+          <img src="assets/merch/rainy-day-hoodie-2.webp" alt="Saving for a Rainy Day Hoodie, a maroon hoodie with the Saving for a Rainy Day design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Saving for a Rainy Day Hoodie</h3>
+            <p>A cozy hoodie with the Saving for a Rainy Day design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732882275922317673" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/mentally-exhausted-hoodie-1.webp" alt="Mentally Exhausted Hoodie, a blue hoodie with the Mentally Exhausted design, worn by a model" />
+          <img src="assets/merch/mentally-exhausted-hoodie-2.webp" alt="Mentally Exhausted Hoodie, a blue hoodie with the Mentally Exhausted design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Mentally Exhausted Hoodie</h3>
+            <p>A cozy hoodie with the Mentally Exhausted design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732881956995961193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/ive-tried-nothing-hoodie-1.webp" alt="I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie, a grey hoodie with the design, worn by a model" />
+          <img src="assets/merch/ive-tried-nothing-hoodie-2.webp" alt="I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie, a grey hoodie with the design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas Hoodie</h3>
+            <p>A cozy hoodie with the I&rsquo;ve Tried Nothing and I&rsquo;m All Out of Ideas design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732882343436259689" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/personality-hoodie.jpg" alt="Funny Personality Quote Hoodie, a white hoodie with I Can&rsquo;t Afford My Personality printed on the front" />
+          <img src="assets/merch/personality-hoodie-2.webp" alt="Funny Personality Quote Hoodie, the back view with Apparently, Bills Are Mandatory printed on the back" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Funny Personality Quote Hoodie</h3>
+            <p>The front reads &ldquo;I Can&rsquo;t Afford My Personality&rdquo; and the back reads &ldquo;Apparently, Bills Are Mandatory.&rdquo;</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732881943217017193" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/christmas-nap-hoodie-1.webp" alt="All I Want for Christmas Is a Nap Hoodie, a black holiday hoodie with the design, worn by a model" />
+          <img src="assets/merch/christmas-nap-hoodie-2.webp" alt="All I Want for Christmas Is a Nap Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>All I Want for Christmas Is a Nap Hoodie</h3>
+            <p>A cozy holiday hoodie with the All I Want for Christmas Is a Nap design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894806067220841" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/financially-festive-hoodie-1.webp" alt="Financially Festive, Emotionally Overdrawn Hoodie, a black holiday hoodie with the design, worn by a model" />
+          <img src="assets/merch/financially-festive-hoodie-2.webp" alt="Financially Festive, Emotionally Overdrawn Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Financially Festive, Emotionally Overdrawn Hoodie</h3>
+            <p>A cozy holiday hoodie with the Financially Festive, Emotionally Overdrawn design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894785810239849" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/festively-dressed-hoodie-1.webp" alt="Mentally Exhausted but Festively Dressed Hoodie, a black holiday hoodie with the design, worn by a model" />
+          <img src="assets/merch/festively-dressed-hoodie-2.webp" alt="Mentally Exhausted but Festively Dressed Hoodie, a black holiday hoodie with the design, worn by a model, second view" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>Mentally Exhausted but Festively Dressed Hoodie</h3>
+            <p>A cozy holiday hoodie with the Mentally Exhausted but Festively Dressed design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732894777087201641" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/you-reap-what-you-sow-hoodie-1.webp" alt="You Reap What You Sow Heavy Blend Hoodie, a light pink hoodie with the You Reap What You Sow design, worn by a model" />
+          <img src="assets/merch/you-reap-what-you-sow-hoodie-2.webp" alt="You Reap What You Sow Heavy Blend Hoodie, a white hoodie with the You Reap What You Sow design, flat front" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>You Reap What You Sow Heavy Blend Hoodie</h3>
+            <p>A heavy blend hoodie with the You Reap What You Sow design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732897086096183657" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/it-all-comes-out-in-the-wash-hoodie-1.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, a military green hoodie with the It All Comes Out in the Wash design, worn by a model" />
+          <img src="assets/merch/it-all-comes-out-in-the-wash-hoodie-2.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, a black hoodie with the It All Comes Out in the Wash design, flat front" />
+          <div class="card-body">
+            <span class="card-cat">Hoodie</span>
+            <h3>It All Comes Out in the Wash Heavy Blend Hoodie</h3>
+            <p>A heavy blend hoodie with the It All Comes Out in the Wash design.</p>
+            <div class="card-meta"><span class="price">$44.98</span><span class="sizes">3XL to 5XL $48.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732897028424634729" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+      </div>
+      <h2 class="merch-cat" id="mugs-tumblers">Mugs &amp; Tumblers</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/merch/ive-tried-nothing-tumbler-1.webp" alt="I&rsquo;ve Tried Nothing Viking Tumbler, a black stainless tumbler with the design" />
+          <img src="assets/merch/ive-tried-nothing-tumbler-2.webp" alt="I&rsquo;ve Tried Nothing Viking Tumbler, a white stainless tumbler with the design" />
+          <div class="card-body">
+            <span class="card-cat">Stainless Tumbler</span>
+            <h3>I&rsquo;ve Tried Nothing Viking Tumbler</h3>
+            <p>A stainless tumbler with the I&rsquo;ve Tried Nothing Viking design.</p>
+            <div class="card-meta"><span class="price">$34.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888428646994281" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/patience-tumbler-1.webp" alt="Patience Viking Tumbler, a white stainless tumbler with the My Patience Is on Backorder design" />
+          <img src="assets/merch/patience-tumbler-2.webp" alt="Patience Viking Tumbler, a black stainless tumbler with the My Patience Is on Backorder design" />
+          <div class="card-body">
+            <span class="card-cat">Stainless Tumbler</span>
+            <h3>Patience Viking Tumbler</h3>
+            <p>A stainless tumbler with the Patience Viking design.</p>
+            <div class="card-meta"><span class="price">$34.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888487207735657" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/adulting-tumbler-1.webp" alt="Adulting Viking Tumbler, a white stainless tumbler with the Currently Unavailable for Adulting design" />
+          <img src="assets/merch/adulting-tumbler-2.webp" alt="Adulting Viking Tumbler, a black stainless tumbler with the Currently Unavailable for Adulting design" />
+          <div class="card-body">
+            <span class="card-cat">Stainless Tumbler</span>
+            <h3>Adulting Viking Tumbler</h3>
+            <p>A stainless tumbler with the Adulting Viking design.</p>
+            <div class="card-meta"><span class="price">$34.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888533528580457" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/mentally-exhausted-tumbler-1.webp" alt="Mentally Exhausted Viking Tumbler, a white stainless tumbler with the Mentally Exhausted design" />
+          <img src="assets/merch/mentally-exhausted-tumbler-2.webp" alt="Mentally Exhausted Viking Tumbler, a black stainless tumbler with the Mentally Exhausted design" />
+          <div class="card-body">
+            <span class="card-cat">Stainless Tumbler</span>
+            <h3>Mentally Exhausted Viking Tumbler</h3>
+            <p>A stainless tumbler with the Mentally Exhausted Viking design.</p>
+            <div class="card-meta"><span class="price">$34.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732888993923502441" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/budgeting-love-language-mug-1.webp" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design" />
+          <img src="assets/merch/budgeting-love-language-mug-2.webp" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Budgeting Is My Love Language Mug</h3>
+            <p>A mug with the Budgeting Is My Love Language design.</p>
+            <div class="card-meta"><span class="price">$19.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869278001041769" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/cute-but-financially-responsible-mug-1.webp" alt="Cute but Financially Responsible Mug, a white mug with the floral budgeting design" />
+          <img src="assets/merch/cute-but-financially-responsible-mug-2.webp" alt="Cute but Financially Responsible Mug, a white mug with the floral budgeting design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Cute but Financially Responsible Mug</h3>
+            <p>A mug with the Cute but Financially Responsible design.</p>
+            <div class="card-meta"><span class="price">$19.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869258318352745" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/floral-mirror-makeup-mug-1.webp" alt="Floral Mirror Makeup Mug, a white mug with a mirror and the words Today, I Choose Me" />
+          <img src="assets/merch/floral-mirror-makeup-mug-2.webp" alt="Floral Mirror Makeup Mug, a white mug with a mirror and the words Today, I Choose Me, second view" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Floral Mirror Makeup Mug</h3>
+            <p>A floral mug with the words &ldquo;Today, I Choose Me.&rdquo;</p>
+            <div class="card-meta"><span class="price">$19.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732874097032335721" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/progress-not-perfection-mug-1.webp" alt="Progress, Not Perfection Mug, a white 11 oz mug with the Progress, Not Perfection design" />
+          <img src="assets/merch/progress-not-perfection-mug-2.webp" alt="Progress, Not Perfection Mug, a white 15 oz mug with the Progress, Not Perfection design" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Progress, Not Perfection Mug</h3>
+            <p>A mug with the Progress, Not Perfection design.</p>
+            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869280765809001" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/my-peace-is-my-priority-mug-1.webp" alt="My Peace Is My Priority Mug, a white 11 oz mug with the My Peace Is My Priority floral butterfly design" />
+          <img src="assets/merch/my-peace-is-my-priority-mug-2.webp" alt="My Peace Is My Priority Mug, a white 15 oz mug with the My Peace Is My Priority floral butterfly design" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>My Peace Is My Priority Mug</h3>
+            <p>A mug with the My Peace Is My Priority floral butterfly design.</p>
+            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869246980821353" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/life-is-better-with-tea-mug-1.webp" alt="Life Is Better with a Cup of Tea Mug, a white 11 oz mug with the Life Is Better with a Cup of Tea design" />
+          <img src="assets/merch/life-is-better-with-tea-mug-2.webp" alt="Life Is Better with a Cup of Tea Mug, a white 15 oz mug with the Life Is Better with a Cup of Tea design" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Life Is Better with a Cup of Tea Mug</h3>
+            <p>A mug with the Life Is Better with a Cup of Tea design.</p>
+            <div class="card-meta"><span class="price">$19.98</span><span class="sizes">15 oz $21.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732869245494333801" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+      </div>
+      <h2 class="merch-cat" id="home-living">Home &amp; Living</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/merch/my-peace-is-my-priority-tapestry-1.webp" alt="My Peace Is My Priority Wall Tapestry, with the lake sunrise design" />
+          <div class="card-body">
+            <span class="card-cat">Wall Tapestry</span>
+            <h3>My Peace Is My Priority Wall Tapestry</h3>
+            <p>A wall tapestry with the My Peace Is My Priority design.</p>
+            <div class="card-meta"><span class="price">$30.99</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873583720829289" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/spreadsheet-desk-mat-1.webp" alt="I&rsquo;ve Got a Spreadsheet for That Desk Mat, the flat design" />
+          <img src="assets/merch/spreadsheet-desk-mat-2.webp" alt="I&rsquo;ve Got a Spreadsheet for That Desk Mat, the flat design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Desk Mat</span>
+            <h3>I&rsquo;ve Got a Spreadsheet for That Desk Mat</h3>
+            <p>A desk mat with the I&rsquo;ve Got a Spreadsheet for That design.</p>
+            <div class="card-meta"><span class="price">from $14.98</span><span class="sizes">$14.98 to $32.98 by size</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732887596727767401" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/budgeting-love-language-desk-mat-1.webp" alt="Budgeting Is My Love Language Desk Mat, shown on a desk from above" />
+          <img src="assets/merch/budgeting-love-language-desk-mat-2.webp" alt="Budgeting Is My Love Language Desk Mat, shown on a desk from above, second view" />
+          <div class="card-body">
+            <span class="card-cat">Desk Mat</span>
+            <h3>Budgeting Is My Love Language Desk Mat</h3>
+            <p>A desk mat with the Budgeting Is My Love Language design.</p>
+            <div class="card-meta"><span class="price">from $14.98</span><span class="sizes">$14.98 to $32.98 by size</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732887714939441513" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+      </div>
+      <h2 class="merch-cat" id="accessories">Accessories</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="assets/merch/a-little-better-every-day-tote-1.webp" alt="A Little Better Every Day Tote, a canvas tote bag with the design on the front" />
+          <img src="assets/merch/a-little-better-every-day-tote-2.webp" alt="A Little Better Every Day Tote, a canvas tote bag with the design on the front, second view" />
+          <div class="card-body">
+            <span class="card-cat">Tote</span>
+            <h3>A Little Better Every Day Tote</h3>
+            <p>A tote bag with the A Little Better Every Day design.</p>
+            <div class="card-meta"><span class="price">$29.98</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873747458527593" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/progress-not-perfection-notebook-1.webp" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design" />
+          <img src="assets/merch/progress-not-perfection-notebook-2.webp" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Notebook</span>
+            <h3>Progress, Not Perfection Notebook</h3>
+            <p>A notebook with the Progress, Not Perfection design.</p>
+            <div class="card-meta"><span class="price">$17.99</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873658481938793" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/rest-is-part-of-the-plan-notebook-1.webp" alt="Rest Is Part of the Plan Notebook, a spiral notebook with the cozy floral design" />
+          <img src="assets/merch/rest-is-part-of-the-plan-notebook-2.webp" alt="Rest Is Part of the Plan Notebook, a spiral notebook with the cozy floral design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Notebook</span>
+            <h3>Rest Is Part of the Plan Notebook</h3>
+            <p>A notebook with the Rest Is Part of the Plan design.</p>
+            <div class="card-meta"><span class="price">$17.99</span></div>
+            <a class="btn btn-teal btn-sm" href="https://shop.tiktok.com/us/pdp/1732873645475467625" target="_blank" rel="noopener">Buy on TikTok Shop</a>
+          </div>
+        </article>
+      </div>
+      <div class="merch-info">
+        <h2>Sizing, shipping, and returns</h2>
+        <p><strong>Sizing.</strong> Hoodies are $44.98, with 3XL to 5XL at $48.98. Heavyweight tees run $22.98 to $25.98 by size, and lightweight tees run $19.98 to $21.98 by size. Mugs are $19.98 for 11 oz and, where shown, $21.98 for 15 oz. Desk mats run $14.98 to $32.98 by size. The sizes offered and the exact price for each item are on its card above and on its TikTok Shop listing.</p>
+        <p><strong>Shipping.</strong> Every merch item is sold through my TikTok Shop, and TikTok handles payment and shipping. Shipping options and delivery times are shown at checkout on the listing.</p>
+        <p><strong>Returns.</strong> If something arrives damaged or wrong, open the order in TikTok Shop and use the help options on that order. Returns and refunds for merch are handled there, under TikTok Shop's terms.</p>
       </div>
     </div>
   </section>

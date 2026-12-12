@@ -331,7 +331,7 @@
   @media (max-width:760px){ .brand-text{font-size:26px} }
   .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
   .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
-</style>
+.teelink{margin:14px 0 0;font-size:15px;text-align:center}.teelink a{color:#76543e;text-decoration:underline;text-underline-offset:3px}</style>
 <style>
   /* What’s Your Financial Toxic Trait? quiz: design supplied by Melissa (Dec 2, 2026), scoped to .quizwrap and #app so the site chrome is untouched */
   .quizwrap{background:#f5ecdf;padding:22px 16px 48px;color:#17494a;font:17px/1.5 Georgia,serif}
@@ -371,6 +371,7 @@
     <nav class="nav">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
       <a href="tracker.html">Calculator</a>
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
@@ -401,6 +402,7 @@
   <nav class="pagenav wrap" aria-label="Pages">
       <a href="index.html">Home</a>
       <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
       <a href="tracker.html">Calculator</a>
       <a href="things-i-use.html">Things I Use</a>
       <a href="blog.html">Blog</a>
@@ -468,7 +470,7 @@ function shuffle(a){a=[...a];for(let j=a.length-1;j>0;j--){let k=Math.floor(Math
 function intro(){app.innerHTML=`<h1>What’s Your Financial Toxic Trait?</h1><img alt="Vintage illustration of a woman holding money" src="${art[0]}"><p class="tag">Your wallet has trust issues. Let’s find out why.</p><p>10 questions. No judgment, just a little financial humor.</p><button class="primary" id="start">Let’s Find Out →</button>`;app.querySelector('#start').onclick=()=>{questions=shuffle(bank).slice(0,10);i=0;total=[];next()}}
 function next(){if(i===10){finish();return}let q=questions[i];app.innerHTML=`<small>QUESTION ${i+1} OF 10</small><progress max="10" value="${i+1}" aria-label="Quiz progress"></progress><h2 tabindex="-1"></h2><div id="answers"></div>`;app.querySelector('h2').textContent=q[0];app.querySelector('h2').focus();let locked=false;shuffle(q.slice(1).map((t,j)=>({t,p:j}))).forEach(o=>{let b=document.createElement('button');b.textContent=o.t;b.onclick=()=>{if(locked)return;locked=true;total.push(o.p);i++;next()};app.querySelector('#answers').append(b)})}
 function resultIndex(n){return [0,1,2,3,4].sort((a,b)=>n.filter(x=>x===b).length-n.filter(x=>x===a).length||n.lastIndexOf(b)-n.lastIndexOf(a))[0]}
-function finish(){let id=resultIndex(total),name=titles[id];app.innerHTML=`<small>YOUR FINANCIAL TOXIC TRAIT</small><h2 tabindex="-1">${name}</h2><img id="resultArt" alt="${name} illustrated result card" src="${art[id+1]}"><div class="actions"><button class="primary" id="save">Save result image</button><button id="copy">Copy quiz link</button><button id="again">Retake quiz</button></div><div class="sharerow"><small>Share your result</small><div class="pills"><a id="shfb" target="_blank" rel="noopener">Facebook</a><a id="shx" target="_blank" rel="noopener">X</a><a id="shpin" target="_blank" rel="noopener">Pinterest</a><a id="shwa" target="_blank" rel="noopener">WhatsApp</a></div></div><p id="status" role="status"></p><p><small>Just for fun: your closest match, not a financial assessment.</small></p>`;const status=app.querySelector('#status'),filename='lissasprints-money-trait-'+(id+1)+'.jpg';app.querySelector('#save').onclick=async()=>{try{let r=await fetch(art[id+1]);if(!r.ok)throw 0;let b=await r.blob(),a=document.createElement('a'),url=URL.createObjectURL(b);a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}catch(e){let a=document.createElement('a');a.href=art[id+1];a.download=filename;document.body.append(a);a.click();a.remove()}status.textContent='You can also press and hold the image to save it on your phone.'};let url='https://lissasprints.com/financial-toxic-trait-quiz-result-'+id+'.html',msg=`I got ${name} on the What’s Your Financial Toxic Trait? Quiz! What’s yours?`;let eu=encodeURIComponent(url),et=encodeURIComponent(msg),pop=e=>{e.preventDefault();let w=640,h=560;window.open(e.currentTarget.href,'quizshare','width='+w+',height='+h+',left='+Math.max(0,Math.round((screen.width-w)/2))+',top='+Math.max(0,Math.round((screen.height-h)/2)))};let shfb=app.querySelector('#shfb');shfb.href='https://www.facebook.com/sharer/sharer.php?u='+eu+'&quote='+et;shfb.onclick=pop;let shx=app.querySelector('#shx');shx.href='https://twitter.com/intent/tweet?text='+et+'&url='+eu;shx.onclick=pop;let shpin=app.querySelector('#shpin');shpin.href='https://pinterest.com/pin/create/button/?url='+eu+'&media='+encodeURIComponent('https://lissasprints.com/assets/og-trait-result-'+id+'.jpg')+'&description='+et;shpin.onclick=pop;let shwa=app.querySelector('#shwa');shwa.href='https://wa.me/?text='+et+'%20'+eu;shwa.onclick=pop;app.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);status.textContent='Quiz link copied.'}catch(e){status.textContent=url}};app.querySelector('#again').onclick=intro;app.querySelector('h2').focus()}
+function finish(){let id=resultIndex(total),name=titles[id];app.innerHTML=`<small>YOUR FINANCIAL TOXIC TRAIT</small><h2 tabindex="-1">${name}</h2><img id="resultArt" alt="${name} illustrated result card" src="${art[id+1]}">${merchPick({3:["https://shop.tiktok.com/us/pdp/1732874097032335721","Treating yourself? There's a mug for that: the Floral Mirror Makeup Mug ♡"],4:["https://shop.tiktok.com/us/pdp/1732869278001041769","There's a mug for that: Budgeting Is My Love Language ♡"]},id)}<div class="actions"><button class="primary" id="save">Save result image</button><button id="copy">Copy quiz link</button><button id="again">Retake quiz</button></div><div class="sharerow"><small>Share your result</small><div class="pills"><a id="shfb" target="_blank" rel="noopener">Facebook</a><a id="shx" target="_blank" rel="noopener">X</a><a id="shpin" target="_blank" rel="noopener">Pinterest</a><a id="shwa" target="_blank" rel="noopener">WhatsApp</a></div></div><p id="status" role="status"></p><p><small>Just for fun: your closest match, not a financial assessment.</small></p>`;const status=app.querySelector('#status'),filename='lissasprints-money-trait-'+(id+1)+'.jpg';app.querySelector('#save').onclick=async()=>{try{let r=await fetch(art[id+1]);if(!r.ok)throw 0;let b=await r.blob(),a=document.createElement('a'),url=URL.createObjectURL(b);a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000)}catch(e){let a=document.createElement('a');a.href=art[id+1];a.download=filename;document.body.append(a);a.click();a.remove()}status.textContent='You can also press and hold the image to save it on your phone.'};let url='https://lissasprints.com/financial-toxic-trait-quiz-result-'+id+'.html',msg=`I got ${name} on the What’s Your Financial Toxic Trait? Quiz! What’s yours?`;let eu=encodeURIComponent(url),et=encodeURIComponent(msg),pop=e=>{e.preventDefault();let w=640,h=560;window.open(e.currentTarget.href,'quizshare','width='+w+',height='+h+',left='+Math.max(0,Math.round((screen.width-w)/2))+',top='+Math.max(0,Math.round((screen.height-h)/2)))};let shfb=app.querySelector('#shfb');shfb.href='https://www.facebook.com/sharer/sharer.php?u='+eu+'&quote='+et;shfb.onclick=pop;let shx=app.querySelector('#shx');shx.href='https://twitter.com/intent/tweet?text='+et+'&url='+eu;shx.onclick=pop;let shpin=app.querySelector('#shpin');shpin.href='https://pinterest.com/pin/create/button/?url='+eu+'&media='+encodeURIComponent('https://lissasprints.com/assets/og-trait-result-'+id+'.jpg')+'&description='+et;shpin.onclick=pop;let shwa=app.querySelector('#shwa');shwa.href='https://wa.me/?text='+et+'%20'+eu;shwa.onclick=pop;app.querySelector('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(url);status.textContent='Quiz link copied.'}catch(e){status.textContent=url}};app.querySelector('#again').onclick=intro;app.querySelector('h2').focus()}
 intro();
 </script>
 <script>
@@ -513,6 +515,10 @@ intro();
     if(e.key==='Escape'||e.key==='Esc'||e.keyCode===27){closeAll(null);}
   });
 })();
+</script>
+<script>
+/* Optional per-result merch pick: friendly, optional, existing products only */
+function merchPick(map,id){var p=map[id];if(!p)return '';return '<p class="teelink"><a href="'+p[0]+'" target="_blank" rel="noopener">'+p[1]+'</a></p>'}
 </script>
 </body>
 </html>
