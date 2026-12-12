@@ -357,8 +357,23 @@
   .explore-card:focus-visible{outline:2px solid var(--teal-deep);outline-offset:4px;border-radius:var(--radius)}
   @media (max-width:720px){ .explore-grid{grid-template-columns:1fr;gap:26px} .explore-card,.explore-card.wide{grid-column:span 1} }
   .mk-more{text-align:center;color:var(--ink-soft);margin-top:20px}
-  .mk-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;max-width:920px;margin:0 auto}
+  .mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;max-width:1180px;margin:0 auto}
+  @media (max-width:1000px){ .mk-grid{grid-template-columns:1fr 1fr;gap:0 40px} }
   @media (max-width:720px){ .mk-grid{grid-template-columns:1fr} }
+  /* Desktop arrangement for the stacked mockup sections: entries sit multi-across on wide screens; the single-column stack above is the mobile presentation only */
+  @media (min-width:721px){
+    .fav-grid .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+    .fav-grid .mk-head,.fav-grid .mk-more{grid-column:1/-1}
+    .fav-grid .mk-entry{max-width:none;margin:0}
+    .how-grid .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0 32px}
+    .how-grid .mk-entry{max-width:none;margin:0}
+    #services .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+    #services .mk-head{grid-column:1/-1}
+    #services .mk-entry{max-width:none;margin:0}
+    .meet-grid .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+    .meet-grid .mk-head{grid-column:1/-1}
+    .meet-grid .mk-entry{max-width:none;margin:0}
+  }
   .mk-prod{text-align:center;padding:24px 4px;border-top:1px solid var(--line)}
   .mk-prod>img{height:180px;width:auto;max-width:100%;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:12px}
   .mk-prod .mk-imgs{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
@@ -547,7 +562,7 @@
   </section>
 
   <!-- FUN & FREE FAVORITES -->
-  <section class="mk">
+  <section class="mk fav-grid">
     <div class="wrap">
       <div class="mk-head">
         <h2>Fun &amp; Free Favorites</h2>
@@ -676,7 +691,7 @@
   </section>
 
   <!-- HOW IT WORKS -->
-  <section class="mk">
+  <section class="mk how-grid">
     <div class="wrap">
       <div class="mk-entry">
         <b class="num">1</b>
@@ -846,7 +861,7 @@
   </section>
 
   <!-- MEET MELISSA -->
-  <section class="mk">
+  <section class="mk meet-grid">
     <div class="wrap">
       <div class="mk-head">
         <h2>Meet Melissa</h2>
