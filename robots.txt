@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://lissasprints.com/sitemap.xml
+Disallow: /
