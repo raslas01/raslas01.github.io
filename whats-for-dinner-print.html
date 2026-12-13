@@ -21,16 +21,21 @@
   header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;border-bottom:2px solid #000;padding-bottom:12px;margin-bottom:18px}
   .brand{font:italic 26px Georgia,serif;font-weight:700}
   header a{color:#000}
-  header button{font:inherit;padding:8px 16px;border:1.5px solid #000;border-radius:8px;background:#fff;color:#000;cursor:pointer}
+  .print-btn{display:block;width:100%;min-height:56px;margin:14px 0 4px;font:inherit;font-size:19px;font-weight:700;padding:14px 22px;border:2px solid #000;border-radius:10px;background:#000;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .print-btn:active{background:#333}
+  header .print-btn{flex:1 1 100%;margin:6px 0 2px}
   .hint{flex:1 1 100%;margin:2px 0 0;font-size:15px}
   h2{font-size:23px;margin:26px 0 6px}
   h3{font-size:18px;margin:18px 0 4px}
   p{margin:8px 0}
   ul{margin:6px 0 12px;padding-left:22px}
   li{margin:3px 0}
+  footer.no-print{border-top:2px solid #000;margin-top:26px;padding-top:6px}
   @media print{
     .no-print{display:none!important}
     .wrap{max-width:none;padding:0}
+    li{break-inside:avoid}
+    @page{margin:0.6in}
   }
 </style>
 </head>
@@ -39,24 +44,113 @@
   <header class="no-print">
     <span class="brand">LissasPrints</span>
     <a href="whats-for-dinner.html">&larr; Back to What's for Dinner</a>
-    <button type="button" id="printBtn">Print this page</button>
-    <p class="hint">On a phone, if the button does nothing in this app, open this page in your web browser, or tap Share, then Print.</p>
+    <button type="button" class="print-btn" id="printBtnTop">Print this recipe</button>
+    <p class="hint">On a phone, tap the print button. If nothing happens inside an app, tap your browser's Share button, then Print, or open this same page in Safari or Chrome and tap print there. This page's link carries your recipe with it, so the recipe will still be here.</p>
   </header>
   <main id="content"></main>
+  <footer class="no-print">
+    <button type="button" class="print-btn" id="printBtnBottom">Print this recipe</button>
+  </footer>
 </div>
+<script src="assets/recipes-data.js"></script>
 <script>
   var content = document.getElementById('content');
-  var payload = null;
-  try { payload = JSON.parse(sessionStorage.getItem('lp-dinner-print')); } catch (e) { payload = null; }
-  var fresh = payload && payload.html && payload.ts && (Date.now() - payload.ts) < 30 * 60 * 1000;
-  if (fresh) {
-    content.innerHTML = payload.html;
-    if (payload.title) document.title = payload.title + ' | LissasPrints';
+  var qty = function (n) { return Number(n.toFixed(2)).toString(); };
+  var money = function (n) { return '$' + n.toFixed(2); };
+  var days = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  function load(k, d) { try { var v = JSON.parse(localStorage.getItem('lp-dinner-' + k)); return (v === null || v === undefined) ? d : v; } catch (e) { return d; } }
+  function norm(v){return v.toLowerCase().split(',')[0].replace(/\b(canned|frozen|chopped|thinly sliced|shredded|fresh|dry|cooked|firm|vegan|vegetarian)\b/g,'').replace(/\s+/g,' ').trim().replace(/ies\b/g,'y').replace(/s\b/g,'')}
+  function matches(n,w){var a=norm(n),b=norm(w);return !!b&&(a===b||a.split(' ').indexOf(b)>=0||a.endsWith(' '+b)||a.startsWith(b+' '))}
+  function tokens(v){return String(v||'').toLowerCase().split(/[,;\n]+/).map(function(x){return x.trim();}).filter(Boolean)}
+  function recipePrintHtml(r, s) {
+    return '<h2>' + r.title + '</h2><p>' + r.cuisine + ' · ' + r.minutes + ' minutes · ' + s + ' servings · estimated ' + money(r.cost * s / 2) + ' total</p><h3>Ingredients</h3><ul>' +
+      r.items.map(function (it) { return '<li>' + qty(it[1] * s / 2) + ' ' + it[2] + ' · ' + it[0] + '</li>'; }).join('') +
+      '</ul><h3>Directions</h3><p>' + r.method + '</p><p>Season to taste. Use safe food handling and heat leftovers to 165°F. Timing varies by equipment and serving size.</p>';
+  }
+  function shoppingPrintHtml(plan, bank) {
+    var totals = new Map();
+    Object.keys(plan).forEach(function (k) {
+      var p = plan[k], r = p && bank[p.id]; if (!r) return;
+      r.items.forEach(function (it) { var key = it[0] + ' | ' + it[2]; totals.set(key, (totals.get(key) || 0) + it[1] * p.s / 2); });
+    });
+    var pantryText = load('pantry', '');
+    var excludePantry = load('excludePantry', false);
+    function have(n) { return tokens(pantryText).some(function (w) { return matches(n, w); }); }
+    var keys = Array.from(totals.keys()).sort().filter(function (k) { return !excludePantry || !have(k.split(' | ')[0]); });
+    function category(n) {
+      if (/chicken breast|ground beef|ground pork|salmon|tuna/.test(n)) return 'Meat & seafood';
+      if (/cheddar|cheese|yogurt|eggs|feta/.test(n)) return 'Dairy & eggs';
+      if (/frozen/.test(n)) return 'Frozen';
+      if (/carrot|onion|broccoli|spinach|potato|cucumber|lemon|lime|cabbage|pepper|scallion|garlic$/.test(n) && !/powder|canned/.test(n)) return 'Produce';
+      return 'Pantry & other';
+    }
+    var cats = ['Produce','Meat & seafood','Dairy & eggs','Frozen','Pantry & other'];
+    var body = cats.map(function (c) {
+      var group = keys.filter(function (k) { return category(k.split(' | ')[0]) === c; });
+      return group.length ? '<h3>' + c + '</h3><ul>' + group.map(function (k) { var parts = k.split(' | '); return '<li>☐ ' + qty(totals.get(k)) + ' ' + parts[1] + ' · ' + parts[0] + '</li>'; }).join('') + '</ul>' : '';
+    }).join('');
+    var total = Object.keys(plan).reduce(function (sum, k) { var p = plan[k], r = p && bank[p.id]; return sum + (r ? r.cost * p.s / 2 : 0); }, 0);
+    return '<p>Estimated full ingredient cost for planned dinners: ' + money(total) + '. Not a checkout estimate; pantry exclusions do not reduce this total.</p>' + (body || '<p>No shopping items to display. Add dinners or check your pantry settings.</p>');
+  }
+  function planPrintHtml(plan, bank) {
+    var parts = days.map(function (d, i) {
+      var p = plan[i], r = p && bank[p.id];
+      return '<h2>' + d + '</h2>' + (r ? recipePrintHtml(r, p.s) : '<p>No dinner planned</p>');
+    }).join('');
+    return parts + '<h2>Combined shopping list</h2>' + shoppingPrintHtml(plan, bank) + '<p>From What\'s for Dinner at lissasprints.com</p>';
+  }
+
+  var params = new URLSearchParams(location.search);
+  var bank = window.DINNER_BANK || null;
+  var html = null, title = null, btnLabel = 'Print this page';
+
+  if (bank && params.get('r') !== null) {
+    var r = bank[Number(params.get('r'))];
+    if (r) {
+      var s = Math.min(12, Math.max(1, Math.round(Number(params.get('s')) || 2)));
+      title = r.title;
+      html = recipePrintHtml(r, s) + '<p>From What\'s for Dinner at lissasprints.com</p>';
+      btnLabel = 'Print this recipe';
+    }
+  } else if (bank && params.get('plan') !== null) {
+    var plan = {};
+    var spec = params.get('plan');
+    if (spec && spec.indexOf(':') >= 0) {
+      spec.split(',').forEach(function (part) { var bits = part.split(':'); if (bits.length === 3) plan[bits[0]] = { id: Number(bits[1]), s: Number(bits[2]) }; });
+    } else {
+      plan = load('plan', {});
+    }
+    if (plan && Object.keys(plan).length) {
+      title = 'Your week of dinners';
+      html = planPrintHtml(plan, bank);
+      btnLabel = 'Print your week of dinners';
+    }
+  }
+
+  if (!html) {
+    var payload = null;
+    try { payload = JSON.parse(sessionStorage.getItem('lp-dinner-print')); } catch (e) { payload = null; }
+    var fresh = payload && payload.html && payload.ts && (Date.now() - payload.ts) < 30 * 60 * 1000;
+    if (fresh) {
+      html = payload.html;
+      title = payload.title || null;
+      btnLabel = payload.mode === 'plan' ? 'Print your week of dinners' : 'Print this recipe';
+    }
+  }
+
+  if (html) {
+    content.innerHTML = html;
+    if (title) document.title = title + ' | LissasPrints';
+    document.getElementById('printBtnTop').textContent = btnLabel;
+    document.getElementById('printBtnBottom').textContent = btnLabel;
     setTimeout(function () { window.print(); }, 400);
   } else {
     content.innerHTML = '<h2>Nothing to print yet</h2><p>Head back to What\'s for Dinner, pick a recipe or plan your week, and tap Print there. Your recipe will be waiting here, ready to print.</p>';
+    document.querySelector('footer.no-print').style.display = 'none';
   }
-  document.getElementById('printBtn').onclick = function () { window.print(); };
+  function doPrint() { window.print(); }
+  document.getElementById('printBtnTop').onclick = doPrint;
+  document.getElementById('printBtnBottom').onclick = doPrint;
 </script>
 </body>
 </html>
