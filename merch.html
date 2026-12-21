@@ -188,6 +188,11 @@
   .chip:hover{border-color:var(--teal)}
   .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
   a.chip{text-decoration:none}
+  .merch-search{display:flex;gap:8px;flex:1 1 260px;max-width:430px}
+  .merch-search input{flex:1;min-width:0;padding:10px 16px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:16px;background:var(--surface);color:var(--ink)}
+  .merch-search input:focus{outline:2px solid var(--teal);outline-offset:1px}
+  .merch-search button{padding:10px 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:inherit;font-weight:700;cursor:pointer}
+  .merch-noresults{display:none;margin:4px 0 18px;color:var(--ink-soft)}
   @media (max-width:760px){
     .chips{gap:2px 20px}
     .chip{
@@ -422,7 +427,7 @@
       <a href="contact.html">Contact</a>
   </nav>
 </header>
-<div class="salebar">50% off all printables. Use code <strong>PRINTABLES50</strong> at checkout.</div>
+<div class="salebar">Winter Sale: 50% off all printables. No code needed.</div>
 
 
 <main>
@@ -445,7 +450,12 @@
           <a class="chip" href="#accessories">Accessories</a>
           <a class="chip" href="shop.html">Printable shop</a>
         </div>
+        <form class="merch-search" id="merch-search" role="search">
+          <input type="search" id="merch-search-input" placeholder="Search merch: try mug, hoodie, coffee" aria-label="Search merch" />
+          <button type="submit">Search</button>
+        </form>
       </div>
+      <p class="merch-noresults" id="merch-noresults">Nothing matches that search. Try a word like mug, hoodie, or coffee.</p>
       <h2 class="merch-cat" id="t-shirts">T-Shirts</h2>
       <div class="grid">
         <article class="card">
@@ -958,7 +968,7 @@
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/emotional-support-tumbler-1.webp" alt="Emotional Support Beverage Tumbler, a gray 40 oz stainless tumbler with the Emotional Support Beverage design" />
+          <img src="assets/merch/emotional-support-tumbler-1.webp" alt="Emotional Support Beverage Tumbler, a mint 40 oz stainless tumbler with the Emotional Support Beverage design" />
           <img src="assets/merch/emotional-support-tumbler-2.webp" alt="Emotional Support Beverage Tumbler, a white 40 oz stainless tumbler with the Emotional Support Beverage design" />
           <div class="card-body">
             <span class="card-cat">Stainless Tumbler</span>
@@ -1054,7 +1064,7 @@
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/cup-is-full-tumbler-1.webp" alt="My Cup Is Full, My Patience Is Not Tumbler, a gray 40 oz stainless tumbler with the My Cup Is Full, My Patience Is Not design" />
+          <img src="assets/merch/cup-is-full-tumbler-1.webp" alt="My Cup Is Full, My Patience Is Not Tumbler, a mint 40 oz stainless tumbler with the My Cup Is Full, My Patience Is Not design" />
           <img src="assets/merch/cup-is-full-tumbler-2.webp" alt="My Cup Is Full, My Patience Is Not Tumbler, a white 40 oz stainless tumbler with the My Cup Is Full, My Patience Is Not design" />
           <div class="card-body">
             <span class="card-cat">Stainless Tumbler</span>
@@ -1084,9 +1094,9 @@
             <span class="card-cat">Mug</span>
             <h3>Cute but Financially Responsible Mug</h3>
             <p>A mug with the Cute but Financially Responsible design.</p>
-            <div class="card-meta"><span class="price">$22.98</span></div>
+            <div class="card-meta"><span class="price">$22.98</span><span class="sizes">15 oz $25.98</span></div>
             <div class="sizes">Free shipping</div>
-            <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4619776537/cute-but-financially-responsible-mug" target="_blank" rel="noopener">Buy on Etsy</a>
+            <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4645159293/cute-but-financially-responsible-mug" target="_blank" rel="noopener">Buy on Etsy</a>
           </div>
         </article>
         <article class="card">
@@ -1193,6 +1203,18 @@
             <p>A mug with the Peace and My Favorite Things design.</p>
             <div class="card-meta"><span class="price">$22.98</span><span class="sizes">15 oz $25.98</span></div>
             <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4619801666/peace-and-my-favorite-things-floral-mug" target="_blank" rel="noopener">Buy on Etsy</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/merch/slow-mornings-mug-1.webp" alt="Slow Mornings Mug, a white mug with the Slow Mornings coffee and books design" />
+          <img src="assets/merch/slow-mornings-mug-2.webp" alt="Slow Mornings Mug, a white mug with the Slow Mornings coffee and books design, second view" />
+          <div class="card-body">
+            <span class="card-cat">Mug</span>
+            <h3>Slow Mornings Mug</h3>
+            <p>A mug with the Slow Mornings design.</p>
+            <div class="card-meta"><span class="price">$22.98</span><span class="sizes">15 oz $25.98</span></div>
+            <div class="sizes">Free shipping</div>
+            <a class="btn btn-teal btn-sm" href="https://www.etsy.com/listing/4645150727/slow-mornings-mug" target="_blank" rel="noopener">Buy on Etsy</a>
           </div>
         </article>
       </div>
@@ -1408,6 +1430,49 @@
   }
   window.addEventListener('scroll',onScroll,{passive:true});
   onScroll();
+})();
+</script>
+<script>
+/* Merch search: filter the cards on this page as the visitor types */
+(function(){
+  var form=document.getElementById('merch-search');
+  var input=document.getElementById('merch-search-input');
+  var noresults=document.getElementById('merch-noresults');
+  if(!form||!input){return;}
+  var cards=document.querySelectorAll('#merch article.card');
+  var heads=document.querySelectorAll('#merch h2.merch-cat');
+  function apply(){
+    var q=input.value.replace(/^\s+|\s+$/g,'').toLowerCase();
+    var visible=0;
+    for(var i=0;i<cards.length;i++){
+      var show=!q||cards[i].textContent.toLowerCase().indexOf(q)>-1;
+      cards[i].style.display=show?'':'none';
+      if(show){visible++;}
+    }
+    for(var j=0;j<heads.length;j++){
+      var grid=heads[j].nextElementSibling;
+      if(!grid){continue;}
+      var any=false;
+      var kids=grid.querySelectorAll('article.card');
+      for(var k=0;k<kids.length;k++){
+        if(kids[k].style.display!=='none'){any=true;break;}
+      }
+      heads[j].style.display=any?'':'none';
+      grid.style.display=any?'':'none';
+    }
+    if(noresults){noresults.style.display=(q&&visible===0)?'block':'none';}
+  }
+  input.addEventListener('input',apply);
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    apply();
+    for(var i=0;i<cards.length;i++){
+      if(cards[i].style.display!=='none'){
+        cards[i].scrollIntoView({block:'start'});
+        break;
+      }
+    }
+  });
 })();
 </script>
 </body>
