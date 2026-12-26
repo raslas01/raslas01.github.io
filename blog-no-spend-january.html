@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="A no-spend January that works on a real paycheck: the bills still get paid, the extras pause, exceptions are written down before the month starts, the pantry gets eaten first, and every saved dollar gets a job on payday. Everyday help for everyday life." />
+<link rel="canonical" href="https://lissasprints.com/blog-no-spend-january.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="LissasPrints" />
+<meta property="og:title" content="A No-Spend January That Actually Works on a Real Paycheck | LissasPrints" />
+<meta property="og:description" content="A no-spend January that works on a real paycheck: the bills still get paid, the extras pause, exceptions are written down before the month starts, the pantry gets eaten first, and every saved dollar gets a job on payday. Everyday help for everyday life." />
+<meta property="og:url" content="https://lissasprints.com/blog-no-spend-january.html" />
+<meta property="og:image" content="https://lissasprints.com/assets/blog-no-spend-january.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<title>A No-Spend January That Actually Works on a Real Paycheck | LissasPrints</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FZSR5CQ5RC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FZSR5CQ5RC');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light;
+    --bg:#FAF5EC;
+    --surface:#F1E7D3;
+    --surface-2:#EAE0C8;
+    --ink:#43302A;
+    --ink-soft:#75604F;
+    --line:#D8C9AE;
+    --teal:#7C8A64;
+    --teal-deep:#5F6F4B;
+    --teal-band:#5C6B47;
+    --coral:#B0824F;
+    --coral-soft:#EAE0C8;
+    --sun:#B0824F;
+    --sun-soft:#F1E7D3;
+    --green:#5F6F4B;
+    --radius:14px;
+    --shadow:0 2px 6px rgba(32,28,40,.07),0 14px 34px -18px rgba(32,28,40,.25);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#FAF5EC;
+      --surface:#F1E7D3;
+      --surface-2:#EAE0C8;
+      --ink:#43302A;
+      --ink-soft:#75604F;
+      --line:#D8C9AE;
+      --teal:#7C8A64;
+      --teal-deep:#5F6F4B;
+      --teal-band:#5C6B47;
+      --coral:#B0824F;
+      --coral-soft:#EAE0C8;
+      --sun:#B0824F;
+      --sun-soft:#F1E7D3;
+      --green:#5F6F4B;
+      --shadow:0 2px 6px rgba(0,0,0,.35),0 14px 34px -18px rgba(0,0,0,.6);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Karla",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:17px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.disp{font-family:"Archivo",system-ui,sans-serif;line-height:1.12;margin:0}
+  img{max-width:100%;display:block}
+  a{color:var(--teal-deep)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:50;background:var(--bg);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+  .brand img{height:34px;width:auto}
+  .brand .logo-dark{display:none}
+  @media (prefers-color-scheme: dark){
+    .brand .logo-light{display:none}
+    .brand .logo-dark{display:block}
+  }
+  .nav{margin-left:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  .nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15.5px}
+  .nav a:hover{color:var(--teal)}
+  /* Quizzes dropdown */
+  .navdrop{position:relative}
+  .navdrop-btn{background:none;border:0;padding:0;font-family:inherit;font-weight:700;font-size:15.5px;color:var(--ink);cursor:pointer}
+  .navdrop-btn:hover{color:var(--teal)}
+  .navdrop-menu{position:absolute;top:calc(100% + 10px);left:0;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:8px;min-width:220px;display:none;flex-direction:column;z-index:60}
+  .navdrop-menu{max-height:min(72vh,560px);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+  .navdrop:hover .navdrop-menu,.navdrop:focus-within .navdrop-menu{display:flex}
+  .navdrop.open .navdrop-menu{display:flex}
+  .navdrop.closed .navdrop-menu{display:none}
+  .nav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+  .nav .navdrop-menu a:hover{background:var(--surface)}
+  @media (max-width:760px){ .navdrop{display:none} }
+  .pagenav .navdrop{display:block}
+  .pagenav .navdrop-btn{font-family:"Archivo",sans-serif;font-size:15px}
+  .pagenav .navdrop-menu{left:auto;right:0}
+  .pagenav .navdrop-menu a{padding:8px 10px;border-radius:7px;white-space:nowrap}
+  .pagenav .navdrop-menu a:hover{background:var(--surface)}
+  .btn{
+    display:inline-block;font-family:"Archivo",sans-serif;font-weight:800;
+    text-decoration:none;border-radius:999px;padding:12px 22px;font-size:16px;
+    border:2px solid transparent;cursor:pointer;text-align:center;
+  }
+  .btn-teal{background:var(--teal);color:#FAF5EC}
+  .btn-teal:hover{background:var(--teal-deep);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn-teal:hover{color:#FAF5EC} }
+  .btn-ink{background:var(--ink);color:var(--bg)}
+  .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-sm{padding:9px 18px;font-size:15px}
+  .btn-shop{white-space:nowrap}
+  @media (max-width:760px){ .nav a:not(.btn){display:none} .brand img{height:29px} }
+
+  /* ---------- hero ---------- */
+  .hero{padding:52px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  @media (max-width:900px){ .hero-grid{grid-template-columns:1fr} }
+  .hero h1{font-size:clamp(34px,5.2vw,52px);font-weight:900;letter-spacing:-.01em}
+  .hero h1 .hl{color:var(--teal)}
+  .hero p.lede{font-size:19.5px;color:var(--ink-soft);margin:18px 0 26px;max-width:34em}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .hero-note{margin-top:16px;font-size:15px;color:var(--ink-soft)}
+  .freebie{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px;position:relative;
+  }
+  .freebie img{border-radius:9px;width:100%}
+  .freebie-tag{
+    position:absolute;top:-14px;right:18px;background:var(--coral);color:#fff;
+    font-family:"Archivo",sans-serif;font-weight:800;font-size:14.5px;
+    padding:7px 14px;border-radius:999px;transform:rotate(2deg);
+  }
+  .freebie-body{padding:16px 4px 4px}
+  .freebie-body h2{font-size:22px;font-weight:800}
+  .freebie-body p{color:var(--ink-soft);margin:8px 0 16px}
+  .facts{
+    display:flex;flex-wrap:wrap;gap:10px 26px;margin:44px 0 6px;padding:18px 0;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:15.5px;
+  }
+  .facts span{display:flex;align-items:center;gap:9px}
+  .facts i{width:9px;height:9px;border-radius:50%;background:var(--teal);flex:none}
+  .facts span:nth-child(2) i{background:var(--coral)}
+  .facts span:nth-child(3) i{background:var(--sun)}
+  .facts span:nth-child(4) i{background:var(--green)}
+
+  /* ---------- sections ---------- */
+  section{padding:58px 0}
+  .sec-head{max-width:44em;margin-bottom:28px}
+  .sec-head h2{font-size:clamp(27px,3.6vw,36px);font-weight:900}
+  .sec-head p{color:var(--ink-soft);font-size:18px;margin:10px 0 0}
+  .band-teal{background:var(--teal-band);color:#FAF5EC}
+  .band-teal .sec-head p{color:#CDE8EA}
+  .band-sun{background:var(--sun-soft)}
+
+  /* ---------- shop ---------- */
+  .shop-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:14.5px;
+    padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);
+    background:var(--surface);color:var(--ink);cursor:pointer;
+  }
+  .chip:hover{border-color:var(--teal)}
+  .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .search{
+    margin-left:auto;flex:1 1 220px;max-width:330px;
+    font:inherit;font-size:16px;padding:11px 16px;border-radius:999px;
+    border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
+  }
+  .search:focus{outline:2px solid var(--teal);outline-offset:1px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:20px}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(32,28,40,.05);
+  }
+  .card img{width:100%;height:auto;object-fit:contain}
+  .cover-frame{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:var(--surface-2)}
+  .cover-frame::before{content:"";position:absolute;inset:-24px;background-image:var(--coverbg);background-size:cover;background-position:center;filter:blur(18px)}
+  .cover-frame img{width:100%;height:100%;object-fit:contain;position:relative;display:block}
+  .card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .card-cat{font-family:"Archivo",sans-serif;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
+  .card h3{font-size:18.5px;font-weight:800;line-height:1.25}
+  .card p{margin:0;color:var(--ink-soft);font-size:15.5px;flex:1}
+  .card-meta{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px}
+  .price{font-family:"Archivo",sans-serif;font-weight:900;font-size:21px}
+  .sizes{font-size:13.5px;color:var(--ink-soft)}
+  .card .btn{margin-top:10px}
+  .noresults{display:none;padding:34px;text-align:center;color:var(--ink-soft);border:1.5px dashed var(--line);border-radius:var(--radius)}
+  .also-etsy{margin-top:26px;color:var(--ink-soft);font-size:16px}
+
+  /* ---------- steps ---------- */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:820px){ .steps{grid-template-columns:1fr} }
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .step b.num{
+    display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;
+    background:var(--sun);color:#43302A;font-family:"Archivo",sans-serif;font-weight:900;font-size:18px;margin-bottom:12px;
+  }
+  .step h3{font-size:19px;font-weight:800;margin-bottom:6px}
+  .step p{margin:0;color:var(--ink-soft)}
+
+  /* ---------- services / feature splits ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media (max-width:880px){ .split{grid-template-columns:1fr} }
+  .split img.frame{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+  .split h2{font-size:clamp(26px,3.4vw,34px);font-weight:900}
+  .split p{color:var(--ink-soft);font-size:17.5px}
+  .band-teal .split p{color:#D7EEEF}
+  .ticks{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:10px}
+  .ticks li{padding-left:30px;position:relative;font-size:16.5px}
+  .ticks li::before{
+    content:"";position:absolute;left:0;top:3px;width:19px;height:19px;border-radius:50%;
+    background:var(--teal);
+    -webkit-mask:none;
+  }
+  .ticks li::after{
+    content:"";position:absolute;left:6.5px;top:7.5px;width:6px;height:9px;
+    border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(42deg);
+  }
+  .band-teal .ticks li::before{background:var(--sun)}
+  .band-teal .ticks li::after{border-color:#43302A}
+  .price-line{font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;margin:0 0 14px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){ .duo{grid-template-columns:1fr} }
+  .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .svc-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .svc-body h3{font-size:21px;font-weight:800}
+  .svc-body p{margin:0;color:var(--ink-soft);flex:1}
+  .svc-body .btn{align-self:flex-start;margin-top:8px}
+
+  /* ---------- things I use ---------- */
+  .use-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .use-group{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+  .use-group h3{font-size:18px;font-weight:800;margin-bottom:12px;color:var(--teal-deep)}
+  @media (prefers-color-scheme: dark){ .use-group h3{color:var(--teal)} }
+  .use-group ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+  .use-group li{font-size:15.5px;color:var(--ink-soft)}
+  .use-group li b{color:var(--ink);display:block;font-size:16px}
+  .use-group a{font-weight:700;font-size:14.5px;text-decoration:none}
+  .use-group a:hover{text-decoration:underline}
+  .disclosure{
+    margin-top:22px;font-size:14.5px;color:var(--ink-soft);
+    background:var(--surface-2);border-radius:var(--radius);padding:16px 20px;
+  }
+
+  /* ---------- blog / group / about ---------- */
+  .blog-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  @media (max-width:820px){ .blog-grid{grid-template-columns:1fr} }
+  .post{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .post .date{font-family:"Archivo",sans-serif;font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral)}
+  .post h3{font-size:22px;font-weight:800;margin:8px 0 10px}
+  .post p{color:var(--ink-soft);margin:0 0 18px}
+  .group-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;box-shadow:var(--shadow);
+  }
+  @media (max-width:700px){ .group-card{grid-template-columns:1fr} }
+  .group-card img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+  .group-card h3{font-size:24px;font-weight:900;margin-bottom:8px}
+  .group-card p{color:var(--ink-soft);margin:0 0 18px;max-width:46em}
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  @media (max-width:880px){ .about-grid{grid-template-columns:1fr} }
+  .about-photo{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+  .about-grid h2{font-size:clamp(26px,3.4vw,34px);font-weight:900;margin-bottom:14px}
+  .about-grid p{color:var(--ink-soft);font-size:17.5px}
+  .channels{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+  .channels a{
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:14.5px;text-decoration:none;
+    border:1.5px solid var(--line);border-radius:999px;padding:8px 15px;color:var(--ink);background:var(--surface);
+  }
+  .channels a:hover{border-color:var(--teal);color:var(--teal)}
+
+  footer{border-top:1px solid var(--line);padding:38px 0 46px;margin-top:10px}
+  .foot{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:flex-start;justify-content:space-between}
+  .foot img{height:30px;width:auto}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+  .foot nav a{color:var(--ink-soft);text-decoration:none;font-weight:700;font-size:15px}
+  .foot nav a:hover{color:var(--teal)}
+  .foot small{display:block;width:100%;color:var(--ink-soft);font-size:13.5px;margin-top:8px}
+
+  .nav a.cur{color:var(--teal)}
+  .pagenav{display:none}
+  @media (max-width:760px){
+    .pagenav{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:10px;padding-bottom:12px;border-top:1px solid var(--line)}
+    .pagenav a{color:var(--ink);text-decoration:none;font-family:"Archivo",sans-serif;font-weight:700;font-size:15px}
+    .pagenav a.cur{color:var(--teal)}
+  }
+  .feat-more{margin-top:26px}
+  /* ---------- article pages ---------- */
+  .article{max-width:720px;margin:0 auto}
+  .article .date{font-family:"Archivo",sans-serif;font-weight:700;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--coral)}
+  .article h1{font-size:clamp(30px,4.4vw,42px);font-weight:900;margin:10px 0 6px}
+  .article h2{font-size:clamp(22px,3vw,27px);font-weight:800;margin:38px 0 10px}
+  .article p{color:var(--ink-soft);font-size:18px;margin:0 0 18px}
+  .article ul{color:var(--ink-soft);font-size:18px;margin:0 0 18px;padding-left:22px}
+  .article li{margin-bottom:10px}
+  .article a{font-weight:700}
+  .article hr{border:none;border-top:1px solid var(--line);margin:34px 0}
+  .article .signoff{font-family:"Archivo",sans-serif;font-weight:700;color:var(--ink);margin-top:30px}
+  .article .backlink{display:inline-block;margin-top:8px;font-family:"Archivo",sans-serif;font-weight:700;text-decoration:none}
+  .article .backlink:hover{text-decoration:underline}
+
+
+  .brand{text-decoration:none}
+  .brand-text{font-family:"Archivo",sans-serif;font-weight:900;font-size:31px;letter-spacing:-.01em;color:var(--ink);line-height:1;white-space:nowrap}
+  .brand-text .p{color:var(--teal)}
+  .foot .brand-text{font-size:27px}
+  @media (max-width:760px){ .brand-text{font-size:26px} }
+  .slogan{font-family:"Archivo",sans-serif;font-weight:800;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:0 0 16px}
+  .foot .slogan{font-size:13.5px;margin:12px 0 2px;width:100%}
+
+  /* Mobile compact header: full header at the top of the page; after scrolling, a compact sticky bar with only the logo and a menu button */
+  .compact-toggle{display:none}
+  @media (max-width:760px){
+    .topbar .topbar-in{transition:padding .25s ease}
+    .topbar.compact .topbar-in{padding-top:7px;padding-bottom:7px}
+    .topbar.compact .nav{display:none}
+    .topbar.compact .pagenav{display:none}
+    .topbar.compact.menu-open .pagenav{display:flex}
+    .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "A No-Spend January That Actually Works on a Real Paycheck",
+  "description": "A no-spend January that works on a real paycheck: the bills still get paid, the extras pause, exceptions are written down before the month starts, the pantry gets eaten first, and every saved dollar gets a job on payday.",
+  "url": "https://lissasprints.com/blog-no-spend-january.html",
+  "mainEntityOfPage": "https://lissasprints.com/blog-no-spend-january.html",
+  "image": "https://lissasprints.com/icon.webp",
+  "author": {
+    "@type": "Person",
+    "name": "Melissa Smith"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "LissasPrints",
+    "url": "https://lissasprints.com/",
+    "slogan": "Everyday help for everyday life"
+  }
+}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <button class="compact-toggle" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html" class="cur">Blog</a>
+      <a href="about.html">About</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+          <a href="wheel-of-adulting/">Wheel of Adulting</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">Shop on Etsy</a>
+      <a class="btn btn-teal btn-sm btn-shop" href="https://payhip.com/lissasprints" target="_blank" rel="noopener">Shop on Payhip</a>
+    </nav>
+  </div>
+  <nav class="pagenav wrap" aria-label="Pages">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html" class="cur">Blog</a>
+      <a href="about.html">About</a>
+      <div class="navdrop">
+        <button class="navdrop-btn" type="button" aria-haspopup="true">Fun &amp; Free ▾</button>
+        <div class="navdrop-menu">
+          <a href="quizzes.html">Fun &amp; Free</a>
+          <a href="adulting-quiz.html">Adulting Survival Quiz</a>
+          <a href="personality-quiz.html">Personality Quiz</a>
+          <a href="money-personality-quiz.html">Money Personality Quiz</a>
+          <a href="battery-quiz.html">Battery Quiz</a>
+          <a href="financial-toxic-trait-quiz.html">Financial Toxic Trait Quiz</a>
+          <a href="overthinker-quiz.html">Overthinker Quiz</a>
+          <a href="savings-challenges.html">Savings Challenges</a>
+          <a href="daily-reset.html">Daily Reset</a>
+          <a href="daily-brain-break.html">Daily Brain Break</a>
+          <a href="adulting-emergency-kit.html">Adulting Emergency Kit</a>
+          <a href="whats-for-dinner.html">What's for Dinner?</a>
+          <a href="wheel-of-adulting/">Wheel of Adulting</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <article class="article">
+        <span class="date">Dec 27, 2026</span>
+        <h1>A No-Spend January That Actually Works on a Real Paycheck</h1>
+
+        <p>Every January, no-spend challenges show up everywhere. No buying anything, all month, no exceptions. And every January, plenty of people find themselves struggling by the second week because that version was built for someone whose life doesn't look like ours.</p>
+
+        <p>I live on a real paycheck. Bills land when they land. Kids need things. The car doesn't care that it's January.</p>
+
+        <p>That's why my no-spend month has rules that bend without breaking. It works because of that, not in spite of it.</p>
+
+        <p>Here's how I do it.</p>
+
+        <h2>Start with what a no-spend month actually means.</h2>
+
+        <p>It doesn't mean spending zero dollars. Rent, utilities, insurance, debt payments, and groceries aren't failures. They're life.</p>
+
+        <p>A no-spend month means pausing unnecessary spending: the unplanned takeout, the clearance rack finds, and the little treats that add up to a big number by the 31st.</p>
+
+        <p>The bills get paid. The extras get paused.</p>
+
+        <p>That distinction makes all the difference.</p>
+
+        <h2>Write your exceptions down before January starts.</h2>
+
+        <p>This is the part many challenges skip, and it's the part that saves the month.</p>
+
+        <p>Before January 1st, I sit down with the calendar and write out the expenses I already know are coming: a birthday, a school expense, or a prescription refill.</p>
+
+        <p>Those go on the exception list ahead of time. When they happen, they're part of the plan, not a cheat.</p>
+
+        <p>And if an unexpected essential expense comes up, take care of it. Real life doesn't stop because you're doing a challenge.</p>
+
+        <p>Deciding once, calmly, beats deciding thirty times in store aisles.</p>
+
+        <h2>Eat from the pantry first.</h2>
+
+        <p>Some of the easiest savings are already sitting in your kitchen.</p>
+
+        <p>Before the month starts, I take a quick inventory of the freezer and pantry and build January meals around what I already have.</p>
+
+        <p>I still buy fresh basics like milk, eggs, and bread, but my grocery list becomes a shorter fill-in list.</p>
+
+        <p>If you're staring into the fridge wondering what to make, try my free <a href="https://lissasprints.com/whats-for-dinner.html"><strong>What's for Dinner?</strong></a> tool at LissasPrints.com. It's a simple way to make meal planning easier and use what you already have.</p>
+
+        <h2>Tell your money where the saved dollars go.</h2>
+
+        <p>A no-spend month that leaves extra money sitting in checking can easily turn into extra spending in February.</p>
+
+        <p>Every payday in January, I look at what I didn't spend and give those dollars a job.</p>
+
+        <ul>
+          <li>Make an extra debt payment.</li>
+          <li>Build a sinking fund.</li>
+          <li>Add to emergency savings.</li>
+          <li>Set money aside for an upcoming bill.</li>
+        </ul>
+
+        <p>Even if it's only a few dollars, it counts.</p>
+
+        <h2>Track the days where you can see them.</h2>
+
+        <p>I mark each no-spend day on a page I can look at because a streak you can see is a streak you want to protect.</p>
+
+        <p>There's a free <a href="https://lissasprints.com/savings-challenges.html"><strong>30-Day No-Spend Challenge</strong></a> on my website to help you get started. I also keep track of my progress alongside my regular budget planner pages, so everything stays connected to my bills and paydays.</p>
+
+        <p>When a day goes sideways, I mark it honestly and keep going.</p>
+
+        <p>One unplanned purchase doesn't erase all the progress you've made.</p>
+
+        <h2>Plan your weak spots, not just your rules.</h2>
+
+        <p>Mine are the grocery store add-ons and the gas station snack runs after a long shift.</p>
+
+        <p>Yours might be the online sale emails or the drive-thru on the way home.</p>
+
+        <p>Whatever it is, name it now and put one small obstacle in its way.</p>
+
+        <ul>
+          <li>Unsubscribe from tempting sale emails.</li>
+          <li>Keep a snack in your work bag.</li>
+          <li>Remove saved payment information from shopping apps.</li>
+          <li>Make a list before heading to the store.</li>
+        </ul>
+
+        <p>Willpower at the end of a long day is a weak plan. A plan you made on a calm morning is a strong one.</p>
+
+        <h2>Progress, not perfection.</h2>
+
+        <p>By the end of January, the point isn't just how much money you've saved. It's proving to yourself that you can make more intentional choices with the paycheck you already have.</p>
+
+        <p>You don't need a perfect month, a bigger paycheck, or a completely different life to start making progress.</p>
+
+        <p>You just need a realistic plan that works for you.</p>
+
+        <p>February gets a little easier when January gives you a fresh start.</p>
+
+        <p><strong>Ready to give it a try?</strong></p>
+
+        <p>Visit LissasPrints.com for my free <a href="https://lissasprints.com/savings-challenges.html">30-Day No-Spend Challenge</a> and <a href="https://lissasprints.com/whats-for-dinner.html">What's for Dinner?</a> tool.</p>
+
+        <p>If you want to organize your finances beyond January, my <a href="https://lissasprints.com/products/paycheck-to-paycheck-budget-planner.html"><strong>Paycheck to Paycheck Budget Planner</strong></a> is built around real paydays, and my <a href="https://lissasprints.com/products/2027-budget-planner-bundle.html"><strong>2027 Budget Planner Bundle</strong></a> keeps the entire year organized in one place. Both are available in the shop.</p>
+
+        <p>Let's make January about progress, not punishment. 🤎</p>
+
+        <p>Thank you for visiting LissasPrints — Every day help for every day life.</p>
+
+        <p class="signoff">Melissa, LissasPrints</p>
+        <a class="backlink" href="blog.html">&larr; Back to the blog</a>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="index.html" aria-label="LissasPrints home"><span class="brand-text">Lissas<span class="p">Prints</span></span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="merch.html">Merch</a>
+      <a href="tracker.html">Calculator</a>
+      <a href="index.html#free">Free plan</a>
+      <a href="index.html#turo">Turo pack</a>
+      <a href="things-i-use.html">Things I Use</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ &amp; Policies</a>
+    </nav>
+    <p class="slogan">Everyday help for everyday life.</p>
+    <small>© 2026 LissasPrints · Wellsburg, West Virginia. Digital planners are instant-download files. Paperback journals are printed to order; see each listing for shipping details. As an Amazon Associate I earn from qualifying purchases.</small>
+  </div>
+</footer>
+<script>
+/* Fun & Free dropdown: tap/click toggle for touch devices (hover still works on desktop) */
+(function(){
+  var drops=document.querySelectorAll('.navdrop');
+  function closeDrop(drop){
+    drop.classList.remove('open');
+    drop.classList.add('closed');
+    var b=drop.querySelector('.navdrop-btn');
+    if(b){
+      b.setAttribute('aria-expanded','false');
+      if(document.activeElement===b){b.blur();}
+    }
+  }
+  function closeAll(except){
+    for(var i=0;i<drops.length;i++){
+      if(drops[i]!==except){closeDrop(drops[i]);}
+    }
+  }
+  for(var i=0;i<drops.length;i++){
+    (function(drop){
+      var btn=drop.querySelector('.navdrop-btn');
+      if(!btn){return;}
+      btn.setAttribute('aria-expanded','false');
+      btn.addEventListener('click',function(e){
+        e.stopPropagation();
+        var willOpen=!drop.classList.contains('open');
+        closeAll(drop);
+        if(willOpen){drop.classList.remove('closed');drop.classList.add('open');btn.setAttribute('aria-expanded','true');}
+        else{closeDrop(drop);}
+      });
+      drop.addEventListener('mouseenter',function(){drop.classList.remove('closed');});
+      var menu=drop.querySelector('.navdrop-menu');
+      if(menu){
+        menu.addEventListener('click',function(e){e.stopPropagation();});
+      }
+    })(drops[i]);
+  }
+  document.addEventListener('click',function(){closeAll(null);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'||e.key==='Esc'||e.keyCode===27){closeAll(null);}
+  });
+})();
+</script>
+<script>
+/* Mobile compact header: shrink the sticky header once the visitor scrolls; the full header returns at the top */
+(function(){
+  var bar=document.querySelector('header.topbar');
+  if(!bar){return;}
+  var toggle=bar.querySelector('.compact-toggle');
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset||0;
+    if(y>140){bar.classList.add('compact');}
+    else if(y<50){
+      bar.classList.remove('compact');
+      bar.classList.remove('menu-open');
+      if(toggle){toggle.setAttribute('aria-expanded','false');}
+    }
+  }
+  if(toggle){
+    toggle.addEventListener('click',function(){
+      var open=bar.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
