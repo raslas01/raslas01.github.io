@@ -1453,7 +1453,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -2111,7 +2111,7 @@ var PRODUCTS = [
  ["2027 Sinking Funds", 1.99, "debt", "2027-sinking-funds", "Set money aside a little at a time for predictable future costs, so annual bills, holidays, and big expenses stop landing as emergencies. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/yMz7S", SIZES],
  ["2027 Debt Payoff Plan", 1.99, "debt", "2027-debt-payoff-plan", "List your debts, select a priority order, and plan payments that fit inside your budget, all on one clear page. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/bV4Re", SIZES],
  ["2027 Debt Payment Tracker", 1.99, "debt", "2027-debt-payment-tracker", "Track a debt month by month with the opening balance, interest and fees, your payment, and the ending balance, so you can see the number move. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/etIoR", SIZES],
- ["2027 Annual Money Overview", 1.99, "budget", "2027-annual-money-overview", "A whole year of money on one page: transfer in your actual monthly totals and watch income, outflows, savings, and debt paid tell the story of your 2027. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/e6iu5", SIZES],
+ ["2027 Annual Money Overview", 1.99, "budget", "2027-annual-money-overview", "A whole year of money on one page: transfer in your actual monthly totals and watch income, outflows, savings, and debt paid tell the story of your 2027. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/e6iu5", SIZES, "1.00"],
  ["2027 Year-End Reflection", 1.99, "budget", "2027-year-end-reflection", "Close out 2027 with a guided one page reflection: notice the progress, even when the year changed your plans. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/ebnm2", SIZES],
  ["2027 Notes & Next Steps", 1.99, "budget", "2027-notes-and-next-steps", "A lined notes page for the details that make the plan yours, with room to set down your next steps where you will actually see them. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/0tEau", SIZES],
  ["2027 Extra Payment Log", 1.99, "debt", "2027-extra-payment-log", "Keep every extra payment in one place: log the date, the debt or goal it went to, and the amount, then watch your extra payments add up across the year. This single page comes from the 2027 Budget Planner Complete Bundle.", "https://payhip.com/b/lNqgU", SIZES],
@@ -2138,9 +2138,9 @@ function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 function trackLP(eventName, prodName, prodSlug){
   if (typeof gtag === "function"){ gtag("event", eventName, {product_name: prodName, product_slug: prodSlug}); }
 }
-function salePrice(v){ if (v === 5.98) return "2.99"; if (v === 1.99) return "0.99"; return null; }
-function priceHTML(v){ var s = salePrice(v); return s ? "<s>$" + v.toFixed(2) + "</s> $" + s : "$" + v.toFixed(2); }
-function priceText(v){ var s = salePrice(v); return s ? "$" + s + " (was $" + v.toFixed(2) + ")" : "$" + v.toFixed(2); }
+function salePrice(v, o){ if (o) return o; if (v === 5.98) return "2.99"; if (v === 1.99) return "0.99"; return null; }
+function priceHTML(v, o){ var s = salePrice(v, o); return s ? "<s>$" + v.toFixed(2) + "</s> $" + s : "$" + v.toFixed(2); }
+function priceText(v, o){ var s = salePrice(v, o); return s ? "$" + s + " (was $" + v.toFixed(2) + ")" : "$" + v.toFixed(2); }
 PRODUCTS.forEach(function(p, idx){
   var card = document.createElement("article");
   card.className = "card";
@@ -2152,7 +2152,7 @@ PRODUCTS.forEach(function(p, idx){
       '<span class="card-cat">' + CATNAME[p[2]] + '</span>' +
       '<h3>' + esc(p[0]) + '</h3>' +
       '<p>' + esc(p[4]) + '</p>' +
-      '<div class="card-meta"><span class="price">' + priceHTML(p[1]) + '</span><span class="sizes">' + esc(p[6]) + '</span></div>' +
+      '<div class="card-meta"><span class="price">' + priceHTML(p[1], p[7]) + '</span><span class="sizes">' + esc(p[6]) + '</span></div>' +
       '<a class="btn btn-teal btn-sm lemonsqueezy-button" href="' + p[5] + '">Buy now</a>' +
       '<button class="btn btn-ghost btn-sm peek-open" type="button" data-i="' + idx + '">Peek inside</button>' +
       '<a class="card-link" href="products/' + pageSlug(p[3]) + '.html">See full details</a>' +
@@ -2291,7 +2291,7 @@ document.addEventListener("click", function(e){
       } else {
         var p = PRODUCTS[parseInt(t.getAttribute("data-i"), 10)];
         openPeek({
-          name: p[0], price: priceText(p[1]), sizes: p[6],
+          name: p[0], price: priceText(p[1], p[7]), sizes: p[6],
           cover: "assets/covers/" + p[3] + ".jpg", slug: p[3], desc: p[4], altkw: PROD_ALT[p[3]] || "", ls: "",
           payhip: p[5], payhipLabel: "Get it on Payhip"
         }, t);
@@ -2348,7 +2348,7 @@ function fallbackCopy(text){
     if (PRODUCTS[i][3] === want){
       var p = PRODUCTS[i];
       openPeek({
-        name: p[0], price: priceText(p[1]), sizes: p[6],
+        name: p[0], price: priceText(p[1], p[7]), sizes: p[6],
         cover: "assets/covers/" + p[3] + ".jpg", slug: p[3], desc: p[4], altkw: PROD_ALT[p[3]] || "", ls: "",
         payhip: p[5], payhipLabel: "Get it on Payhip"
       }, null);
