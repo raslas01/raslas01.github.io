@@ -136,6 +136,10 @@
     .topbar.compact.menu-open .pagenav{display:flex}
     .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
   }
+  .peek{padding:16px 0 8px}
+  .peek h2{font-size:26px;font-weight:900;margin-bottom:14px}
+  .peek-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+  .peek-grid img{width:100%;height:auto}
 </style>
 </head>
 <body>
@@ -206,6 +210,12 @@
       <p class="price"><s>$5.98</s> $2.99</p>
       <p class="meta">Personalized planner setup service &middot; PDF delivered within 48 hours</p>
       <p class="desc">Add this to any planner and it arrives already set up for your life: your name on the cover, your payday dates marked through the planner, your real spending categories written in, and your first month's budget pages started for you. Answer four quick questions at checkout; your personalized PDF lands within 48 hours, alongside the original blank planner.</p>
+      <section class="peek">
+        <h2>Peek inside</h2>
+        <div class="peek-grid">
+          <img src="../assets/samples/make-it-mine-1.jpg" alt="Make It Mine, sample page 1" loading="lazy" />
+        </div>
+      </section>
       <div class="buyrow">
         <a class="btn btn-teal" href="https://payhip.com/b/jNaK9">Buy now</a>
         <a class="btn btn-ghost" href="https://www.etsy.com/listing/4598691914" target="_blank" rel="noopener">Also on Etsy</a>
