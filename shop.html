@@ -909,7 +909,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -926,7 +926,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -943,7 +943,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -960,7 +960,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -977,7 +977,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -994,7 +994,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1011,7 +1011,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1028,7 +1028,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1045,7 +1045,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1062,7 +1062,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1198,7 +1198,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1215,7 +1215,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1232,7 +1232,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1249,7 +1249,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1266,7 +1266,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1283,7 +1283,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -1317,7 +1317,7 @@
         "offers": {
           "@type": "Offer",
           "priceCurrency": "USD",
-          "price": 0.99,
+          "price": 1.00,
           "availability": "https://schema.org/InStock"
         }
       }
@@ -2138,7 +2138,7 @@ function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 function trackLP(eventName, prodName, prodSlug){
   if (typeof gtag === "function"){ gtag("event", eventName, {product_name: prodName, product_slug: prodSlug}); }
 }
-function salePrice(v, o){ if (o) return o; if (v === 5.98) return "2.99"; if (v === 1.99) return "0.99"; return null; }
+function salePrice(v, o){ if (o) return o; if (v === 5.98) return "2.99"; if (v === 1.99) return "1.00"; return null; }
 function priceHTML(v, o){ var s = salePrice(v, o); return s ? "<s>$" + v.toFixed(2) + "</s> $" + s : "$" + v.toFixed(2); }
 function priceText(v, o){ var s = salePrice(v, o); return s ? "$" + s + " (was $" + v.toFixed(2) + ")" : "$" + v.toFixed(2); }
 PRODUCTS.forEach(function(p, idx){
