@@ -371,7 +371,7 @@
     <ol style="margin:8px 0 4px;padding-left:22px">
       <li style="margin-bottom:8px"><b>Add this month's paychecks.</b> Every check that lands this month, with the amount.</li>
       <li style="margin-bottom:8px"><b>Save first.</b> Tap Save First and set money aside before the bills get a dollar. Even $25 counts.</li>
-      <li style="margin-bottom:8px"><b>Add all your bills for the month.</b> Rent, electric, car payment, all of it. The tracker adds them up and tells you what to set aside from each paycheck, and about how much that is a week, so the money is sitting there when each bill comes due.</li>
+      <li style="margin-bottom:8px"><b>Add all your bills for the month.</b> Rent, electric, car payment, all of it. The tracker adds them up and tells you the average to set aside from each paycheck, and about how much that is a week. This is a monthly average, not a due-date plan, so check which bills are due before your next payday.</li>
       <li><b>See what is left over.</b> Whatever is left after bills, savings, and sinking funds is yours to spend or send somewhere smart.</li>
     </ol>
     <div class="savefirst" style="margin-top:16px">
@@ -413,8 +413,8 @@
     <div class="bar"><div id="paidBar" style="width:0%"></div></div>
     <p class="cap" id="paidCap" style="margin:8px 0 0">Bills paid so far: $0 of $0</p>
     <div class="setaside">
-      <h3>Set aside for bills: <span class="amt" id="setAsideCheck">$0</span> from each paycheck</h3>
-      <p id="setAsideText">Add your bills and paychecks, and this tells you what to hold back from every check so the bills are covered when they come due. That works out to about <b id="setAsideWeek">$0 a week</b>.</p>
+      <h3>Average to set aside for bills: <span class="amt" id="setAsideCheck">$0</span> from each paycheck</h3>
+      <p id="setAsideText">Add your bills and paychecks, and this tells you the average to set aside per paycheck. This is a monthly average, not a due-date plan. Check which bills are due before your next payday. That works out to about <b id="setAsideWeek">$0 a week</b>.</p>
     </div>
   </div>
 
@@ -657,7 +657,7 @@ $('dfj-add').onclick=()=>{if($('dfj-debts').children.length<30){makeDebt();chang
     $("setAsideCheck").textContent = fmt(perCheck);
     $("setAsideWeek").textContent = fmt(perWeek) + " a week";
     if (t.billsTotal > 0) {
-      $("setAsideText").innerHTML = "Your bills this month total <b>" + fmt(t.billsTotal) + "</b>. Hold back <b>" + fmt(perCheck) + "</b> from each paycheck (" + n + (n === 1 ? " paycheck" : " paychecks") + " this month) and every bill is covered when it comes due. That works out to about <b>" + fmt(perWeek) + " a week</b>.";
+      $("setAsideText").innerHTML = "Your bills this month total <b>" + fmt(t.billsTotal) + "</b>. Hold back <b>" + fmt(perCheck) + "</b> from each paycheck (" + n + (n === 1 ? " paycheck" : " paychecks") + " this month). This is a monthly average, not a due-date plan. Check which bills are due before your next payday. That works out to about <b>" + fmt(perWeek) + " a week</b>.";
     }
     save();
   }
