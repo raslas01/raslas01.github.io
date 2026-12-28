@@ -1721,7 +1721,6 @@
           </div>
         </article>
       </div>
-      <div class="noresults" id="noresults">Nothing matches that search. Try a different word, or browse a category above.</div>
       <p class="also-etsy">Also on Etsy: <a href="https://www.etsy.com/shop/LissasPrintsStore" target="_blank" rel="noopener">etsy.com/shop/LissasPrintsStore</a>, same planners.</p>
     </div>
   </section>
@@ -2139,7 +2138,11 @@ function pageSlug(s){ return PAGE_SLUGS[s] || s; }
 var grid = document.getElementById("grid");
 var chipsEl = document.getElementById("chips");
 var searchEl = document.getElementById("search");
-var noresults = document.getElementById("noresults");
+var noresults = document.createElement("div");
+noresults.className = "noresults";
+noresults.id = "noresults";
+noresults.textContent = "Nothing matches that search. Try a different word, or browse a category above.";
+grid.parentNode.insertBefore(noresults, grid.nextSibling);
 var activeCat = "all";
 
 function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }

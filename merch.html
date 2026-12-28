@@ -461,7 +461,6 @@
           <button type="submit">Search</button>
         </form>
       </div>
-      <p class="merch-noresults" id="merch-noresults">Nothing matches that search. Try a word like mug, hoodie, or coffee.</p>
       <h2 class="merch-cat" id="valentines-day">Valentine's Day</h2>
       <div class="grid">
         <article class="card">
@@ -1591,7 +1590,12 @@
 (function(){
   var form=document.getElementById('merch-search');
   var input=document.getElementById('merch-search-input');
-  var noresults=document.getElementById('merch-noresults');
+  var noresults=document.createElement('p');
+  noresults.className='merch-noresults';
+  noresults.id='merch-noresults';
+  noresults.textContent='Nothing matches that search. Try a word like mug, hoodie, or coffee.';
+  noresults.style.display='none';
+  form.parentNode.insertBefore(noresults, form.nextSibling);
   if(!form||!input){return;}
   var cards=document.querySelectorAll('#merch article.card');
   var heads=document.querySelectorAll('#merch h2.merch-cat');
