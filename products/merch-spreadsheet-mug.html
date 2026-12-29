@@ -330,7 +330,21 @@
   });
 })();
 </script>
-<script>/* Mobile compact header removed: the bar now stays one size while scrolling */</script>
+<script>
+/* Mobile header: always the slim bar (logo + menu button) so it never changes size while scrolling */
+(function(){
+  var bar=document.querySelector('header.topbar');
+  if(!bar){return;}
+  bar.classList.add('compact');
+  var toggle=bar.querySelector('.compact-toggle');
+  if(toggle){
+    toggle.addEventListener('click',function(){
+      var open=bar.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+  }
+})();
+</script>
 
 <script>
 (function(){
