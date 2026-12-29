@@ -734,6 +734,10 @@
       <div class="mk-entry">
         <img class="mk-cover" src="assets/free-paycheck.jpg" alt="Cover of the Free Paycheck Spending Plan: a one-page plan that gives every paycheck deposit a job" />
         <p>Give every deposit a job the day it lands: bills first, everyday spending with an honest number, a little to savings, and a clear view of what is left over. It is the free one-page version of my Paycheck to Paycheck Budget Planner, over on Payhip.</p>
+<div class="worksheet-download" style="text-align:center;margin:20px auto 24px;max-width:400px">
+          <a class="btn btn-teal" href="https://payhip.com/b/sVDWH">Get the free planner</a>
+          <p class="form-disclaimer">No marketing signup required. Your free planner is available even if you do not join the email list.</p>
+        </div>
 <div id="worksheet-form">
 <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1793197");</style>
 <style type="text/css">
@@ -791,8 +795,8 @@
     <div class="ml-form-embedWrapper embedForm">
       <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
         <div class="ml-form-embedContent" style=" ">
-          <h4>Get the Free Paycheck Spending Plan</h4>
-          <p>Pop your email in the form below and the free Paycheck Spending Plan comes straight to your inbox, along with budget tips and new planner releases. It is also on Payhip, if you would rather grab it there: <a href="https://payhip.com/b/sVDWH" target="_blank" rel="noopener">payhip.com/b/sVDWH</a>. No spam, unsubscribe anytime.</p>
+          <h4>Join my email list (optional)</h4>
+          <p>Want more helpful budgeting tips, offers, and new product announcements? Sign up below and confirm your email address. You can get the free planner above without subscribing.</p>
         </div>
         <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2750946/forms/202602332935948109/subscribe" data-code="" method="post" target="_blank">
           <div class="ml-form-formContent">
@@ -806,9 +810,16 @@
               </div>
             </div>
           </div>
+          <div class="ml-form-consent" style="clear:both;margin:0 0 16px;text-align:left">
+            <label for="marketing-consent" style="display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.5;color:#43302a;cursor:pointer">
+              <input id="marketing-consent" type="checkbox" required style="width:18px;height:18px;flex:0 0 18px;margin-top:3px;accent-color:#5F6F4B" aria-describedby="marketing-privacy">
+              <span>Yes, I’d like to receive exclusive offers, promotions, new product announcements and helpful budgeting tips from LissasPrints. I can unsubscribe at any time.</span>
+            </label>
+            <p id="marketing-privacy" style="font-size:12px;margin:8px 0 0;line-height:1.5">Optional for the free planner. See our <a href="faq.html#privacy">Privacy Policy</a>.</p>
+          </div>
           <input type="hidden" name="ml-submit" value="1">
           <div class="ml-form-embedSubmit">
-            <button type="submit" class="primary">Join the list</button>
+            <button type="submit" class="primary">Subscribe to the optional email list</button>
             <button disabled="disabled" style="display: none;" type="button" class="loading">
               <div class="ml-form-embedSubmitLoad"></div>
               <span class="sr-only">Loading...</span>
@@ -819,14 +830,27 @@
       </div>
       <div class="ml-form-successBody row-success" style="display: none">
         <div class="ml-form-successContent">
-          <h4>You are in.</h4>
-          <p>Check your inbox for your welcome note, and grab the free Paycheck Spending Plan on Payhip anytime.</p>
+          <h4>Check your inbox.</h4>
+          <p>Confirm your email address to join the list. You can still get your free planner <a href="https://payhip.com/b/sVDWH">on Payhip</a> without confirming a subscription.</p>
         </div>
       </div>
     </div>
   </div>
 </div>
 <script>
+  // The free download never submits this marketing form. Prevent a newsletter
+  // submission unless the person affirmatively selects the optional consent.
+  (function () {
+    var form = document.querySelector('#worksheet-form .ml-block-form');
+    var consent = document.getElementById('marketing-consent');
+    form.addEventListener('submit', function (event) {
+      if (!consent.checked) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        consent.reportValidity();
+      }
+    }, true);
+  })();
   function ml_webform_success_47741879() {
     var $ = ml_jQuery || jQuery;
     $('.ml-subscribe-form-47741879 .row-success').show();
@@ -837,7 +861,7 @@
 <script>
   fetch("https://assets.mailerlite.com/jsonp/2750946/forms/202602332935948109/takel")
 </script>
-<p class="form-disclaimer">By subscribing, you agree to receive promotional emails from LissasPrints. No spam, and you can unsubscribe anytime.</p>
+<p class="form-disclaimer">Subscription requires email confirmation. The free planner is yours either way.</p>
 </div>
       </div>
     </div>
