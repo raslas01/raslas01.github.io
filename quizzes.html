@@ -575,6 +575,28 @@
   .quizwrap-o .quiz-foot{font:12px/1.6 Georgia,serif;color:#476f70;text-align:center;margin:24px 8px}
   @media(max-width:400px){.quiz-mast-o{font-size:30px}}
 </style>
+<style>
+  /* Consistent primary actions across the Fun & Free hub. Keep answer choices,
+     secondary controls, artwork and result accents in their existing palettes. */
+  #appA button.primary, #appP button.primary, #appM button.primary,
+  #appB button.primary, #appT button.primary, #appO button.primary,
+  .hub-card-btn {
+    background: var(--teal-deep);
+    border-color: var(--teal-deep);
+    color: #fff;
+  }
+  #appA button.primary:hover, #appP button.primary:hover, #appM button.primary:hover,
+  #appB button.primary:hover, #appT button.primary:hover, #appO button.primary:hover,
+  #appA button.primary:focus-visible, #appP button.primary:focus-visible, #appM button.primary:focus-visible,
+  #appB button.primary:focus-visible, #appT button.primary:focus-visible, #appO button.primary:focus-visible,
+  .hub-card:hover .hub-card-btn, .hub-card:focus-visible .hub-card-btn {
+    background: #48563a;
+    border-color: #48563a;
+    color: #fff;
+    outline: 2px solid var(--teal-deep);
+    outline-offset: 2px;
+  }
+</style>
 </head>
 <body>
 
