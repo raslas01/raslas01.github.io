@@ -328,18 +328,28 @@
 })();
 </script>
 <script>
-/* Mobile header: always the slim bar (logo + menu button) so it never changes size while scrolling */
+/* Mobile compact header: shrink the sticky header once the visitor scrolls; the full header returns at the top */
 (function(){
   var bar=document.querySelector('header.topbar');
   if(!bar){return;}
-  bar.classList.add('compact');
   var toggle=bar.querySelector('.compact-toggle');
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset||0;
+    if(y>140){bar.classList.add('compact');}
+    else if(y<50){
+      bar.classList.remove('compact');
+      bar.classList.remove('menu-open');
+      if(toggle){toggle.setAttribute('aria-expanded','false');}
+    }
+  }
   if(toggle){
     toggle.addEventListener('click',function(){
       var open=bar.classList.toggle('menu-open');
       toggle.setAttribute('aria-expanded',open?'true':'false');
     });
   }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
 })();
 </script>
 
