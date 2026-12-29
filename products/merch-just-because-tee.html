@@ -142,6 +142,17 @@
     .topbar.compact.menu-open .pagenav{display:flex}
     .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
   }
+
+  .carousel{position:relative;max-width:620px;margin:0 auto}
+  .carousel .slide{display:none;margin:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .carousel .slide.active{display:block}
+  .carousel .slide img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block}
+  .carousel figcaption{display:none}
+  .carousel .cnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:2;padding:0}
+  .carousel .cprev{left:10px}
+  .carousel .cnext{right:10px}
+  .carousel .ccount{position:absolute;right:12px;bottom:12px;background:rgba(60,50,40,.78);color:#fff;font-size:12.5px;padding:3px 10px;border-radius:999px;z-index:2}
+  .ccap{text-align:center;color:var(--ink-soft);font-size:14.5px;min-height:22px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -204,68 +215,73 @@
 <div class="wrap">
   <p class="crumbs"><a href="../merch.html">Merch</a> &rsaquo; T-Shirts &rsaquo; Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt</p>
   <div class="product">
-    <div class="gallery">
-      <figure>
+    <div class="carousel">
+      <figure class="slide active">
         <img src="../assets/merch/just-because-tee-white.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in White" />
         <figcaption>Shown in White</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-terracotta.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Terracotta" />
         <figcaption>Shown in Terracotta</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-brick.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Brick" />
         <figcaption>Shown in Brick</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-ivory.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Ivory" />
         <figcaption>Shown in Ivory</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-mustard.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Mustard" />
         <figcaption>Shown in Mustard</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-espresso.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Espresso" />
         <figcaption>Shown in Espresso</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-butter.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Butter" />
         <figcaption>Shown in Butter</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-pepper.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Pepper" />
         <figcaption>Shown in Pepper</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-granite.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Granite" />
         <figcaption>Shown in Granite</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-light-green.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Light Green" />
         <figcaption>Shown in Light Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-island-reef.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Island Reef" />
         <figcaption>Shown in Island Reef</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-bay.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Bay" />
         <figcaption>Shown in Bay</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-grey.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Grey" />
         <figcaption>Shown in Grey</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-red.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Shown in Red" />
         <figcaption>Shown in Red</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/just-because-tee-size-chart.webp" alt="Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt, Size chart"  loading="lazy"/>
         <figcaption>Size chart</figcaption>
       </figure>
+    
+      <button class="cnav cprev" type="button" aria-label="Previous photo">&#8249;</button>
+      <button class="cnav cnext" type="button" aria-label="Next photo">&#8250;</button>
+      <span class="ccount"></span>
     </div>
+    <div class="ccap" aria-live="polite"></div>
     <div>
       <h1>Just Because I Can Doesn’t Mean I Should Heavyweight T-Shirt</h1>
       <p class="price"><s>$27.98</s> $23.78</p>
@@ -406,8 +422,28 @@
   onScroll();
 })();
 </script>
-</body>
-</html>
 
+<script>
+(function(){
+  var car=document.querySelector('.carousel'); if(!car) return;
+  var slides=car.querySelectorAll('.slide'); if(!slides.length) return;
+  var cap=document.querySelector('.ccap');
+  var count=car.querySelector('.ccount');
+  var i=0;
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    for(var k=0;k<slides.length;k++){ slides[k].classList.toggle('active',k===i); }
+    var fc=slides[i].querySelector('figcaption');
+    if(cap) cap.textContent=fc?fc.textContent:'';
+    if(count) count.textContent=(i+1)+' / '+slides.length;
+  }
+  car.querySelector('.cprev').addEventListener('click',function(){show(i-1);});
+  car.querySelector('.cnext').addEventListener('click',function(){show(i+1);});
+  var x0=null;
+  car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  car.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ show(dx<0?i+1:i-1); } x0=null; },{passive:true});
+  show(0);
+})();
+</script>
 </body>
 </html>

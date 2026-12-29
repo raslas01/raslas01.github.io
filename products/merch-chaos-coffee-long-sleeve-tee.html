@@ -142,6 +142,17 @@
     .topbar.compact.menu-open .pagenav{display:flex}
     .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
   }
+
+  .carousel{position:relative;max-width:620px;margin:0 auto}
+  .carousel .slide{display:none;margin:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .carousel .slide.active{display:block}
+  .carousel .slide img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block}
+  .carousel figcaption{display:none}
+  .carousel .cnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:2;padding:0}
+  .carousel .cprev{left:10px}
+  .carousel .cnext{right:10px}
+  .carousel .ccount{position:absolute;right:12px;bottom:12px;background:rgba(60,50,40,.78);color:#fff;font-size:12.5px;padding:3px 10px;border-radius:999px;z-index:2}
+  .ccap{text-align:center;color:var(--ink-soft);font-size:14.5px;min-height:22px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -204,56 +215,61 @@
 <div class="wrap">
   <p class="crumbs"><a href="../merch.html">Merch</a> &rsaquo; T-Shirts &rsaquo; A Little Chaos A Lot of Coffee Long Sleeve Tee</p>
   <div class="product">
-    <div class="gallery">
-      <figure>
+    <div class="carousel">
+      <figure class="slide active">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-sport-grey.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Sport Grey" />
         <figcaption>Shown in Sport Grey</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-white.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in White" />
         <figcaption>Shown in White</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-ash.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Ash" />
         <figcaption>Shown in Ash</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-gold.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Gold" />
         <figcaption>Shown in Gold</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-safety-green.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Safety Green" />
         <figcaption>Shown in Safety Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-irish-green.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Irish Green" />
         <figcaption>Shown in Irish Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-light-blue.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Light Blue" />
         <figcaption>Shown in Light Blue</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-carolina-blue.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Carolina Blue" />
         <figcaption>Shown in Carolina Blue</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-royal.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Royal" />
         <figcaption>Shown in Royal</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-light-pink.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Light Pink" />
         <figcaption>Shown in Light Pink</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-red.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Shown in Red" />
         <figcaption>Shown in Red</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/chaos-coffee-long-sleeve-tee-size-chart.webp" alt="A Little Chaos A Lot of Coffee Long Sleeve Tee, Size chart"  loading="lazy"/>
         <figcaption>Size chart</figcaption>
       </figure>
+    
+      <button class="cnav cprev" type="button" aria-label="Previous photo">&#8249;</button>
+      <button class="cnav cnext" type="button" aria-label="Next photo">&#8250;</button>
+      <span class="ccount"></span>
     </div>
+    <div class="ccap" aria-live="polite"></div>
     <div>
       <h1>A Little Chaos A Lot of Coffee Long Sleeve Tee</h1>
       <p class="price"><s>$27.98</s> $23.78</p>
@@ -397,8 +413,28 @@
   onScroll();
 })();
 </script>
-</body>
-</html>
 
+<script>
+(function(){
+  var car=document.querySelector('.carousel'); if(!car) return;
+  var slides=car.querySelectorAll('.slide'); if(!slides.length) return;
+  var cap=document.querySelector('.ccap');
+  var count=car.querySelector('.ccount');
+  var i=0;
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    for(var k=0;k<slides.length;k++){ slides[k].classList.toggle('active',k===i); }
+    var fc=slides[i].querySelector('figcaption');
+    if(cap) cap.textContent=fc?fc.textContent:'';
+    if(count) count.textContent=(i+1)+' / '+slides.length;
+  }
+  car.querySelector('.cprev').addEventListener('click',function(){show(i-1);});
+  car.querySelector('.cnext').addEventListener('click',function(){show(i+1);});
+  var x0=null;
+  car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  car.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ show(dx<0?i+1:i-1); } x0=null; },{passive:true});
+  show(0);
+})();
+</script>
 </body>
 </html>

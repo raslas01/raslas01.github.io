@@ -142,6 +142,17 @@
     .topbar.compact.menu-open .pagenav{display:flex}
     .topbar.compact .compact-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:38px;font-size:19px;line-height:1;color:var(--ink);cursor:pointer;padding:0;font-family:inherit}
   }
+
+  .carousel{position:relative;max-width:620px;margin:0 auto}
+  .carousel .slide{display:none;margin:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .carousel .slide.active{display:block}
+  .carousel .slide img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block}
+  .carousel figcaption{display:none}
+  .carousel .cnav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--ink);font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:2;padding:0}
+  .carousel .cprev{left:10px}
+  .carousel .cnext{right:10px}
+  .carousel .ccount{position:absolute;right:12px;bottom:12px;background:rgba(60,50,40,.78);color:#fff;font-size:12.5px;padding:3px 10px;border-radius:999px;z-index:2}
+  .ccap{text-align:center;color:var(--ink-soft);font-size:14.5px;min-height:22px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -204,60 +215,65 @@
 <div class="wrap">
   <p class="crumbs"><a href="../merch.html">Merch</a> &rsaquo; Hoodies &rsaquo; It All Comes Out in the Wash Heavy Blend Hoodie</p>
   <div class="product">
-    <div class="gallery">
-      <figure>
+    <div class="carousel">
+      <figure class="slide active">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-military-green-front.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Military Green" />
         <figcaption>Shown in Military Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-military-green-back.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Back, in Military Green" />
         <figcaption>Back, in Military Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-military-green-front-2.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Military Green, another view" />
         <figcaption>Shown in Military Green, another view</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-military-green-folded.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Folded, in Military Green" />
         <figcaption>Folded, in Military Green</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-size-chart.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Size chart"  loading="lazy"/>
         <figcaption>Size chart</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-black-front.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Black" />
         <figcaption>Shown in Black</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-black-back.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Back, in Black" />
         <figcaption>Back, in Black</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-black-front-2.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Black, another view" />
         <figcaption>Shown in Black, another view</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-black-folded.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Folded, in Black" />
         <figcaption>Folded, in Black</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-charcoal-front.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Charcoal" />
         <figcaption>Shown in Charcoal</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-charcoal-back.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Back, in Charcoal" />
         <figcaption>Back, in Charcoal</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-charcoal-front-2.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Shown in Charcoal, another view" />
         <figcaption>Shown in Charcoal, another view</figcaption>
       </figure>
-      <figure>
+      <figure class="slide">
         <img src="../assets/merch/it-all-comes-out-in-the-wash-hoodie-charcoal-folded.webp" alt="It All Comes Out in the Wash Heavy Blend Hoodie, Folded, in Charcoal" />
         <figcaption>Folded, in Charcoal</figcaption>
       </figure>
+    
+      <button class="cnav cprev" type="button" aria-label="Previous photo">&#8249;</button>
+      <button class="cnav cnext" type="button" aria-label="Next photo">&#8250;</button>
+      <span class="ccount"></span>
     </div>
+    <div class="ccap" aria-live="polite"></div>
     <div>
       <h1>It All Comes Out in the Wash Heavy Blend Hoodie</h1>
       <p class="price"><s>$49.98</s> $42.48</p>
@@ -397,8 +413,28 @@
   onScroll();
 })();
 </script>
-</body>
-</html>
 
+<script>
+(function(){
+  var car=document.querySelector('.carousel'); if(!car) return;
+  var slides=car.querySelectorAll('.slide'); if(!slides.length) return;
+  var cap=document.querySelector('.ccap');
+  var count=car.querySelector('.ccount');
+  var i=0;
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    for(var k=0;k<slides.length;k++){ slides[k].classList.toggle('active',k===i); }
+    var fc=slides[i].querySelector('figcaption');
+    if(cap) cap.textContent=fc?fc.textContent:'';
+    if(count) count.textContent=(i+1)+' / '+slides.length;
+  }
+  car.querySelector('.cprev').addEventListener('click',function(){show(i-1);});
+  car.querySelector('.cnext').addEventListener('click',function(){show(i+1);});
+  var x0=null;
+  car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  car.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40){ show(dx<0?i+1:i-1); } x0=null; },{passive:true});
+  show(0);
+})();
+</script>
 </body>
 </html>
