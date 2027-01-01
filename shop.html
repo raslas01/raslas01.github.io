@@ -214,6 +214,7 @@
   .cover-frame{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:var(--surface-2)}
   .cover-frame::before{content:"";position:absolute;inset:-24px;background-image:var(--coverbg);background-size:cover;background-position:center;filter:blur(18px) saturate(1.15)}
   .cover-frame img{width:100%;height:100%;object-fit:contain;position:relative;display:block}
+  #grid .cover-frame::before,#printedBooksGrid .cover-frame::before{background-image:none;filter:none}
   .card img.wide{aspect-ratio:4/3;object-fit:contain}
   .card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:7px;flex:1}
   .card-cat{font-family:"Archivo",sans-serif;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--teal)}
@@ -1786,7 +1787,7 @@ nav.mobile-quick-links{display:none}
       </div>
       <div class="grid" id="grid">
         <article class="card" data-cat="budget" data-text="free paycheck spending plan give every deposit a job the day it lands bills everyday spending savings and what is left over">
-          <span class="cover-frame" style="--coverbg:url('assets/free-paycheck.jpg')"><img src="assets/free-paycheck.jpg" alt="Free Paycheck Spending Plan, LissasPrints printable cover" /></span>
+          <span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/free-paycheck.jpg')"><img src="assets/shop-thumbs/free-paycheck.jpg" loading="eager" decoding="async" alt="Free Paycheck Spending Plan, LissasPrints printable cover" /></span>
           <div class="card-body">
             <span class="card-cat">Budget by Paycheck</span>
             <h3>Free Paycheck Spending Plan</h3>
@@ -1826,7 +1827,7 @@ nav.mobile-quick-links{display:none}
       </div>
       <div class="grid" id="printedBooksGrid">
         <article class="card">
-          <a href="books/variety-puzzle-book-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/variety-puzzle-book-paperback.jpg')"><img src="assets/print-covers/variety-puzzle-book-paperback.jpg" alt="Large Print Variety Puzzle Book for Seniors, paperback cover" /></span></a>
+          <a href="books/variety-puzzle-book-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--variety-puzzle-book-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--variety-puzzle-book-paperback.jpg" loading="lazy" decoding="async" alt="Large Print Variety Puzzle Book for Seniors, paperback cover" /></span></a>
           <div class="card-body">
             <span class="book-new">NEW ON AMAZON</span>
             <span class="card-cat">Paperback</span>
@@ -1838,7 +1839,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/large-print-word-search-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/large-print-word-search-paperback.jpg')"><img src="assets/print-covers/large-print-word-search-paperback.jpg" alt="Large Print Word Search, paperback cover" /></span></a>
+          <a href="books/large-print-word-search-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--large-print-word-search-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--large-print-word-search-paperback.jpg" loading="lazy" decoding="async" alt="Large Print Word Search, paperback cover" /></span></a>
           <div class="card-body">
             <span class="book-new">NEW ON AMAZON</span>
             <span class="card-cat">Paperback</span>
@@ -1850,7 +1851,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/babys-first-year-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/baby-journal.jpg')"><img src="assets/print-covers/baby-journal.jpg" alt="Baby's First Year, Cozy, paperback cover" /></span></a>
+          <a href="books/babys-first-year-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--baby-journal.jpg')"><img src="assets/shop-thumbs/print-covers--baby-journal.jpg" loading="lazy" decoding="async" alt="Baby's First Year, Cozy, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/babys-first-year-paperback.html" style="color:inherit;text-decoration:none">Baby's First Year, Cozy</a></h3>
@@ -1861,7 +1862,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/babys-first-year-hardcover.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/baby-journal.jpg')"><img src="assets/print-covers/baby-journal.jpg" alt="Baby's First Year, Cozy, hardcover cover" /></span></a>
+          <a href="books/babys-first-year-hardcover.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--baby-journal.jpg')"><img src="assets/shop-thumbs/print-covers--baby-journal.jpg" loading="lazy" decoding="async" alt="Baby's First Year, Cozy, hardcover cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Hardcover</span>
             <h3><a href="books/babys-first-year-hardcover.html" style="color:inherit;text-decoration:none">Baby's First Year, Cozy</a></h3>
@@ -1872,7 +1873,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/prayer-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/prayer-journal.jpg')"><img src="assets/print-covers/prayer-journal.jpg" alt="Prayer Journal, Cozy, paperback cover" /></span></a>
+          <a href="books/prayer-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--prayer-journal.jpg')"><img src="assets/shop-thumbs/print-covers--prayer-journal.jpg" loading="lazy" decoding="async" alt="Prayer Journal, Cozy, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/prayer-journal-paperback.html" style="color:inherit;text-decoration:none">Prayer Journal, Cozy</a></h3>
@@ -1883,7 +1884,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/recipe-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/recipe-journal.jpg')"><img src="assets/print-covers/recipe-journal.jpg" alt="Recipe Journal, Family Recipe Keeper, paperback cover" /></span></a>
+          <a href="books/recipe-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--recipe-journal.jpg')"><img src="assets/shop-thumbs/print-covers--recipe-journal.jpg" loading="lazy" decoding="async" alt="Recipe Journal, Family Recipe Keeper, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/recipe-journal-paperback.html" style="color:inherit;text-decoration:none">Recipe Journal, Family Recipe Keeper</a></h3>
@@ -1894,7 +1895,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/travel-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/travel-journal.jpg')"><img src="assets/print-covers/travel-journal.jpg" alt="Travel Journal, Wander &amp; Remember, paperback cover" /></span></a>
+          <a href="books/travel-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--travel-journal.jpg')"><img src="assets/shop-thumbs/print-covers--travel-journal.jpg" loading="lazy" decoding="async" alt="Travel Journal, Wander &amp; Remember, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/travel-journal-paperback.html" style="color:inherit;text-decoration:none">Travel Journal, Wander &amp; Remember</a></h3>
@@ -1905,7 +1906,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/mental-health-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/mental-health-journal.jpg')"><img src="assets/print-covers/mental-health-journal.jpg" alt="Mental Health Journal, A Little More Peace, paperback cover" /></span></a>
+          <a href="books/mental-health-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--mental-health-journal.jpg')"><img src="assets/shop-thumbs/print-covers--mental-health-journal.jpg" loading="lazy" decoding="async" alt="Mental Health Journal, A Little More Peace, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/mental-health-journal-paperback.html" style="color:inherit;text-decoration:none">Mental Health Journal, A Little More Peace</a></h3>
@@ -1916,7 +1917,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/self-esteem-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/self-esteem-journal.jpg')"><img src="assets/print-covers/self-esteem-journal.jpg" alt="Self-Esteem Journal, A Little More Confidence, paperback cover" /></span></a>
+          <a href="books/self-esteem-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--self-esteem-journal.jpg')"><img src="assets/shop-thumbs/print-covers--self-esteem-journal.jpg" loading="lazy" decoding="async" alt="Self-Esteem Journal, A Little More Confidence, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/self-esteem-journal-paperback.html" style="color:inherit;text-decoration:none">Self-Esteem Journal, A Little More Confidence</a></h3>
@@ -1927,7 +1928,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/pregnancy-journal-hardcover.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/pregnancy-journal.jpg')"><img src="assets/print-covers/pregnancy-journal.jpg" alt="Pregnancy Journal, Blossom, hardcover cover" /></span></a>
+          <a href="books/pregnancy-journal-hardcover.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--pregnancy-journal.jpg')"><img src="assets/shop-thumbs/print-covers--pregnancy-journal.jpg" loading="lazy" decoding="async" alt="Pregnancy Journal, Blossom, hardcover cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Hardcover</span>
             <h3><a href="books/pregnancy-journal-hardcover.html" style="color:inherit;text-decoration:none">Pregnancy Journal, Blossom</a></h3>
@@ -1938,7 +1939,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/night-shift-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/night-shift-journal.jpg')"><img src="assets/print-covers/night-shift-journal.jpg" alt="Night Shift Journal, Cozy, paperback cover" /></span></a>
+          <a href="books/night-shift-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--night-shift-journal.jpg')"><img src="assets/shop-thumbs/print-covers--night-shift-journal.jpg" loading="lazy" decoding="async" alt="Night Shift Journal, Cozy, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/night-shift-journal-paperback.html" style="color:inherit;text-decoration:none">Night Shift Journal, Cozy</a></h3>
@@ -1949,7 +1950,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/reading-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/reading-journal.jpg')"><img src="assets/print-covers/reading-journal.jpg" alt="Reading Journal, Cozy, paperback cover" /></span></a>
+          <a href="books/reading-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--reading-journal.jpg')"><img src="assets/shop-thumbs/print-covers--reading-journal.jpg" loading="lazy" decoding="async" alt="Reading Journal, Cozy, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/reading-journal-paperback.html" style="color:inherit;text-decoration:none">Reading Journal, Cozy</a></h3>
@@ -1960,7 +1961,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/shadow-work-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/shadow-work-journal.jpg')"><img src="assets/print-covers/shadow-work-journal.jpg" alt="Shadow Work Journal, Matching, paperback cover" /></span></a>
+          <a href="books/shadow-work-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--shadow-work-journal.jpg')"><img src="assets/shop-thumbs/print-covers--shadow-work-journal.jpg" loading="lazy" decoding="async" alt="Shadow Work Journal, Matching, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/shadow-work-journal-paperback.html" style="color:inherit;text-decoration:none">Shadow Work Journal, Matching</a></h3>
@@ -1971,7 +1972,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/symptom-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/symptom-journal-paperback.jpg')"><img src="assets/print-covers/symptom-journal-paperback.jpg" alt="Symptom Journal, paperback cover" /></span></a>
+          <a href="books/symptom-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--symptom-journal-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--symptom-journal-paperback.jpg" loading="lazy" decoding="async" alt="Symptom Journal, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/symptom-journal-paperback.html" style="color:inherit;text-decoration:none">Symptom Journal</a></h3>
@@ -1982,7 +1983,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/postpartum-recovery-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/postpartum-recovery-journal-paperback.jpg')"><img src="assets/print-covers/postpartum-recovery-journal-paperback.jpg" alt="Postpartum Recovery Journal, paperback cover" /></span></a>
+          <a href="books/postpartum-recovery-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--postpartum-recovery-journal-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--postpartum-recovery-journal-paperback.jpg" loading="lazy" decoding="async" alt="Postpartum Recovery Journal, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/postpartum-recovery-journal-paperback.html" style="color:inherit;text-decoration:none">Postpartum Recovery Journal</a></h3>
@@ -1993,7 +1994,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/my-garden-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/my-garden-journal-paperback.jpg')"><img src="assets/print-covers/my-garden-journal-paperback.jpg" alt="My Garden Journal, paperback cover" /></span></a>
+          <a href="books/my-garden-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--my-garden-journal-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--my-garden-journal-paperback.jpg" loading="lazy" decoding="async" alt="My Garden Journal, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/my-garden-journal-paperback.html" style="color:inherit;text-decoration:none">My Garden Journal</a></h3>
@@ -2004,7 +2005,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/my-menopause-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/my-menopause-journal-paperback.jpg')"><img src="assets/print-covers/my-menopause-journal-paperback.jpg" alt="My Menopause Journal, paperback cover" /></span></a>
+          <a href="books/my-menopause-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--my-menopause-journal-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--my-menopause-journal-paperback.jpg" loading="lazy" decoding="async" alt="My Menopause Journal, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/my-menopause-journal-paperback.html" style="color:inherit;text-decoration:none">My Menopause Journal</a></h3>
@@ -2015,7 +2016,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/my-wellness-journey-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/my-wellness-journey-paperback.jpg')"><img src="assets/print-covers/my-wellness-journey-paperback.jpg" alt="My Wellness Journey, paperback cover" /></span></a>
+          <a href="books/my-wellness-journey-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--my-wellness-journey-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--my-wellness-journey-paperback.jpg" loading="lazy" decoding="async" alt="My Wellness Journey, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/my-wellness-journey-paperback.html" style="color:inherit;text-decoration:none">My Wellness Journey</a></h3>
@@ -2026,7 +2027,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/business-startup-kit-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/business-startup-kit-paperback.jpg')"><img src="assets/print-covers/business-startup-kit-paperback.jpg" alt="The Ultimate Business Startup Kit, paperback cover" /></span></a>
+          <a href="books/business-startup-kit-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--business-startup-kit-paperback.jpg')"><img src="assets/shop-thumbs/print-covers--business-startup-kit-paperback.jpg" loading="lazy" decoding="async" alt="The Ultimate Business Startup Kit, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/business-startup-kit-paperback.html" style="color:inherit;text-decoration:none">The Ultimate Business Startup Kit</a></h3>
@@ -2037,7 +2038,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <a href="books/pregnancy-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/print-covers/pregnancy-journal-paperback-blossom.jpg')"><img src="assets/print-covers/pregnancy-journal-paperback-blossom.jpg" alt="Pregnancy Journal, paperback cover" /></span></a>
+          <a href="books/pregnancy-journal-paperback.html"><span class="cover-frame" style="--coverbg:url('assets/shop-thumbs/print-covers--pregnancy-journal-paperback-blossom.jpg')"><img src="assets/shop-thumbs/print-covers--pregnancy-journal-paperback-blossom.jpg" loading="lazy" decoding="async" alt="Pregnancy Journal, paperback cover" /></span></a>
           <div class="card-body">
             <span class="card-cat">Paperback</span>
             <h3><a href="books/pregnancy-journal-paperback.html" style="color:inherit;text-decoration:none">Pregnancy Journal</a></h3>
@@ -2060,7 +2061,7 @@ nav.mobile-quick-links{display:none}
       </div>
       <div class="grid">
         <article class="card">
-          <img src="assets/merch/personality-hoodie.jpg" alt="Funny Personality Quote Hoodie, a white hoodie with I Can&rsquo;t Afford My Personality printed on the front" />
+          <img src="assets/shop-thumbs/merch--personality-hoodie.jpg" loading="lazy" decoding="async" alt="Funny Personality Quote Hoodie, a white hoodie with I Can&rsquo;t Afford My Personality printed on the front" />
           <div class="card-body">
             <span class="card-cat">Hoodie</span>
             <h3>Funny Personality Quote Hoodie</h3>
@@ -2070,7 +2071,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/cozy-days-hoodie-1.webp" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model" />
+          <img src="assets/shop-thumbs/merch--cozy-days-hoodie-1.jpg" loading="lazy" decoding="async" alt="Cozy Days Hoodie, a cream hoodie with Cozy Days, It&rsquo;s Okay, Breathe on the chest, worn by a model" />
           <div class="card-body">
             <span class="card-cat">Hoodie</span>
             <h3>Cozy Days Hoodie</h3>
@@ -2080,7 +2081,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/budgeting-love-language-mug-1.webp" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design" />
+          <img src="assets/shop-thumbs/merch--budgeting-love-language-mug-1.jpg" loading="lazy" decoding="async" alt="Budgeting Is My Love Language Mug, a white mug with the floral budgeting design" />
           <div class="card-body">
             <span class="card-cat">Mug</span>
             <h3>Budgeting Is My Love Language Mug</h3>
@@ -2090,7 +2091,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/progress-not-perfection-notebook-1.webp" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design" />
+          <img src="assets/shop-thumbs/merch--progress-not-perfection-notebook-1.jpg" loading="lazy" decoding="async" alt="Progress, Not Perfection Notebook, a spiral notebook with the floral garden design" />
           <div class="card-body">
             <span class="card-cat">Notebook</span>
             <h3>Progress, Not Perfection Notebook</h3>
@@ -2100,7 +2101,7 @@ nav.mobile-quick-links{display:none}
           </div>
         </article>
         <article class="card">
-          <img src="assets/merch/my-peace-is-my-priority-tapestry-1.webp" alt="My Peace Is My Priority Wall Tapestry, with the lake sunrise design" />
+          <img src="assets/shop-thumbs/merch--my-peace-is-my-priority-tapestry-1.jpg" loading="lazy" decoding="async" alt="My Peace Is My Priority Wall Tapestry, with the lake sunrise design" />
           <div class="card-body">
             <span class="card-cat">Wall Tapestry</span>
             <h3>My Peace Is My Priority Wall Tapestry</h3>
@@ -2269,13 +2270,15 @@ function trackLP(eventName, prodName, prodSlug){
 function salePrice(v, o){ if (o) return o; if (v === 5.98) return "2.99"; if (v === 1.99) return "1.00"; return null; }
 function priceHTML(v, o){ var s = salePrice(v, o); return s ? "<s>$" + v.toFixed(2) + "</s> $" + s : "$" + v.toFixed(2); }
 function priceText(v, o){ var s = salePrice(v, o); return s ? "$" + s + " (was $" + v.toFixed(2) + ")" : "$" + v.toFixed(2); }
+var thumbnailSlugs = new Set(["2027-budget-planner-bundle", "adhd-budget-planner", "turo-host-starter-pack", "business-startup-kit", "self-esteem-journal", "symptom-journal-roses", "reading-journal-roses", "prayer-journal-roses", "night-shift-journal-roses", "shadow-work-journal", "mental-health-journal-roses", "mental-health-journal-bundle", "menopause-journal-roses", "pregnancy-journal-roses", "recipe-journal-roses", "travel-journal-roses", "baby-journal", "postpartum-journal-watercolor-roses", "weight-loss-journal-mountain-path", "ed-recovery-journal-butterfly", "garden-planner-journal-seedling", "dream-journal", "crochet-knitting-journal", "word-search-large-print", "word-search-regular-print", "variety-puzzle-book", "nostalgia-word-search", "cryptograms-book", "affirmation-cards", "wellness-self-care-bundle", "daily-wellness-planner", "mood-tracker", "habit-tracker", "gratitude-journal", "sleep-tracker", "weekly-self-care-planner", "self-care-checklist", "stress-relief-toolkit", "weekly-wellness-reflection", "notes-and-reflections", "caring-together-caregiver-binder", "golden-paws-senior-pet-journal", "road-to-recovery-planner", "adhd-visual-routine-cards", "small-business-recordkeeping-kit", "irregular-income-budget-kit", "debt-free-journey-planner", "debt-inventory", "consolidation-comparison", "snowball-payoff-plan", "avalanche-payoff-plan", "monthly-payment-plan", "credit-card-payoff-tracker", "paycheck-to-paycheck-budget-planner", "irregular-income-plan", "make-it-mine", "2027-financial-starting-point", "2027-goals-and-priorities", "2027-annual-bill-overview", "2027-savings-goals", "2027-sinking-funds", "2027-debt-payoff-plan", "2027-debt-payment-tracker", "2027-annual-money-overview", "2027-year-end-reflection", "2027-notes-and-next-steps", "2027-extra-payment-log", "writing-journal", "creative-writers-journal", "first-year-after-loss", "pots-dysautonomia-binder", "a-home-not-a-showroom"]);
 PRODUCTS.forEach(function(p, idx){
+  var shopCover = (thumbnailSlugs.has(p[3]) ? "assets/shop-thumbs/plain-covers--" : "assets/plain-covers/") + p[3] + ".jpg";
   var card = document.createElement("article");
   card.className = "card";
   card.setAttribute("data-cat", p[2]);
   card.setAttribute("data-text", (p[0] + " " + p[4]).toLowerCase());
   card.innerHTML =
-    '<span class="cover-frame" style="--coverbg:url(\'assets/plain-covers/' + p[3] + '.jpg\')"><img src="assets/plain-covers/' + p[3] + '.jpg" alt="' + esc(p[0]) + ', ' + esc(PROD_ALT[p[3]] || "printable planner") + '" /></span>' +
+    '<span class="cover-frame" style="--coverbg:url(\'' + shopCover + '\')"><img src="' + shopCover + '" loading="lazy" decoding="async" alt="' + esc(p[0]) + ', ' + esc(PROD_ALT[p[3]] || "printable planner") + '" /></span>' +
     '<div class="card-body">' +
       '<span class="card-cat">' + CATNAME[p[2]] + '</span>' +
       '<h3>' + esc(p[0]) + '</h3>' +
@@ -2350,6 +2353,15 @@ searchEl.addEventListener("input", applyFilter);
   var shopSec = document.getElementById("shop");
   if (shopSec) shopSec.scrollIntoView();
 })();
+
+/* Catalog thumbnails are separate from original, full-size product previews. */
+document.addEventListener("error", function(e){
+  var im=e.target;
+  if (!im || im.tagName!=="IMG" || im.dataset.coverRetry || !((im.getAttribute("src")||"").startsWith("assets/shop-thumbs/"))) return;
+  var original=im.getAttribute("src").replace("assets/shop-thumbs/","assets/").replace("--","/");
+  if (/assets\/merch\/(budgeting-love-language-mug-1|cozy-days-hoodie-1|my-peace-is-my-priority-tapestry-1|progress-not-perfection-notebook-1)\.jpg$/.test(original)) original=original.replace(/\.jpg$/, ".webp");
+  im.dataset.coverRetry="1"; im.src=original;
+},true);
 
 /* ---------- peek inside ---------- */
 var FREE_PEEK = {
