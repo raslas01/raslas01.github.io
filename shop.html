@@ -236,13 +236,17 @@
     .peek{align-items:stretch}
     .peek-sheet{width:100%;max-height:none;height:100%;height:100dvh;border-radius:0;padding:20px 18px 30px}
   }
-  .peek-x{
-    position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;
+  .peek-toolbar{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;justify-content:center;padding:8px 8px 12px;margin-bottom:8px;border-bottom:1px solid var(--line)}
+  .peek-x{min-height:44px;max-width:100%;padding:10px 20px;border-radius:24px;
     border:1.5px solid var(--line);background:var(--surface);color:var(--ink);
-    font-size:24px;line-height:1;cursor:pointer;font-family:inherit;
+    font-size:15px;font-weight:800;line-height:1.25;cursor:pointer;font-family:inherit;
+  }
+  @media (max-width:760px){
+    .peek-sheet{padding-top:max(20px,env(safe-area-inset-top));padding-left:max(18px,env(safe-area-inset-left));padding-right:max(18px,env(safe-area-inset-right))}
+    .peek-toolbar{padding-left:22px;padding-right:22px}
   }
   .peek-x:hover{border-color:var(--teal);color:var(--teal)}
-  .peek-sheet h3{font-size:24px;font-weight:900;padding-right:48px}
+  .peek-sheet h3{font-size:24px;font-weight:900}
   .peek-meta{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin:8px 0 18px}
   .peek-cover{width:min(280px,72%);height:auto;margin:0 auto 20px;border-radius:10px;box-shadow:var(--shadow)}
   .peek-frame{width:min(300px,80%);margin:0 auto 20px;border-radius:10px;box-shadow:var(--shadow)}
@@ -2096,7 +2100,7 @@ nav.mobile-quick-links{display:none}
 <div class="peek" id="peek" hidden role="dialog" aria-modal="true" aria-labelledby="peekName">
   <div class="peek-backdrop" data-close></div>
   <div class="peek-sheet">
-    <button class="peek-x" type="button" data-close aria-label="Close preview">&times;</button>
+    <div class="peek-toolbar"><button class="peek-x" type="button" data-close aria-label="Back to search results">← Back to search results</button></div>
     <h3 id="peekName"></h3>
     <div class="peek-meta"><span class="price" id="peekPrice"></span><span class="sizes" id="peekSizes"></span></div>
     <p id="peekDesc" style="color:var(--ink-soft);margin:0 0 16px"></p>
@@ -2339,7 +2343,7 @@ function openPeek(d, trigger){
     var im = document.createElement("img");
     im.className = "peek-page";
     im.src = "assets/samples/" + d.slug + "-" + i + ".jpg";
-    im.alt = d.name + ", sample page " + i;
+    im.alt = d.name + (d.slug === FREE_PEEK.slug ? (i === 1 ? ", color sample" : ", black-and-white sample") : ", sample page " + i);
     im.loading = "lazy";
     pages.appendChild(im);
   }
@@ -2361,7 +2365,8 @@ document.getElementById("peekPayhip").addEventListener("click", function(){
 function closePeek(){
   peekEl.hidden = true;
   document.body.style.overflow = "";
-  if (peekLastFocus && peekLastFocus.focus) peekLastFocus.focus();
+  if (peekLastFocus && peekLastFocus.focus) peekLastFocus.focus({preventScroll:true});
+  else if (searchEl) { searchEl.focus({preventScroll:true}); }
 }
 document.addEventListener("click", function(e){
   var t = e.target;
@@ -2391,7 +2396,7 @@ document.addEventListener("keydown", function(e){
 });
 
 /* ---------- per-product share links ---------- */
-function productLink(slug){ return "https://lissasprints.com/products/" + pageSlug(slug) + ".html"; }
+function productLink(slug){ if (slug === FREE_PEEK.slug) return "https://lissasprints.com/shop.html?p=" + encodeURIComponent(slug); return "https://lissasprints.com/products/" + pageSlug(slug) + ".html"; }
 
 peekCopyBtn.addEventListener("click", function(){
   if (!peekSlug) return;
